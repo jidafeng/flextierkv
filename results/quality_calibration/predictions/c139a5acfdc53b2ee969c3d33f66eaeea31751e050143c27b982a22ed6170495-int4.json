@@ -1,0 +1,84 @@
+{
+  "id": "c139a5acfdc53b2ee969c3d33f66eaeea31751e050143c27b982a22ed6170495",
+  "precision": "int4",
+  "context_tokens": 14294,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "f39eeb1bc0e7be13bfb4bf5fbf8663604f1c3f48d70d9a4144508feff1c1bc1a",
+      "question": "\nQuestion: What was Duplessis's economic ideology?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "He was a supporter of classical liberalism, particularly of laissez-faire economics.",
+      "predicted_answer": " Duplessis's economic ideology was a form of classical liberalism, particularly of laissez-faire economics. He believed that private investment was the only way forward for the province, and that the government should not interfere with the economy. He also believed in limited government intervention and a strong role for the market in regulating the economy",
+      "question_tokens": 20,
+      "output_tokens": 64
+    },
+    {
+      "id": "dd57c9e04d1540e339dfe8e1d41119510c2841eada2690863affac46feb011e3",
+      "question": "\nQuestion: What was the outcome of the 1939 election for the Union Nationale?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Union Nationale received only 39.1% of votes and lost the premiership to Adélard Godbout.",
+      "predicted_answer": " Adélard Godbout won the 1939 election for the Union Nationale, capturing 39.1% of the votes, but lost the premiership to Adélard Godbout.",
+      "question_tokens": 27,
+      "output_tokens": 40
+    },
+    {
+      "id": "3ad644b46136f920bef0110cb39673553fcbd86ce5da5e33f8ecaf88dec32a39",
+      "question": "\nQuestion: Who were the main targets of Duplessis's regime?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Jehovah's Witnesses.",
+      "predicted_answer": " The main targets of Duplessis's regime were the French-speaking population, particularly the Anglophone population, and the Jewish community.",
+      "question_tokens": 23,
+      "output_tokens": 27
+    },
+    {
+      "id": "b5e71b79fc3dda063d8fc3559d71a9cf0cc1a3f3d46f5ad734424c82743661bf",
+      "question": "\nQuestion: Did the Anglophones of Quebec face discrimination under Duplessis?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " Yes, the Anglophones of Quebec faced discrimination under Duplessis.\n\nThe Anglophones of Quebec, who were predominantly of English-speaking descent, were generally treated with less favor than the French-speaking population, who were predominantly of French-speaking descent. This was evident in various aspects of their lives, including education, healthcare, and",
+      "question_tokens": 24,
+      "output_tokens": 64
+    },
+    {
+      "id": "1c36df86b3c1093066a2dbd844023e1c271aaf9044d4ba0384be17db29dd45bc",
+      "question": "\nQuestion: What is the Union Nationale recognized for?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "For bringing numerous innovations to campaigning in Quebec.",
+      "predicted_answer": " The Union Nationale is recognized for its efforts to promote economic growth and development in Quebec, particularly during the 1930s and 1940s under the leadership of Maurice Duplessis.",
+      "question_tokens": 20,
+      "output_tokens": 40
+    },
+    {
+      "id": "e1553fa25c76ac0df15902ee6d775049abd9ebe015b607b95864314407b0187c",
+      "question": "\nQuestion: When was the Padlock Law struck down?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In 1957.",
+      "predicted_answer": "1957",
+      "question_tokens": 20,
+      "output_tokens": 3
+    },
+    {
+      "id": "22f6722bf5b94d3bea54beda8276f3df4aca2ce4aae2da86c20ce045379877f4",
+      "question": "\nQuestion: Did Duplessis's attempts to resolve the problem of inadequate school enrolment succeed?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " No, Duplessis's attempts to resolve the problem of inadequate school enrolment failed. Despite his efforts to increase funding for schools and implement reforms, the issue of low-quality education remained a significant problem in Quebec.\n\nIn 1958, 37% of French Canadian students who began primary school never finished it, and",
+      "question_tokens": 28,
+      "output_tokens": 64
+    },
+    {
+      "id": "21d47aac2d33d3a31bdc02f76b9b9bbf104aa6daa734ee3c2c18c296466f76b1",
+      "question": "\nQuestion: What was Duplessis's approach towards investments in Quebec?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Duplessis welcomed any investments that came into Quebec and made few state-based investments in the mining, logging, or manufacturing industry.",
+      "predicted_answer": " Duplessis's approach towards investments in Quebec was characterized by a strong emphasis on foreign investment, particularly from American and Anglo-Canadian entrepreneurs. He actively pursued investments in various sectors, including manufacturing, mining, and infrastructure development. He also actively lobbied American companies to invest in Quebec, and his government imposed few conditions",
+      "question_tokens": 23,
+      "output_tokens": 64
+    }
+  ]
+}

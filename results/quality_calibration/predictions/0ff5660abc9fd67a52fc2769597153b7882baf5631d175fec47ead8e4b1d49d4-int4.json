@@ -1,0 +1,84 @@
+{
+  "id": "0ff5660abc9fd67a52fc2769597153b7882baf5631d175fec47ead8e4b1d49d4",
+  "precision": "int4",
+  "context_tokens": 13485,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "ddd7bfc54cf3ad5085f380fa4ab519506074c6943a74f487b8ffa3b61757d8c3",
+      "question": "\nQuestion: What did Church president Kimball say about Anita Bryant's anti-gay crusade?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Save Our Children crusade.",
+      "predicted_answer": " Church president Kimball praised Anita Bryant's anti-gay crusade in 1977.",
+      "question_tokens": 27,
+      "output_tokens": 18
+    },
+    {
+      "id": "8495c2038c2a5baa9211ae7cbfe563bb937ca6d0e0d345db3ef2f558cc91a6e5",
+      "question": "\nQuestion: What percentage of LGBT Mormons and former Mormons attempted sexual orientation change?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "73% of men and 43% of women.",
+      "predicted_answer": "73% of men and 43% of women attempted sexual orientation change, usually through multiple methods across many years, according to a 2015 survey of 1,612 LGBT Mormons and former Mormons conducted by the church.",
+      "question_tokens": 24,
+      "output_tokens": 46
+    },
+    {
+      "id": "6e14ff155fc3ffdf9bb6ed078a3574f389ddd12dfea507ff6b2993373c1c83f4",
+      "question": "\nQuestion: What did the church article assert about homosexual attraction?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Individuals can 'diminish homosexual attraction' and that 'when homosexual difficulties have been fully resolved, heterosexual feelings can emerge.'",
+      "predicted_answer": " The church article stated that homosexual attraction is not a choice, and that it is not a result of inborn or innate components, but rather a learned behavior influenced by unhealthy emotional development in early childhood, a disturbed family background, poor relationships with peers, unhealthy sexual attitudes, and early homosexual experiments.",
+      "question_tokens": 21,
+      "output_tokens": 60
+    },
+    {
+      "id": "a7b35229dbfbd3f021b820437fee6857d9c36feeef588af898945279c5ebee1b",
+      "question": "\nQuestion: What did the Bishop's Training Course and Self-Help Guide state about homosexuality?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "[t]hough many have been told [homosexuality] is incurable, that is not true.",
+      "predicted_answer": " The Bishop's Training Course and Self-Help Guide for leaders stated that homosexuality is not a choice, and that it is not a \"curable\" disease. It also stated that same-sex sexual attractions are not a result of a person's upbringing or environment, but rather a result of a person's temperament, personality traits",
+      "question_tokens": 27,
+      "output_tokens": 64
+    },
+    {
+      "id": "ecef8aef1269fc64c7fad6ff22ac0e165ce7b743ac3b3bb092cf198d0712ca31",
+      "question": "\nQuestion: What did Boyd K. Packer say about homosexuality in his October General Conference address?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Homosexuality begins as an 'innocent curiosity' which leads to a 'pattern' leading to an 'addiction' in his October General Conference address.",
+      "predicted_answer": " Boyd K. Packer stated that some suppose that they were pre-set and cannot overcome what they feel are inborn tendencies toward the impure and unnatural. Not so! Why would our Heavenly Father do that to anyone? Remember, he is our father.",
+      "question_tokens": 28,
+      "output_tokens": 52
+    },
+    {
+      "id": "9bd38c8cdd6140053da5db7a3f297e0cceb60fa1ab42aa76a464f3f0facd5f0e",
+      "question": "\nQuestion: What percentage of Mormons in Utah believed sexual orientation could be changed in a 2010 survey?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "55%.",
+      "predicted_answer": "55% of Mormons in Utah believed sexual orientation could be changed in a 2010 survey.",
+      "question_tokens": 30,
+      "output_tokens": 20
+    },
+    {
+      "id": "688a1d6486496d8a9eddc3af1d8bbaa1aebff7aee183d3df6be73942bed7e370",
+      "question": "\nQuestion: What did Church president Gordon B. Hinckley say about 'so-called gays and lesbians' in his general conference sermon in 1998?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "'So-called gays and lesbians' have certain inclinations which are powerful and which may be difficult to control..",
+      "predicted_answer": " In his general conference sermon in 1998, Church president Gordon B. Hinckley stated that \"gay or lesbian inclinations\" will be removed after death.",
+      "question_tokens": 40,
+      "output_tokens": 34
+    },
+    {
+      "id": "8200c1cb596f71415e7e68d5930bb93530ade7aaad6d80df075cd3455a0932fb",
+      "question": "\nQuestion: What did Byrd suggest as the causes of homosexuality?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Byrd suggested that temperament, personality traits, sexual abuse, familial factors, and treatment by one’s peers are the causes of homosexuality.",
+      "predicted_answer": " The causes of homosexuality, according to Family Services counselor Dean Byrd, were:\n\n1.  Temperament\n2.  Personality traits\n3.  Sexual abuse\n4.  Familial factors\n5.  Treatment by peers\n\nByrd stated that these factors can cause same-sex attraction in individuals, and that",
+      "question_tokens": 22,
+      "output_tokens": 64
+    }
+  ]
+}

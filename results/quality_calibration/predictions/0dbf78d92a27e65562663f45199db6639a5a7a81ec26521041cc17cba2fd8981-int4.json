@@ -1,0 +1,84 @@
+{
+  "id": "0dbf78d92a27e65562663f45199db6639a5a7a81ec26521041cc17cba2fd8981",
+  "precision": "int4",
+  "context_tokens": 17918,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "8437588d1ffe6d0b2f49b00c3bab2251ef23e0b05ad664a70c8707f950b4e3ca",
+      "question": "\nQuestion: What happens when the pair returns to Yemen?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "They restore the Yemeni royal couple's health.",
+      "predicted_answer": " According to the text, the pair returns safely to Yemen, and restores the Yemeni royal couple's health.",
+      "question_tokens": 20,
+      "output_tokens": 23
+    },
+    {
+      "id": "2d416486bc5acabdeff974c7262409209c9022189c1fa5f6d2b9a136a5af44d4",
+      "question": "\nQuestion: What does Yasmin ask for as a gift from her father?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A clustered bunch of grape-like pearls and a starred, two-pointed diamond.",
+      "predicted_answer": " Yasmin asks for a clustered bunch of grape-like pearls and a starred, two-pointed diamond as gifts from her father.",
+      "question_tokens": 24,
+      "output_tokens": 26
+    },
+    {
+      "id": "d51474961ee2a8bc12481a1e92bf34ca39007d072a59dd48e7450b38720a9ff4",
+      "question": "\nQuestion: What does the king do in the Azeri tale 'Шамси-Камар'?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "He organizes a contest.",
+      "predicted_answer": " In the Azeri tale \"Шамси-Камар\" (Shamsi-Kamar), the king organizes a contest to marry his three daughters. He gives each of them an arrow, and they shoot and marry the person where the arrows land on. The youngest princess's arrow lands on a snake's",
+      "question_tokens": 31,
+      "output_tokens": 64
+    },
+    {
+      "id": "9c43edd15d9ac68698c3f37a067aacfca51819f4ca8f60e6a6ab89d0fafe85ca",
+      "question": "\nQuestion: Who commands the animals to stop Naghzak-i Nādān?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "His aunt.",
+      "predicted_answer": " The animals are commanded to stop Naghzak-i Nādān by his mother, the giantess.",
+      "question_tokens": 26,
+      "output_tokens": 23
+    },
+    {
+      "id": "60d69efc7cbf6734b223e7f0db6bc275f1606235ff68dc1b551f8aa8db0620d5",
+      "question": "\nQuestion: What happens to the giantess when she tries to cross the sea?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "She drowns.",
+      "predicted_answer": " According to the tale, when the giantess mother tries to cross the sea to catch the human princess, she drowns.",
+      "question_tokens": 25,
+      "output_tokens": 27
+    },
+    {
+      "id": "9342a86b5ed27415bd9b6c9f177e4528e4dff4fa859deca09b20c01544c36a7d",
+      "question": "\nQuestion: What is the mythological origin of type 425B?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Ancient Graeco-Roman myth of Cupid and Psyche.",
+      "predicted_answer": " The mythological origin of type 425B, also known as \"The Serpent Sultan\", is attributed to the ancient Graeco-Roman myth of Cupid and Psyche.",
+      "question_tokens": 23,
+      "output_tokens": 37
+    },
+    {
+      "id": "31e2c8bccc3e80c823ec161690493022dc0833ec8f05616f78f0db99a9d1f05f",
+      "question": "\nQuestion: Who is the mother of the serpent master?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Baba Yaga.",
+      "predicted_answer": " The mother of the serpent master is Baba-Yaga, also known as Baba Yaga.",
+      "question_tokens": 20,
+      "output_tokens": 19
+    },
+    {
+      "id": "07240e7197351ede585ea0c3441866ebd43fdbee069da8e7082490978c7ff58f",
+      "question": "\nQuestion: What is the classification of Yasmin and the Serpent Prince folktale?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Type AaTh 425B.",
+      "predicted_answer": " The folktale \"The Serpent Prince\" is classified as a type of \"Animal Bridegroom\" tale, specifically as a variant of the \"Animal Bridegroom\" type, which is a part of the \"Aarne-Thompson-Uther Index\" (ATU 425B).",
+      "question_tokens": 27,
+      "output_tokens": 62
+    }
+  ]
+}

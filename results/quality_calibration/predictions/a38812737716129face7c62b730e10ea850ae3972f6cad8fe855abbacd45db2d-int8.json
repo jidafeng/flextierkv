@@ -1,0 +1,84 @@
+{
+  "id": "a38812737716129face7c62b730e10ea850ae3972f6cad8fe855abbacd45db2d",
+  "precision": "int8",
+  "context_tokens": 20220,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "84d46bcf65a771aa9ccb29ec8b74db6620c3f87490e2a2dfc55a2c9efb9e9917",
+      "question": "\nQuestion: What are the main sub-systems of the Mobile Decontamination system?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Pre-wash, chemical wash and post wash systems respectively.",
+      "predicted_answer": " The Mobile Decontamination system developed by DRDO consists of the following main sub-systems:\n\n1.  Pre-wash system: This system is used to clean the surface of the vehicle before decontamination.\n2.  Chemical wash system: This system is used to clean the vehicle's interior and exterior surfaces.\n",
+      "question_tokens": 26,
+      "output_tokens": 64
+    },
+    {
+      "id": "6e8422f2ce1d0cd265999e01c2ede59001b6ef480c010269aa8b3ccaecb7a68d",
+      "question": "\nQuestion: What project has DRDO delivered for enhancing the Army's communication hardware?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "DRDO has also delivered projects such as the Combat Net Radio for enhancing the Army's communication hardware.",
+      "predicted_answer": " DRDO developed the Combat Net Radio for enhancing the Army's communication hardware.",
+      "question_tokens": 25,
+      "output_tokens": 16
+    },
+    {
+      "id": "36e51ba97950d04b75a958859e2b09be8dbfa0a4324118b6e36e212e000258e2",
+      "question": "\nQuestion: What is the weight of the new ATGM launcher developed by DRDO?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "7 kg.",
+      "predicted_answer": "7 kg",
+      "question_tokens": 26,
+      "output_tokens": 3
+    },
+    {
+      "id": "d6094290aad70442a2c6d7e4c58449cd9ee2add733bf016e2d5c5f6163b8c9c8",
+      "question": "\nQuestion: What is the reputation of the Nag ATGM?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Nag ATGM is regarded as a highly capable missile.",
+      "predicted_answer": " The Nag ATGM (Anti-Tank Guided Missile) is a highly regarded and advanced anti-tank missile system developed by the Indian Defence Research and Development Organisation (DRDO). It is considered to be one of the most advanced and reliable ATGM systems in the world.\n\nThe Nag ATGM is a guided missile that uses",
+      "question_tokens": 21,
+      "output_tokens": 64
+    },
+    {
+      "id": "f4d68030341d7c44616cda5a4123dd2edd37ca608cebb134712bc4550ede7ea5",
+      "question": "\nQuestion: What is the DRDO responsible for?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The ongoing Light Combat Aircraft.",
+      "predicted_answer": " The DRDO (Defence Research and Development Organisation) is responsible for a wide range of projects and systems, including:\n\n1. Aeronautics: Developing aircraft, including the Light Combat Aircraft (LCA), which is intended to provide the Indian Air Force with a modern, fly-by-wire, multi-role fighter",
+      "question_tokens": 19,
+      "output_tokens": 64
+    },
+    {
+      "id": "02aae65c3c1d121aa98af84512239746b02147cef22f4aa2d377274d54c97391",
+      "question": "\nQuestion: What was the purpose of the AAD Missile test?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To intercept a modified Prithvi missile simulating the M-9 and M-11 class of ballistic missiles.",
+      "predicted_answer": " The AAD Missile test was conducted by the DRDO (Defence Research and Development Organisation) to test the Advanced Air Defence (AAD) missile, which is an endo-atmospheric interceptor of new design.",
+      "question_tokens": 22,
+      "output_tokens": 44
+    },
+    {
+      "id": "87be6da184462560a119813ba634593bac0758c0ed2fc282ea6af8f62d367e4f",
+      "question": "\nQuestion: What is the purpose of the High Accuracy Direction Finding system developed by DRDO?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "For Indian Air Force's Su-30 MKIs to accurately determine the direction of signals.",
+      "predicted_answer": " The High Accuracy Direction Finding system (HADF) developed by DRDO is intended to be used for the Indian Air Force's Su-30 MKIs, specifically for the \"Siva\" pod capable of supersonic carriage.",
+      "question_tokens": 27,
+      "output_tokens": 46
+    },
+    {
+      "id": "8ec3d3dc7cff808c2c729f985499118d5a3eab3ea561e1eaa1734e02950044c9",
+      "question": "\nQuestion: What is the name of the long-range tactical strike system developed by DRDO?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Prahaar.",
+      "predicted_answer": " Pralay",
+      "question_tokens": 27,
+      "output_tokens": 4
+    }
+  ]
+}

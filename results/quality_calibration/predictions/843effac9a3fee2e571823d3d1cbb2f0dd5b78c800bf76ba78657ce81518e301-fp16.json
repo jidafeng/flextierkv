@@ -1,0 +1,84 @@
+{
+  "id": "843effac9a3fee2e571823d3d1cbb2f0dd5b78c800bf76ba78657ce81518e301",
+  "precision": "fp16",
+  "context_tokens": 24357,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "bd9c6130d544e28813de51a98de6673aa0e1e4f665307c079438b06c1088d389",
+      "question": "\nQuestion: What did Philip do to prevent several Templars' participation in the trials?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "He burned several Templars at the stake.",
+      "predicted_answer": " Philip IV of France prevented several Templars' participation in the trials by ordering the arrest and imprisonment of the Templars, and then later ordering the execution of the Templars who had confessed to heresy.",
+      "question_tokens": 26,
+      "output_tokens": 42
+    },
+    {
+      "id": "6d627588dff5392b0e28aa4612c6752273cfbfed5d88d8f8e0e4cbdd343bcef9",
+      "question": "\nQuestion: What happened during the sack of the city?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Hundreds were slaughtered as the Mamluks surged in.",
+      "predicted_answer": " The sack of the city of Acre, which was the last major stronghold of the Crusaders in the Holy Land, occurred in 1291. The city was captured by the Mamluk sultan Baibars, who had been the leader of the Muslim world since the 1250s. Baibars",
+      "question_tokens": 20,
+      "output_tokens": 64
+    },
+    {
+      "id": "b464ce4d531bbf29815df356f52c1910f59775b271227410ad8a6a8fcca0af49",
+      "question": "\nQuestion: Why did the Siege of Nicaea drag on for several years?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Ottomans lacked the ability to control access to the town through the lakeside harbour.",
+      "predicted_answer": " The Siege of Nicaea dragged on for several years due to a combination of factors, including:\n\n1. **Lack of effective Ottoman control**: The Ottomans lacked the ability to control access to the town through the lakeside harbour, which made it difficult for them to launch a successful siege.\n2. **",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "58a6c3c1e4a731318e6ff9d87cf79c19cb0d18009857d66c28671a98fa8971cf",
+      "question": "\nQuestion: Who condemned the Shepherds' Crusade?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "John XXII.",
+      "predicted_answer": " Philip V of France.",
+      "question_tokens": 21,
+      "output_tokens": 6
+    },
+    {
+      "id": "0c5b46defbe97c71fdb2dabf3d49afc94ff20923ed4e7a8687411446f9a41158",
+      "question": "\nQuestion: When did the Hospitaller conquest of Rhodes take place?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "1306–1310.",
+      "predicted_answer": "1306–1310",
+      "question_tokens": 23,
+      "output_tokens": 6
+    },
+    {
+      "id": "93fd40c25c0e0cc43e77adce619d4843897ace3fe9767b8d9a3b237b36758455",
+      "question": "\nQuestion: What was the purpose of the embassy led by Buscarello de Ghizolfi?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To establish a Franco-Mongol alliance.",
+      "predicted_answer": " The purpose of the embassy led by Buscarello de Ghizolfi was to persuade the pope to support a crusade to the Holy Land.",
+      "question_tokens": 30,
+      "output_tokens": 32
+    },
+    {
+      "id": "1a6c7cacfa8f2385f4e664590a8e8501f31a7bed201ee4ef2fc6a7ca5b847927",
+      "question": "\nQuestion: When was William's forces defeated at the Battle of Pelagonia?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In September 1259.",
+      "predicted_answer": "1259",
+      "question_tokens": 25,
+      "output_tokens": 3
+    },
+    {
+      "id": "5a030ca5d65ab561244ffd2b0298998675f2e4b0aaa1383b612de60a0500a3a4",
+      "question": "\nQuestion: When did Öljaitü send an embassy led by Buscarello de Ghizolfi to the pope and kings of England and France?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In April 1305.",
+      "predicted_answer": "1303",
+      "question_tokens": 41,
+      "output_tokens": 3
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "b285e5f7d4032e9c2ea0af8f1a0fcf4b6e16e87a45d494205b018b5cd1bebdc9",
+  "precision": "int8",
+  "context_tokens": 20584,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "9d70af4980a7247bc67f3f1c1322229637f8cec9346b8d849e51ceb521654bfb",
+      "question": "\nQuestion: When is the memorial of Saint Rafał Kalinowski?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "November 20th.",
+      "predicted_answer": "3 November",
+      "question_tokens": 24,
+      "output_tokens": 3
+    },
+    {
+      "id": "612f6b1a83efa8dd65193feb71b5955be7129b69290a356d5a846d03879dfbb0",
+      "question": "\nQuestion: When is the Solemnity of Our Lady of Guadalupe?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "12 December.",
+      "predicted_answer": "15 May: Saint Isidore the Laborer",
+      "question_tokens": 26,
+      "output_tokens": 11
+    },
+    {
+      "id": "024f872541105212bb76b9b42270acab641dc11c17d4cc595342461b0ff5ae9e",
+      "question": "\nQuestion: When is the Solemnity of Saint David celebrated?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "1st March.",
+      "predicted_answer": "3 May: Exaltation of the Holy Cross – Feast",
+      "question_tokens": 22,
+      "output_tokens": 13
+    },
+    {
+      "id": "68788a37e661170bc883af34e2cccad7b04f0066109c6c4bf4109b14dc9bcf65",
+      "question": "\nQuestion: Who are the saints remembered on 19th December?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Dominic Bùi Văn Úy, Francis Hà Trọng Mậu, Thomas Nguyễn Văn Đệ, Augustine Nguyễn Văn Mới and Stephen Nguyễn Văn Vinh.",
+      "predicted_answer": "19th December is observed as the Feast of the Immaculate Heart of Mary in the Catholic Church.",
+      "question_tokens": 22,
+      "output_tokens": 22
+    },
+    {
+      "id": "618e371684716594da7d0e8cba4b92400e3e56e6bb92f8b23795d26f71d8a4a5",
+      "question": "\nQuestion: What is celebrated on 2 July?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Visitation of the Blessed Virgin Mary – Feast.",
+      "predicted_answer": "2 July is celebrated as Our Lady of Itatí, a feast in the Catholic Church.",
+      "question_tokens": 19,
+      "output_tokens": 20
+    },
+    {
+      "id": "31d54bc03781e7994d65cd95d26edbbc93e5e6f0fe9ccf8a9077eb450f3c1f1f",
+      "question": "\nQuestion: Who is celebrated on 19 August?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Saint Bernard of Clairvaux, abbot and doctor of the Church – Memorial.",
+      "predicted_answer": " Saint Roch",
+      "question_tokens": 19,
+      "output_tokens": 3
+    },
+    {
+      "id": "9c261e3cd8d2aa694e65851812cc40417dab9b21240f0a026a86c0ae249bff84",
+      "question": "\nQuestion: What is the significance of Saint Benedict?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Saint Benedict is an abbot and the Patron of Europe, celebrated on July 11 as a Feast.",
+      "predicted_answer": " Saint Benedict is a significant figure in Christian history and is revered for his contributions to the Catholic Church. He is often considered the \"Father of Western Monasticism\" and is credited with establishing the Rule of St. Benedict, a set of guidelines for monastic life that has been followed by many monasteries and convent",
+      "question_tokens": 19,
+      "output_tokens": 64
+    },
+    {
+      "id": "e3ae0de5c8b0202d1484fd5213a0b6507c321b92a7fed859b41f74bd880bf365",
+      "question": "\nQuestion: Who is celebrated on August 9th?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Saint Teresa Benedicta of the Cross, virgin and martyr.",
+      "predicted_answer": " Saint Teresa Benedicta of the Cross (Edith Stein), virgin and martyr",
+      "question_tokens": 20,
+      "output_tokens": 16
+    }
+  ]
+}

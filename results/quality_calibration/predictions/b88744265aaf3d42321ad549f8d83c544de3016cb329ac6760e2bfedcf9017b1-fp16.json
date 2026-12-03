@@ -1,0 +1,84 @@
+{
+  "id": "b88744265aaf3d42321ad549f8d83c544de3016cb329ac6760e2bfedcf9017b1",
+  "precision": "fp16",
+  "context_tokens": 17145,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "ef31b650e036607e5d5a0d58bf869a76d8efa61017a399484e9a051f17859694",
+      "question": "\nQuestion: In which match was List involved in Auckland's second try?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Match against Otago on September 15.",
+      "predicted_answer": " In Auckland's second test, List was involved in the second try.",
+      "question_tokens": 23,
+      "output_tokens": 15
+    },
+    {
+      "id": "d17ba3dee5a75225537fa8b33f64539dfec1ab002af60ac27cbdcd2526a9db4c",
+      "question": "\nQuestion: How many test matches did Claude List play for New Zealand?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "3.",
+      "predicted_answer": "3 test matches for New Zealand.",
+      "question_tokens": 23,
+      "output_tokens": 8
+    },
+    {
+      "id": "3016bd886d632af0c218e86494e7cc7d7cdd0194a6a539b3b7cbd6ca363c5ff6",
+      "question": "\nQuestion: How did List perform in Marist's win over Newton?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "List impressed with his strong runs and also kicked forcefully.",
+      "predicted_answer": " List scored a try in Marist's 30–8 win over Newton on June 28, 1936.",
+      "question_tokens": 23,
+      "output_tokens": 25
+    },
+    {
+      "id": "407da9fdf295d62431c2a435e319f9adeddcf4e3fd3040309ee5e7077848f1dd",
+      "question": "\nQuestion: In which position did List play in the third test?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "On the right wing.",
+      "predicted_answer": "3rd Grade Centre Three Quarter",
+      "question_tokens": 22,
+      "output_tokens": 7
+    },
+    {
+      "id": "d66f05e776761ca18898d7a86147acf808671f47e04331edd5131d346f663c03",
+      "question": "\nQuestion: What was Claude List's weakness according to the Auckland Star?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Weak handling at times.",
+      "predicted_answer": " He was said to have \"dropped passes when tries looked possible\" and was also criticized for holding on when the wing could have improved the positions.",
+      "question_tokens": 23,
+      "output_tokens": 31
+    },
+    {
+      "id": "61733a732ea5a282dbd33ae9515a2cf3110a5ea2308b1c041fd63d88bc68a89b",
+      "question": "\nQuestion: Did Claude List play in the Roope Rooster knockout competition?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Yes.",
+      "predicted_answer": " Yes, Claude List played in the Roope Rooster knockout competition.",
+      "question_tokens": 24,
+      "output_tokens": 15
+    },
+    {
+      "id": "5709b6d573eaf0e254e1387326bdf6c5fc1f3272f1b10c511d8d0d59a442be9c",
+      "question": "\nQuestion: How many tries did List score in the Auckland side's win against South Auckland side?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "3.",
+      "predicted_answer": "3",
+      "question_tokens": 28,
+      "output_tokens": 2
+    },
+    {
+      "id": "362e36f3aeb88d21579eb879e07f073a9c330548cdde4703795fa9962f9f795b",
+      "question": "\nQuestion: Who scored the first try for Brisbane?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Trevor Hall.",
+      "predicted_answer": " List scored the first try for Brisbane.",
+      "question_tokens": 19,
+      "output_tokens": 9
+    }
+  ]
+}

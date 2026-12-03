@@ -1,0 +1,84 @@
+{
+  "id": "9ffb45bbde7bd4bc86e8706ee66ebcb44c8fbcd1a8c3a6d1e5ceff8484b26c91",
+  "precision": "int4",
+  "context_tokens": 14734,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "5bfb35c2608948f1af97aa3f81da7bd9f766b1b991771bfd641449659e697015",
+      "question": "\nQuestion: What were some criticisms of ABC's coverage?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Critics criticized ABC's camera work and choice of announcers.",
+      "predicted_answer": " Several criticisms of ABC's coverage of baseball were mentioned in the provided long texts. Some of the criticisms include:\n\n1. Lack of local coverage: ABC was criticized for not providing local coverage of baseball games, particularly in smaller markets. This was due to the network's focus on national appeal and the fact that local teams were",
+      "question_tokens": 20,
+      "output_tokens": 64
+    },
+    {
+      "id": "1a862b227312149ca9061d73ea40d0b107032892bc0221afe1b8b22653f4b49f",
+      "question": "\nQuestion: How many Monday night games did ABC show in 1976?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "16 Monday night games.",
+      "predicted_answer": "8. In 1976, ABC aired 8 Monday night games.",
+      "question_tokens": 24,
+      "output_tokens": 16
+    },
+    {
+      "id": "9cb947ba751781035036ea9838da409d0221c764fde34913631385e5e0361c19",
+      "question": "\nQuestion: Who was the No. 1 baseball play-by-play man for ABC during Bender's time?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Al Michaels.",
+      "predicted_answer": " Al Michaels",
+      "question_tokens": 30,
+      "output_tokens": 3
+    },
+    {
+      "id": "9082967a05621fa86830411acda5619eddfc225e1d2478f7055d79039b998ab6",
+      "question": "\nQuestion: What is one part of the scenario?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The resumption of the World Series.",
+      "predicted_answer": "1989.",
+      "question_tokens": 19,
+      "output_tokens": 4
+    },
+    {
+      "id": "e28fdd4a263c33da518e8394e9843bac6b23ada55a7093701a09a9d9e83cddad",
+      "question": "\nQuestion: How did ABC capture the images of the damage to the Bay Bridge?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "ABC used the blimp to capture the images of the damage to the Bay Bridge.",
+      "predicted_answer": " ABC captured the images of the damage to the Bay Bridge through a green ABC Sports telop graphic, which was displayed as the audio was switched to a telephone link during the 1989 Loma Prieta earthquake.",
+      "question_tokens": 25,
+      "output_tokens": 44
+    },
+    {
+      "id": "e2630971a1a0eb883f4799e317fee2569346d0d868258c1ccb3fa57bc3997c26",
+      "question": "\nQuestion: How did ESPN's Major League Baseball contract get affected in 1998?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "There was no affect.",
+      "predicted_answer": " In 1998, ESPN's Major League Baseball contract was affected due to the new National Football League contract. The new contract, which was signed in 1998, included a provision that ESPN would not be allowed to keep its playoffs rights, which meant that ESPN would no longer be able to broadcast the postseason games,",
+      "question_tokens": 26,
+      "output_tokens": 64
+    },
+    {
+      "id": "f2631f3a018a07a54617e513abffeb2d58020a8efba624dcb7ead62c411a9bff",
+      "question": "\nQuestion: What did ABC do during the 1988 Writers Guild of America strike?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "ABC moved up the start time for the early weeks of Monday Night Football.",
+      "predicted_answer": " ABC aired a one-hour special hosted by Al Michaels that announced the names of the players who were selected to play in the 1995 All-Star Game.",
+      "question_tokens": 26,
+      "output_tokens": 32
+    },
+    {
+      "id": "812ede5760e9f595c37b3ebe21d3d52d7cb1111ee547eef1336870460f7bb134",
+      "question": "\nQuestion: Which network televised the National League Division Series?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "NBC.",
+      "predicted_answer": " ABC.",
+      "question_tokens": 20,
+      "output_tokens": 3
+    }
+  ]
+}

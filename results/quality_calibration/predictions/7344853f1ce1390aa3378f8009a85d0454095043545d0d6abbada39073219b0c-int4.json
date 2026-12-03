@@ -1,0 +1,84 @@
+{
+  "id": "7344853f1ce1390aa3378f8009a85d0454095043545d0d6abbada39073219b0c",
+  "precision": "int4",
+  "context_tokens": 16460,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "9609b3ebc6599106aa5a6ae87335d5d98eb7bcb0d873856dbd6b1136e0024cf2",
+      "question": "\nQuestion: What was Pieter Geyl's argument about Belgian and Dutch historians such as Henri Pirenne?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Pieter Geyl argued that they had been led astray by hindsight bias.",
+      "predicted_answer": " Pieter Geyl argued that Belgian and Dutch historians such as Henri Pirenne had been led astray by hindsight bias.",
+      "question_tokens": 32,
+      "output_tokens": 27
+    },
+    {
+      "id": "77413eac5a21ae9c09afe5fbacd83cae97b39a2a40972b7ac0f5926aed654067",
+      "question": "\nQuestion: What prevented Van Vloten from reviewing the latest insights from Dutch historiographers?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "His lack of Dutch-language knowledge.",
+      "predicted_answer": " Van Vloten was utterly critical of Fruin's review of the book \"De thien eerste Boecken der Nederlandsche oorloge\" (The first book of the Dutch Revolt) by Hooft, and he expressed his dissatisfaction with Fruin's review in the preface",
+      "question_tokens": 28,
+      "output_tokens": 64
+    },
+    {
+      "id": "eef7fbb286513e7d7d4040099d6c9fa0079856776a737dffa2608455d43dfd75",
+      "question": "\nQuestion: What was the primary motive for the Revolt according to Grotius?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The maintenance of privileges and serving their own financial interests, rather than the struggle for faith.",
+      "predicted_answer": " The primary motive for the Revolt was not the struggle for faith (orthodox Calvinism), but the (sometimes selfish) political considerations of the cities, nobility, and provinces, namely, the maintenance of their privileges and serving their own (financial) interests.",
+      "question_tokens": 26,
+      "output_tokens": 54
+    },
+    {
+      "id": "72bf3e8a6400b1da59e7a159205cf107075de8feb7d3e6263c1664ac8909ff7c",
+      "question": "\nQuestion: What happened in the eighteenth century regarding the sources of the Eighty Years' War?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In the eighteenth century, the collection of sources from the time of the Eighty Years' War became more important.",
+      "predicted_answer": " In the 18th century, the collection of sources from the time of the Eighty Years' War became more important. The compilation of Jan Wagenaar from the mid-18th century became a standard work for that time, and as a result, contemporary writers receded more into the background. \n\nIn the",
+      "question_tokens": 29,
+      "output_tokens": 64
+    },
+    {
+      "id": "954145cc6bb29fbdf2e4c5ab0d7ad68736c5ea27fcf49d216dd16597e75adeda",
+      "question": "\nQuestion: What was the outcome of the cooperation between the lesser nobility and merchant class in the rebellion?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The lesser nobility declined and the merchant class acquired a dominating position in the Republic.",
+      "predicted_answer": " The cooperation between the lesser nobility and merchant class in the rebellion led to a gradual decline in their influence and power, ultimately contributing to the establishment of a more centralized and authoritarian government in the Dutch Republic.\n\nIn the early years of the Eighty Years' War, the lesser nobility and merchant class played a crucial role",
+      "question_tokens": 30,
+      "output_tokens": 64
+    },
+    {
+      "id": "8dfe49653820ca9dd82ebf5a5b1e796322ef6aa962a03284aad8c0e34fafa7e9",
+      "question": "\nQuestion: What story's historicity has decreased?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A story about Orange.",
+      "predicted_answer": "42. Der Frieden von Cateau-Cambrésis 1559, also known as the Treaty of Cateau-Cambrésis, has been questioned by some historians due to its alleged role in the Spanish Inquisition. However, most historians agree that the treaty was not a Spanish Inquisition, but",
+      "question_tokens": 19,
+      "output_tokens": 64
+    },
+    {
+      "id": "9db73993d83f0a0f6988c6d84a12f0e3d1c00bf99fe7631d6ba4a5d571bc9fa9",
+      "question": "\nQuestion: What was the reason behind the Dutch breakthroughs during the Ten Years?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The bulk of the Spanish army under Parma being tied up in France.",
+      "predicted_answer": " The Dutch breakthroughs during the Ten Years (1588-1598) were primarily due to the military performance of the Dutch Republic under the leadership of Prince Maurice of Orange, who was a skilled military strategist and diplomat. He successfully managed to defeat the Spanish Armada in 1588, which was a crucial turning point",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "f1456ec4cbbd31fb78d87793144e8a38beed47cdebf21b42a8a9d92a81c35104",
+      "question": "\nQuestion: What is the debate among historians regarding the existence of the royal Catholic conspiracy?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Some historians believe it is historical, while others argue that it is part of Protestant propaganda promoted by William of Orange.",
+      "predicted_answer": " The debate among historians regarding the existence of the royal Catholic conspiracy, also known as the \"Spanish Inquisition\" conspiracy, revolves around the alleged involvement of the Spanish monarchs, Philip II of Spain and his son Philip III, in a plot to exterminate all Protestant \"heretics\" in the Netherlands and the rest of",
+      "question_tokens": 26,
+      "output_tokens": 64
+    }
+  ]
+}

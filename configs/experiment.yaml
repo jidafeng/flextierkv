@@ -1,0 +1,54 @@
+model:
+  id: meta-llama/Llama-3.2-1B-Instruct
+  revision: "9213176726f574b556790deb65791e0c5aa438b6"
+  dtype: float16
+  attention_backend: sdpa
+  batch_size: 1
+  do_sample: false
+  max_new_tokens: 64
+
+dataset:
+  name: loogle
+  repository: simonjegou/loogle
+  data_dir: shortdep_qa
+  revision: "6e3eaf28d24ce34933170c85de36be2448d0d2a7"
+  parquet_sha256: "1c7b8e770751b66eceb07e037ee59f0d7424b37fd209793e0db80ded179144a5"
+  seed: 42
+  calibration_fraction: 0.70
+  # Lower bounds are exclusive and upper bounds are inclusive.
+  context_token_bins:
+    - [2048, 4096]
+    - [4096, 8192]
+    - [8192, 16384]
+    - [16384, 32768]
+
+tiers:
+  # Ordered from fastest hit latency to lowest persistent memory.
+  candidates:
+    - vram_fp16
+    - vram_int8
+    - vram_int4
+    - cpu_int8
+    - cpu_fp16
+    - recompute
+  int4_group_size: 32
+  use_pinned_memory: true
+  use_cuda_stream_pipeline: true
+
+hardware:
+  target_gpu: NVIDIA GeForce RTX 3070
+  safety_margin_mib: 512
+  profile_context_lengths: [4096, 8192, 16384, 32768]
+  profile_question_tokens: 64
+  profile_answer_tokens: 64
+  profile_repeats: 5
+
+policy:
+  max_quality_loss: 0.03
+  relative_latency_tie_tolerance: 0.02
+  # Multi-document serving pool budgets (MiB) for live RTX 3070 trace experiments.
+  default_vram_cache_budget_mib: 2048
+  default_ram_cache_budget_mib: 32768
+
+lossy_baseline:
+  quality_profile: profiles/baseline_kvpress_merging_knorm_quality.json

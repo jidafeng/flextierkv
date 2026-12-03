@@ -1,0 +1,84 @@
+{
+  "id": "ecc426479a17356329ac8e8914f3356689deaaa2bd044f41a1fa802d19c75c35",
+  "precision": "int4",
+  "context_tokens": 14945,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "06c5fc5610184084132863f0f4a9afe67d8fe027e36bdaa7f9cb59d3fcec4f45",
+      "question": "\nQuestion: What was the reason for NBC's declining ratings in the early 2000s?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Due to increased competition from cable television, home video, video games, and the Internet.",
+      "predicted_answer": " The decline in NBC's ratings in the early 2000s was largely due to the network's failure to generate any new primetime hits during the 2008-09 season, despite the success of its Sunday night lineup, including the popular show \"Law & Order: Special Victims Unit\".",
+      "question_tokens": 28,
+      "output_tokens": 60
+    },
+    {
+      "id": "15c62d11696a736c8a33e3fb5ff25e332742268d5199d4dd59393f86c5f10386",
+      "question": "\nQuestion: What complaint did the Mutual Broadcasting System file against NBC?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Complaint to the Federal Communications Commission (FCC) claiming it ran into difficulties trying to establish new radio stations in a market largely controlled by NBC and the Columbia Broadcasting System (CBS).",
+      "predicted_answer": " The Mutual Broadcasting System filed a complaint to the Federal Communications Commission (FCC) claiming that NBC's two networks and its owned-and-operated stations dominated audiences, affiliates, and advertising in American radio.",
+      "question_tokens": 22,
+      "output_tokens": 41
+    },
+    {
+      "id": "cab9e3222b87597196de611be0e64591d61a02a13000076c0d3af943c4d03fe9",
+      "question": "\nQuestion: What was the first program to air all episodes in color on NBC?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Marriage.",
+      "predicted_answer": " The Marriage",
+      "question_tokens": 25,
+      "output_tokens": 3
+    },
+    {
+      "id": "51926fc622148e2ff7596a829c54a8f1fa8a70e9b624a1b63c77b7417fbe21a1",
+      "question": "\nQuestion: Did the removal of The Jay Leno Show from its prime time schedule have any impact on the network's ratings?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " Yes, the removal of The Jay Leno Show from its prime time schedule had almost no impact on the network's ratings.",
+      "question_tokens": 34,
+      "output_tokens": 26
+    },
+    {
+      "id": "f001dfa67d18b2a52c432b93beec45fb2c18fb751e3a1ddcfd5b548d9e0494b6",
+      "question": "\nQuestion: Which sitcoms were included in NBC's experimental sitcom lineup for Thanksgiving weekend in 1987?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Night Court, Beverly Hills Buntz, Family Ties and My Two Dads.",
+      "predicted_answer": " The Voice, Beverly Hills Buntz, Family Ties, and My Two Dads",
+      "question_tokens": 30,
+      "output_tokens": 19
+    },
+    {
+      "id": "024182bb7cd84b2d5efb0a287777ee2c8884eca55999bbd35b0c2587320b241d",
+      "question": "\nQuestion: What was the first feature-length film produced for television?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "See How They Run.",
+      "predicted_answer": " See How They Run (1964), which was the first feature-length film produced for television.",
+      "question_tokens": 22,
+      "output_tokens": 20
+    },
+    {
+      "id": "bcdf7ce648b7c71f28d96b1c3d53e4c717fa3df2fda6b85b71f57c25af192f68",
+      "question": "\nQuestion: Who was closely identified with NBC?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "David Sarnoff.",
+      "predicted_answer": " David Sarnoff",
+      "question_tokens": 18,
+      "output_tokens": 5
+    },
+    {
+      "id": "a3914a1b3b257f36ce4cafde84bad033b6cc69ec1d940eac3f1fdec9479c49ec",
+      "question": "\nQuestion: What was one successful show for NBC during the 2015–16 season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Superstore.",
+      "predicted_answer": " Chicago Med",
+      "question_tokens": 27,
+      "output_tokens": 3
+    }
+  ]
+}

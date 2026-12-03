@@ -1,0 +1,84 @@
+{
+  "id": "b6254bf2f1cbedea654c3932f9934f1a6f97cd61fc419eb8cc29e765adc125a8",
+  "precision": "fp16",
+  "context_tokens": 13920,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "52aac63af6a9f28cd706578317766eca6cc666be07d7042cd2e5cf139de6185e",
+      "question": "\nQuestion: What caused delays in the construction of the separation building, 221-T?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Delays in delivery of critical equipment such as stainless steel pipe and the 10-ton crane.",
+      "predicted_answer": " The delay in the construction of the separation building, 221-T, was caused by the difficulty in meeting the deadlines due to the complexity of the process and the need for skilled labor.",
+      "question_tokens": 26,
+      "output_tokens": 38
+    },
+    {
+      "id": "729b23a077b55285bdabf1173d75c914e584b75aae28b45a08699a439fe00f86",
+      "question": "\nQuestion: What was the completion status of the work in the 100-E area by the end of April 1944?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Six percent complete.",
+      "predicted_answer": "100-E was completed in February 1945.",
+      "question_tokens": 34,
+      "output_tokens": 11
+    },
+    {
+      "id": "c6cda980b3e3bc2891cee826167e55d803e15e02b7ef0fdfbba8f617ae9c82d1",
+      "question": "\nQuestion: What were the different areas earmarked for in the land acquisition project?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Area C was earmarked for the workers' village, Area D was earmarked for production plants, and two parcels of land designed as Area E would be acquired only if necessary.",
+      "predicted_answer": " The land acquisition project at Hanford, California, involved several areas earmarked for different purposes. \n\n1. **Hanford Engineer Works**: This was the site designated for the operating village and the main production facility of the Manhattan Project. It was chosen for its remote location, access to water, and proximity to the Columbia",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "4eb0df911136be93ef94fbfef4a8fff7ca26b9983bdd6b634a34706d0b94e497",
+      "question": "\nQuestion: What was the average number of settlements per month between March and October 1943?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "108.",
+      "predicted_answer": "108 per month.",
+      "question_tokens": 28,
+      "output_tokens": 5
+    },
+    {
+      "id": "fe5bc3c1b9039fb665597e1cd3170e273bcbfa5ab83d780c2ac5c2b4fb62d53c",
+      "question": "\nQuestion: Why did Groves postpone taking physical possession of properties under cultivation?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To allow farmers to harvest the crops they had already planted.",
+      "predicted_answer": " Groves postponed taking physical possession of properties under cultivation to prevent the loss of crops and maintain the security of the war effort.",
+      "question_tokens": 24,
+      "output_tokens": 26
+    },
+    {
+      "id": "0893c8aaecca49205bf3b7a2f2366363c339390070a993549bccfb208f2085d9",
+      "question": "\nQuestion: Where did Pehrson open an office?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Pasco High School.",
+      "predicted_answer": "16 March 1943",
+      "question_tokens": 20,
+      "output_tokens": 6
+    },
+    {
+      "id": "2653f777de90cd01429624cc7d249aaea0e928447d8cd51f9c8290084d1f9c82",
+      "question": "\nQuestion: Did the reactors have any moving parts?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " Yes, the reactors at the Hanford Engineer Works had moving parts.",
+      "question_tokens": 19,
+      "output_tokens": 15
+    },
+    {
+      "id": "587eba0d126d6e032df3140270a948334efada2c6752b9931fa22a0cb36dc662",
+      "question": "\nQuestion: Where were the separation units located?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "200-W and 200-E.",
+      "predicted_answer": "200-W and 200-E were the separation units located at 200-W, with about 1 mile (1.6 km) between them, and one at 200-E.",
+      "question_tokens": 18,
+      "output_tokens": 38
+    }
+  ]
+}

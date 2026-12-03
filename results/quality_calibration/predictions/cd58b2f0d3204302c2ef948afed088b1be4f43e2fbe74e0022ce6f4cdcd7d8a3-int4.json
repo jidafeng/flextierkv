@@ -1,0 +1,84 @@
+{
+  "id": "cd58b2f0d3204302c2ef948afed088b1be4f43e2fbe74e0022ce6f4cdcd7d8a3",
+  "precision": "int4",
+  "context_tokens": 13459,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "a928ff5252014c552c5b82f680b620682d7c0df8cf3193a59b0af8c956138304",
+      "question": "\nQuestion: How many people donated blood after the shooting?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "2,000 people.",
+      "predicted_answer": "15 units of blood were sent to Uvalde via helicopter to be used in area hospitals after the shooting.",
+      "question_tokens": 20,
+      "output_tokens": 23
+    },
+    {
+      "id": "85bed5b7a8df3f5cbb3aa685f905cfb97f691b85330fe3988cd457213cf592b4",
+      "question": "\nQuestion: What was the response of the police officers inside the school during the shooting?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "They made 'no effort' to breach the room where Ramos was located.",
+      "predicted_answer": " The police officers inside the school during the shooting made \"no effort\" to breach the room where Ramos was located, according to the Texas Department of Public Safety (DPS). They waited for tactical units to arrive, but ultimately did not breach the classroom doors, despite having the keys to do so.",
+      "question_tokens": 26,
+      "output_tokens": 61
+    },
+    {
+      "id": "719cf29ecfbe2f0a74dfaabd950c1d39bcc83d4267280ebc69d81140ac9041ae",
+      "question": "\nQuestion: Why was one mother arrested and handcuffed?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Because she drove to the school after hearing about the shooting.",
+      "predicted_answer": " The mother was arrested and handcuffed because she drove to the Uvalde school after hearing about the shooting and was told by law enforcement that she could not pick up her children until all Robb Elementary School students were accounted for. The school district had canceled school activities and bus services, and parents were being held at the",
+      "question_tokens": 20,
+      "output_tokens": 64
+    },
+    {
+      "id": "7313754299f1e1bf748e864365031282e8d5003f56ff1a61251cb5c91f37f147",
+      "question": "\nQuestion: Did Ramos have a girlfriend and where did she live?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Yes.",
+      "predicted_answer": " According to the text, there is no information provided about Ramos having a girlfriend. It is mentioned that he had a girlfriend, but the details about her are not provided.",
+      "question_tokens": 22,
+      "output_tokens": 35
+    },
+    {
+      "id": "83f7e07cedc812bd4804918ecfe46e2735af157fdaa64a1e768b21ffb12540e0",
+      "question": "\nQuestion: What actions did the police take against parents trying to enter the school?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The police pepper-sprayed a parent and tackled the father of another student who were trying to enter the school.",
+      "predicted_answer": " The police took several actions against parents trying to enter the school. Initially, parents were not allowed to enter the school due to concerns about their safety. However, when they were told that the school year had concluded for the entire district, and that students and staff would move to a new campus, parents were allowed to enter",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "c93ffdec81557bed1d0d67d15392fa0a3d5dbd39f3b742a054ecb53e41550c9c",
+      "question": "\nQuestion: How many students died in classroom 111?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "11 students.",
+      "predicted_answer": "11 students died in classroom 111 during the Uvalde Elementary School shooting.",
+      "question_tokens": 20,
+      "output_tokens": 17
+    },
+    {
+      "id": "a866f65a563979716b4a68cabdc863a317f2aff7b702157c6f573c7d5eb23dce",
+      "question": "\nQuestion: Who made the decision to wait for tactical units to arrive?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Pedro Arredondo.",
+      "predicted_answer": " Pedro \"Pete\" Arredondo, the Uvalde Consolidated Independent School District Police Department (UCISD) police chief, made the decision to wait for tactical units to arrive.",
+      "question_tokens": 23,
+      "output_tokens": 40
+    },
+    {
+      "id": "6aa03c63c9ed3efefa5a278aebce1380534e49d9d59f08c09ba7f63a8a77df53",
+      "question": "\nQuestion: What did Mayor McLaughlin announce on June 21?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Robb Elementary School building would be demolished.",
+      "predicted_answer": " The Uvalde Consolidated Independent School District Police Department (UCISD PD) had decided that the Robb Elementary School building would no longer be used as a school, with students and staff moving to a new campus.",
+      "question_tokens": 23,
+      "output_tokens": 46
+    }
+  ]
+}

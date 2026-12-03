@@ -1,0 +1,84 @@
+{
+  "id": "e575ebb17a788642e8853c48324f76e4eb3bcc89db7b6287a04ae8c071cb126b",
+  "precision": "int8",
+  "context_tokens": 14378,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "59dd0ef7d09476ea36cd78bbde27166d20b06d06c381e649673a7faf9790bcb7",
+      "question": "\nQuestion: What caused the massive traffic tie-ups in Akron?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Icy pavement and blowing snow.",
+      "predicted_answer": " The massive traffic tie-ups in Akron were caused by icy pavement, which prevented salt from melting the ice on the roads.",
+      "question_tokens": 21,
+      "output_tokens": 25
+    },
+    {
+      "id": "5811a53c79241e51b97e572dc7ec3e03ac189e4600e6718dbcd802acc6df8bd2",
+      "question": "\nQuestion: Why were police posted at the edges of towns and villages?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Police were posted at the edges of towns and villages advising people it was unsafe to drive into the snow-drifted countryside.",
+      "predicted_answer": " Police were posted at the edges of towns and villages to assist in emergencies, such as delivering food and fuel to stranded motorists, transporting medical patients, and delivering medications.",
+      "question_tokens": 23,
+      "output_tokens": 34
+    },
+    {
+      "id": "c50ea66f6f93ee5e08fc26b4098a7644762b7cc75f6cd19a4954d8f487d187dd",
+      "question": "\nQuestion: How much snow was deposited in Central Ontario on January 26 and January 28-29?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "15.2 centimetres on January 26 and 25.7 centimetres on January 28-29.",
+      "predicted_answer": "15.7 inches (40 cm) of snow was deposited in Central Ontario on January 26 and 29.",
+      "question_tokens": 30,
+      "output_tokens": 24
+    },
+    {
+      "id": "6dd31aef90a125eb0bdf146f0adb0527b0bcc5dbae811e3e5f5a33c51daf27b1",
+      "question": "\nQuestion: How many people did the hotel in Lucan accommodate?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "240 persons.",
+      "predicted_answer": "270 students.",
+      "question_tokens": 22,
+      "output_tokens": 4
+    },
+    {
+      "id": "63e7bfe9ff54b007a4f7c770c783e06bec514e7f66d65b55cde7325300f5c238",
+      "question": "\nQuestion: How many fatalities were caused by the blizzard in west-central New York?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Seven.",
+      "predicted_answer": "7 fatalities were caused by the blizzard in west-central New York.",
+      "question_tokens": 26,
+      "output_tokens": 15
+    },
+    {
+      "id": "23d09033fe786bed8c11fc54baaf98109740116c70b3a4bb2699b4a99bc4ca41",
+      "question": "\nQuestion: How many people died due to the storms?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "34 people.",
+      "predicted_answer": "19 fatalities were reported in the US due to the storms.",
+      "question_tokens": 20,
+      "output_tokens": 13
+    },
+    {
+      "id": "e3cbbe6adc2f75242d7d20788529cc6ffc3e4f1a35cbaed604a38551a3d203f8",
+      "question": "\nQuestion: When did the blizzard first arrive in Ontario?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The evening of January 25.",
+      "predicted_answer": " January 26",
+      "question_tokens": 21,
+      "output_tokens": 4
+    },
+    {
+      "id": "4afd661232acc7502899875cace0bd970c47d09eacdebdcd2253c20dcb3e6c18",
+      "question": "\nQuestion: What was the most dangerous aspect of the blizzard in Montreal?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The consistent wind which created white-out conditions.",
+      "predicted_answer": " The most dangerous aspect of the blizzard in Montreal was the consistent 40 to 50 km/h (25 to 31 mph) wind, which created white-out conditions (visibility 0 to 400 metres [0.00 to 0.25 mi]) for most of 16 consecutive hours from 1 a",
+      "question_tokens": 24,
+      "output_tokens": 64
+    }
+  ]
+}

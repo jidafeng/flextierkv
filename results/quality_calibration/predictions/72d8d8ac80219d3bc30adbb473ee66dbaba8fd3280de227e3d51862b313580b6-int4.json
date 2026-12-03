@@ -1,0 +1,84 @@
+{
+  "id": "72d8d8ac80219d3bc30adbb473ee66dbaba8fd3280de227e3d51862b313580b6",
+  "precision": "int4",
+  "context_tokens": 16065,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "a645667579cbff4bb12bf3f17bd92bdb8db309ef21d8ecba891fcbb7174b4c33",
+      "question": "\nQuestion: What did Ukraine invoke in response to the unusual military activities near its territory?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Chapter III (risk reduction) of the Vienna Document.",
+      "predicted_answer": " Ukraine invoked Paragraph 16 of the Vienna Document, which requests Russia to provide \"detailed explanations on military activities in the areas adjacent to the territory of Ukraine and in the temporarily occupied Crimea\".",
+      "question_tokens": 26,
+      "output_tokens": 39
+    },
+    {
+      "id": "d63f7d418ef62f6005a03889b294f5e4fa21d6efc6777ae421124a74474224af",
+      "question": "\nQuestion: What did Kyrylo Budanov accuse Russia of in November 2021?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Conspiring several protests against COVID-19 vaccination in Kyiv to destabilize the country.",
+      "predicted_answer": " Kyrylo Budanov, the chief of Ukraine's military intelligence, accused Russia of preparing \"provocations\" against Russian soldiers stationed at Transnistria, a breakaway unrecognized state internationally considered part of Moldova, to create a casus belli for a Russian invasion of Ukraine.",
+      "question_tokens": 28,
+      "output_tokens": 58
+    },
+    {
+      "id": "3e608e72ed56e8decb9c499941cff5fe018ec9b624c98323d74d02226f988c68",
+      "question": "\nQuestion: Who announced sanctions on Russian banks and associates of Putin?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "UK Prime Minister Johnson.",
+      "predicted_answer": " The US government announced sanctions on banks and associates of Putin, including:\n\n1. Rossiya Bank\n2. Industrialny Sberegatelny Bank\n3. General Bank\n4. Promsvyazbank\n5. Black Sea Bank\n6. VEB.RF\n7. Promsvyazbank\n\n",
+      "question_tokens": 22,
+      "output_tokens": 64
+    },
+    {
+      "id": "08ae6be3c12d53f264424f4a9c80ddad6e89c0279a6327a3b3a29b54b26e7b44",
+      "question": "\nQuestion: What did Russia do on 21 February 2022?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Russia officially recognized the two breakaway regions in eastern Ukraine, the Donetsk People's Republic and the Luhansk People's Republic, as independent states, and deployed troops to Donbas, in a move interpreted as Russia's effective withdrawal from the Minsk Protocol.",
+      "predicted_answer": " Russia ordered additional Russian troops into Donbas, in what Russia called a \"peacekeeping mission\". Later on the same day, several independent media outlets confirmed that Russian forces were entering Donbas. On 22 February 2022, Ukrainian President Volodymyr Zelenskyy ordered reservists called up, while",
+      "question_tokens": 23,
+      "output_tokens": 64
+    },
+    {
+      "id": "db19dcad4314d2326bef14a249b5ad266c16117e3802927f3ff0d81fb1c14929",
+      "question": "\nQuestion: What did Ukraine invoke on 10 April 2021?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Paragraph 16 of the Vienna Document",
+      "predicted_answer": " Ukraine invoked Paragraph 16 of the Vienna Document, which requests Russia to provide \"detailed explanations on military activities in the areas adjacent to the territory of Ukraine and in the temporarily occupied Crimea\".",
+      "question_tokens": 23,
+      "output_tokens": 39
+    },
+    {
+      "id": "c049d3103954d084f542f4b51ecdb70fa4af674c7c4a4bdcbff9946255a88d9d",
+      "question": "\nQuestion: How did Russia view the talks between NATO and Russia?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Russia judged the talks to be unsuccessful.",
+      "predicted_answer": " Russia viewed the talks between NATO and Russia as a threat to its national security. In a statement, Russian Deputy Foreign Minister Sergei Ryabkov said that Russia would not allow anyone to drag out its \"security guarantees\" proposals. He also stated that Russia would not take any action to ensure a strategic balance and to eliminate unacceptable",
+      "question_tokens": 22,
+      "output_tokens": 64
+    },
+    {
+      "id": "901fc9d578afa05288ebf4797d9661c62d6ed0add5ccbf5e4c447a35f9f4471e",
+      "question": "\nQuestion: How many times did Putin postpone the invasion of Ukraine?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "At least three occasions.",
+      "predicted_answer": "3 times. According to the text, Putin postponed the invasion of Ukraine on at least three occasions.",
+      "question_tokens": 22,
+      "output_tokens": 21
+    },
+    {
+      "id": "6148501950fa079944a8201273c239f4f4b0955e4bbdfc2212174fd51b1f1a41",
+      "question": "\nQuestion: According to Ukrainian and Western analysts, what was the original objective or expectation of the invasion?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The commonly reached conclusion was that 'taking Kyiv in three days' had been the original objective or expectation of the invasion.",
+      "predicted_answer": " The original objective or expectation of the invasion was to capture the Ukrainian capital city of Kyiv within days, as stated by Ukrainian intelligence report written in Russian containing leaked information of an alleged meeting Putin had with oligarchs in the Urals, and by US intelligence official William J. Burns, who concluded that \"Instead of seizing",
+      "question_tokens": 29,
+      "output_tokens": 64
+    }
+  ]
+}

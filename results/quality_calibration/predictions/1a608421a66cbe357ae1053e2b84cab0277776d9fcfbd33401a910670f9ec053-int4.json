@@ -1,0 +1,84 @@
+{
+  "id": "1a608421a66cbe357ae1053e2b84cab0277776d9fcfbd33401a910670f9ec053",
+  "precision": "int4",
+  "context_tokens": 22219,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "e563dc9490803340930f11096066c75caf96620bd5489472005c02eb72c89753",
+      "question": "\nQuestion: What establishments were popular in the area around Puerta del Sol during the nineteenth and early twentieth centuries?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Cafés.",
+      "predicted_answer": " Several establishments were popular in the area around Puerta del Sol during the nineteenth and early twentieth centuries. Some of the most notable ones include:\n\n1. Café de Correos: This was a popular gathering place for officials, soldiers, and intellectuals.\n2. Café de la Montaña: This was a famous café that",
+      "question_tokens": 31,
+      "output_tokens": 64
+    },
+    {
+      "id": "5cdda2fcfca7b306f9bf164f4a39bf633eed77db1c851ddcd0176f83827609a9",
+      "question": "\nQuestion: What is the Casa de Cordero also known as?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Casa del Maragato.",
+      "predicted_answer": " Casa Cordero",
+      "question_tokens": 23,
+      "output_tokens": 5
+    },
+    {
+      "id": "08fd83a581b171dfea52fb29d45674a69229b92a30e82d6808fe129a19934ce2",
+      "question": "\nQuestion: What were the objectives of the renovation of Puerta del Sol?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To increase the pedestrian area, connect the Metro network with the Cercanías network, and remove the EMT stops.",
+      "predicted_answer": " The objectives of the renovation of Puerta del Sol were to increase the pedestrian area, reduce road traffic, complete the pedestrianization process of Calle del Arenal and Calle Montera, connect the Metro network with the Cercanías network, and remove the EMT stops.",
+      "question_tokens": 24,
+      "output_tokens": 58
+    },
+    {
+      "id": "342d13f5abc2b6dd358bd6bcf0d8f5a1d31f53d1f766def52aa646d89e9be16c",
+      "question": "\nQuestion: Why did Charles III create a service of serenos?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To address the constant complaint of the people of Madrid regarding the maintenance of the gas lighting system of the streets.",
+      "predicted_answer": " Charles III created a service of serenos (initially called \"faroleros\") to address the issue of maintaining the gas lighting system of the streets in Madrid.",
+      "question_tokens": 22,
+      "output_tokens": 34
+    },
+    {
+      "id": "18c90da27293a8c60da83d1471fe637e17baaf107b4a804d698cf8bb6101fcc6",
+      "question": "\nQuestion: When did the tradition of eating twelve grapes to the rhythm of the twelve chimes of the Puerta del Sol clock begin?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In December 1897.",
+      "predicted_answer": "1896",
+      "question_tokens": 36,
+      "output_tokens": 3
+    },
+    {
+      "id": "1f3dd191e464f613ebc23150f99133871447a802a12e035b129758444a6328dc",
+      "question": "\nQuestion: What event took place on May 15, 2011 in Puerta del Sol?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A protest called to the platform ¡Democracia Real Ya! (Real Democracy NOW!) .",
+      "predicted_answer": "15-M Movement",
+      "question_tokens": 29,
+      "output_tokens": 4
+    },
+    {
+      "id": "22f443a09c198659a8fb7b019dbb822145bb39dc9aeb16fd2d33a4f18f478a5a",
+      "question": "\nQuestion: Who designed an urban project between the Puerta del Sol and the Royal Palace?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Giraud Daguillon.",
+      "predicted_answer": " José Luis Sertó.",
+      "question_tokens": 27,
+      "output_tokens": 7
+    },
+    {
+      "id": "2697e222e2a712dfb645d9be7f7378ee58f1d67e31c749a32b9933f50d9e1b87",
+      "question": "\nQuestion: What historical event did the Real Casa de Correos witness?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Real Casa de Correos witnessed the uprising of May 2nd, 1808.",
+      "predicted_answer": " The Real Casa de Correos witnessed the proclamation of the Second Spanish Republic on April 14, 1931.",
+      "question_tokens": 24,
+      "output_tokens": 25
+    }
+  ]
+}

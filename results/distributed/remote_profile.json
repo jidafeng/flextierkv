@@ -1,0 +1,185 @@
+{
+  "peer": "129.97.92.170:29510",
+  "entries": [
+    {
+      "context_tokens": 4096,
+      "precision": "fp16",
+      "payload_bytes": 134217728,
+      "net_fetch_ms": 169.77702686563134,
+      "net_fetch_trials_ms": [
+        181.80432682856917,
+        169.77702686563134,
+        137.5695988535881
+      ],
+      "throughput_gbps": 6.324423532577257,
+      "local_h2d_dequant_ms": 11.950370040722191,
+      "question_first_ms": 17.10344199091196,
+      "remote_hit_ttft_ms": 198.8308388972655
+    },
+    {
+      "context_tokens": 4096,
+      "precision": "int8",
+      "payload_bytes": 69206016,
+      "net_fetch_ms": 79.98412381857634,
+      "net_fetch_trials_ms": [
+        79.98412381857634,
+        91.55367314815521,
+        74.13468416780233
+      ],
+      "throughput_gbps": 6.921975281692278,
+      "local_h2d_dequant_ms": 8.264055009931326,
+      "question_first_ms": 16.95140905212611,
+      "remote_hit_ttft_ms": 105.19958788063377
+    },
+    {
+      "context_tokens": 4096,
+      "precision": "int4",
+      "payload_bytes": 41943040,
+      "net_fetch_ms": 58.86037973687053,
+      "net_fetch_trials_ms": [
+        58.48990101367235,
+        58.86037973687053,
+        63.872721046209335
+      ],
+      "throughput_gbps": 5.700682216119187,
+      "local_h2d_dequant_ms": 7.141170906834304,
+      "question_first_ms": 16.794256982393563,
+      "remote_hit_ttft_ms": 82.7958076260984
+    },
+    {
+      "context_tokens": 8192,
+      "precision": "fp16",
+      "payload_bytes": 268435456,
+      "net_fetch_ms": 353.4482237882912,
+      "net_fetch_trials_ms": [
+        379.6454882249236,
+        353.4482237882912,
+        282.1568832732737
+      ],
+      "throughput_gbps": 6.07580828949448,
+      "local_h2d_dequant_ms": 31.74919099546969,
+      "question_first_ms": 23.934655007906258,
+      "remote_hit_ttft_ms": 409.13206979166716
+    },
+    {
+      "context_tokens": 8192,
+      "precision": "int8",
+      "payload_bytes": 138412032,
+      "net_fetch_ms": 157.118896022439,
+      "net_fetch_trials_ms": [
+        157.118896022439,
+        175.20796786993742,
+        141.94063190370798
+      ],
+      "throughput_gbps": 7.047505322605252,
+      "local_h2d_dequant_ms": 22.124969982542098,
+      "question_first_ms": 23.949763039126992,
+      "remote_hit_ttft_ms": 203.1936290441081
+    },
+    {
+      "context_tokens": 8192,
+      "precision": "int4",
+      "payload_bytes": 83886080,
+      "net_fetch_ms": 124.17214503511786,
+      "net_fetch_trials_ms": [
+        124.17214503511786,
+        127.9765092767775,
+        119.72361523658037
+      ],
+      "throughput_gbps": 5.404502272310794,
+      "local_h2d_dequant_ms": 10.627113049849868,
+      "question_first_ms": 23.98175303824246,
+      "remote_hit_ttft_ms": 158.7810111232102
+    },
+    {
+      "context_tokens": 16384,
+      "precision": "fp16",
+      "payload_bytes": 536870912,
+      "net_fetch_ms": 643.2371009141207,
+      "net_fetch_trials_ms": [
+        763.888887129724,
+        643.2371009141207,
+        551.9997850060463
+      ],
+      "throughput_gbps": 6.677113757736163,
+      "local_h2d_dequant_ms": 75.98680700175464,
+      "question_first_ms": 40.58923991397023,
+      "remote_hit_ttft_ms": 759.8131478298455
+    },
+    {
+      "context_tokens": 16384,
+      "precision": "int8",
+      "payload_bytes": 276824064,
+      "net_fetch_ms": 303.3480257727206,
+      "net_fetch_trials_ms": [
+        303.3480257727206,
+        366.08276097103953,
+        284.5764667727053
+      ],
+      "throughput_gbps": 7.300500823629073,
+      "local_h2d_dequant_ms": 57.87606502417475,
+      "question_first_ms": 40.5711269704625,
+      "remote_hit_ttft_ms": 401.7952177673578
+    },
+    {
+      "context_tokens": 16384,
+      "precision": "int4",
+      "payload_bytes": 167772160,
+      "net_fetch_ms": 201.68997813016176,
+      "net_fetch_trials_ms": [
+        201.68997813016176,
+        255.77188609167933,
+        199.1326161660254
+      ],
+      "throughput_gbps": 6.654655290476646,
+      "local_h2d_dequant_ms": 23.88866909313947,
+      "question_first_ms": 40.45961902011186,
+      "remote_hit_ttft_ms": 266.0382662434131
+    },
+    {
+      "context_tokens": 32768,
+      "precision": "fp16",
+      "payload_bytes": 1073741824,
+      "net_fetch_ms": 1521.181114949286,
+      "net_fetch_trials_ms": [
+        1521.181114949286,
+        1440.273389685899,
+        1526.3694399036467
+      ],
+      "throughput_gbps": 5.646884849925564,
+      "local_h2d_dequant_ms": 161.001353058964,
+      "question_first_ms": 75.37805195897818,
+      "remote_hit_ttft_ms": 1757.5605199672282
+    },
+    {
+      "context_tokens": 32768,
+      "precision": "int8",
+      "payload_bytes": 553648128,
+      "net_fetch_ms": 732.2517670691013,
+      "net_fetch_trials_ms": [
+        741.31462816149,
+        577.2341438569129,
+        732.2517670691013
+      ],
+      "throughput_gbps": 6.048718792073636,
+      "local_h2d_dequant_ms": 117.44191194884479,
+      "question_first_ms": 75.38501394446939,
+      "remote_hit_ttft_ms": 925.0786929624155
+    },
+    {
+      "context_tokens": 32768,
+      "precision": "int4",
+      "payload_bytes": 335544320,
+      "net_fetch_ms": 504.6881060115993,
+      "net_fetch_trials_ms": [
+        504.6881060115993,
+        422.74852376431227,
+        514.5184830762446
+      ],
+      "throughput_gbps": 5.318838561926215,
+      "local_h2d_dequant_ms": 52.91581293568015,
+      "question_first_ms": 75.38808893878013,
+      "remote_hit_ttft_ms": 632.9920078860596
+    }
+  ]
+}

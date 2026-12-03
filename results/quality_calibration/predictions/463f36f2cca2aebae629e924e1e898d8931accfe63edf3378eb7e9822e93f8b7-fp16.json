@@ -1,0 +1,84 @@
+{
+  "id": "463f36f2cca2aebae629e924e1e898d8931accfe63edf3378eb7e9822e93f8b7",
+  "precision": "fp16",
+  "context_tokens": 14452,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "d9e880f6d34f7aed8c0193651aa1d23e4df9044cb5feb57d719c6c3938122abc",
+      "question": "\nQuestion: How many exclusive national games per season will ESPN hold?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "25.",
+      "predicted_answer": "75 exclusive national games per season will be streamed exclusively on ESPN+.",
+      "question_tokens": 22,
+      "output_tokens": 14
+    },
+    {
+      "id": "c55f40e9436b8b664d49ca44a117ab8afe0afc36aec2f818b64a69efa05f95f4",
+      "question": "\nQuestion: Which network had plans to air regular season games for the 1992–93 season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "NBC",
+      "predicted_answer": " ABC",
+      "question_tokens": 29,
+      "output_tokens": 2
+    },
+    {
+      "id": "ac6d2e3533bfb87532679502a563607885e4d23e33a1e9aa47d1f203e017f02d",
+      "question": "\nQuestion: How were the Monday night games billed?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Monday night games were often billed as The NHL Game of the Week.",
+      "predicted_answer": " The Monday night games were initially billed as \"The NHL Game of the Week\".",
+      "question_tokens": 19,
+      "output_tokens": 17
+    },
+    {
+      "id": "3cc3e29cf48587d9531e6ae96f0719a563098ab3b471d6a674a1779ed7a6c7f8",
+      "question": "\nQuestion: How did NBC's deal with the NHL differ from previous network television deals?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "NBC paid no upfront rights fee and split advertising revenue with the league.",
+      "predicted_answer": " NBC's deal with the NHL differed from previous network television deals in several ways:\n\n1. **Split rights**: NBC's deal with the NHL was a split rights deal, where NBC paid no upfront rights fee, but instead split advertising revenue with the league after meeting its own production and distribution costs.\n2. **No traditional",
+      "question_tokens": 26,
+      "output_tokens": 64
+    },
+    {
+      "id": "d83c1f0c79c815db8982df8427f3591198e31567a2d9bf61305e7918d8ea1bad",
+      "question": "\nQuestion: Who were the announcers added to TNT's roster for the playoffs?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Randy Hahn, Dave Goucher, Jim Jackson, Butch Goring, Drew Remenda, Shane Hnidy and Jody Shelley.",
+      "predicted_answer": " The announcers added to TNT's roster for the playoffs were:\n\n1. Randy Hahn\n2. Dave Goucher\n3. Jim Jackson\n4. Butch Goring\n5. Drew Remenda\n6. Shane Hnidy\n7. Jody Shelley",
+      "question_tokens": 25,
+      "output_tokens": 56
+    },
+    {
+      "id": "aaa494ac1b7040e22f144f5a1488294ce978d95fb369226126d813f61792c7ca",
+      "question": "\nQuestion: Why did the NHL put together a network of independent stations?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Because they had no national television contract.",
+      "predicted_answer": " The NHL put together a network of independent stations to overcome the challenges of securing a national television contract in the United States. The league faced stiff competition from other sports leagues, such as the NFL, NBA, and MLB, which had established long-standing television deals with major networks like NBC, ABC, and ESPN.\n\nIn the",
+      "question_tokens": 23,
+      "output_tokens": 64
+    },
+    {
+      "id": "5153a5f05ecafcdd6774ba053b751818a25b9cc342e09e9cef2a7e75e0392eb1",
+      "question": "\nQuestion: When did Hockey Nights main games start being simulcast in the United States?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Beginning with the 2008–09 season.",
+      "predicted_answer": "2011",
+      "question_tokens": 26,
+      "output_tokens": 3
+    },
+    {
+      "id": "bfc8f3b89925631a075d1a7dfde376f3bcbb9c51d56b19e1d8de16e0b30428aa",
+      "question": "\nQuestion: How much did Fox pay for the NHL broadcast television rights?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "$155,000,000 ($31,000,000 annually).",
+      "predicted_answer": " $155 million",
+      "question_tokens": 23,
+      "output_tokens": 4
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "8b6d14a1e7b95681251cd8e99b24263ecf369d901099fe55430fcdf0320e2ccf",
+  "precision": "int8",
+  "context_tokens": 23441,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "f5ac64c4f3ab65ea2d25003187f5926632c7bdbd212122ea8105c24c3c20f039",
+      "question": "\nQuestion: Who was responsible for the assassination?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Basque separatist organization ETA.",
+      "predicted_answer": " The identities of the assassins are not explicitly stated in the provided texts. However, some of the individuals mentioned are suspected of being involved in the assassinations, but their guilt has not been proven.\n\n1. Angelo Bruno - Philadelphia mob boss\n2. Oscar Romero - Archbishop of San Salvador, El Salvador\n3.",
+      "question_tokens": 18,
+      "output_tokens": 64
+    },
+    {
+      "id": "66a1b94c7e14d7650cb4dfd4b18389b0ac8d60bfb0fcf551d69efb421c8e96ba",
+      "question": "\nQuestion: What was the name of the investigation sparked by Jill Dando's death?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Operation Oxborough.",
+      "predicted_answer": " Operation Oxborough",
+      "question_tokens": 26,
+      "output_tokens": 5
+    },
+    {
+      "id": "fbdf4f2d7ae64e7d21c0834f9dd96d421b4818a461adc3acfa0cd289e4d5a126",
+      "question": "\nQuestion: What was the reason behind the killings?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Local rumor connected the killings to a supposed Satanic cult the two had been involved in and were trying to get out of.",
+      "predicted_answer": " The reasons behind the killings vary across different cases, but some common themes and motivations are identified:\n\n1. **Organized crime and gang violence**: Many cases involve organized crime groups, such as gangs, mafia, or terrorist organizations, which are responsible for the killings.\n2. **Power struggles and revenge**: Some cases involve",
+      "question_tokens": 19,
+      "output_tokens": 64
+    },
+    {
+      "id": "5e800bdcfc1f172a201e4a16e00dd03157912c70818e57b76b6c5798654f6da4",
+      "question": "\nQuestion: Who was Heinz Bonn?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Heinz Bonn was a professional German football player who is considered the first professional German football player known to be homosexual.",
+      "predicted_answer": " Heinz Bonn was a German football player who was murdered in 1994.",
+      "question_tokens": 18,
+      "output_tokens": 18
+    },
+    {
+      "id": "7975aaf8d8af209f7c1c1c6c11476455b79252fab8e5ac0a28403d21d65b4ef7",
+      "question": "\nQuestion: Was the prime suspect in Melanie Carpenter's murder arrested?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The prime suspect, Fernand Auger, committed suicide before arrest.",
+      "predicted_answer": " No, Melanie Carpenter's murder remains unsolved.",
+      "question_tokens": 22,
+      "output_tokens": 11
+    },
+    {
+      "id": "9fe37b6378b9ca032dbb4360a63b80d6a2df0d202d262d2140ff9415404cec91",
+      "question": "\nQuestion: Who was arrested and charged with the murder of Nicole Brown Simpson and Ronald Goldman?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "O. J. Simpson was arrested and charged with the murder of Nicole Brown Simpson and Ronald Goldman.",
+      "predicted_answer": " O.J. Simpson",
+      "question_tokens": 27,
+      "output_tokens": 5
+    },
+    {
+      "id": "ecce836184a2f43fc0c1e502bff3673277645c89b593f66d10618807b14b7293",
+      "question": "\nQuestion: Who was Enrique Bermúdez and how did he die?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Enrique Bermúdez was a Nicaraguan who founded and commanded the Nicaraguan Contras. He was assassinated in Managua, by persons unknown.",
+      "predicted_answer": " Enrique Bermúdez was a Nicaraguan who was involved in the Nicaraguan Contras. He was found shot to death in his home in Managua, Nicaragua, on 16 February 1991.",
+      "question_tokens": 23,
+      "output_tokens": 44
+    },
+    {
+      "id": "ae062840be52018aa4d8bcea0641a694db15e95c49bb0b75c96cbcf59c90ebf6",
+      "question": "\nQuestion: What was Enrique Bermúdez nickname?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Comandante 380.",
+      "predicted_answer": " \"Comandante 380\"",
+      "question_tokens": 19,
+      "output_tokens": 8
+    }
+  ]
+}

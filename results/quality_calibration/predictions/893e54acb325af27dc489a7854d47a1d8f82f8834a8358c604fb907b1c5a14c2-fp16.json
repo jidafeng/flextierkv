@@ -1,0 +1,84 @@
+{
+  "id": "893e54acb325af27dc489a7854d47a1d8f82f8834a8358c604fb907b1c5a14c2",
+  "precision": "fp16",
+  "context_tokens": 18785,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "07f1a3f9754352ba979d73aec661e3d68c6ea34e9ab007c1a9140e8db106d025",
+      "question": "\nQuestion: What did the fans do during the football game?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The fans protested the Turkish government and shouted demands for its resignation.",
+      "predicted_answer": " The fans protested the Turkish government and shouted demands for its resignation, which was still heard even after the broadcaster of the game BeIN tried to censor the fans' voices.",
+      "question_tokens": 21,
+      "output_tokens": 35
+    },
+    {
+      "id": "a64349d04c0c104a822e65de96e3506fdd5a292794b534e7d29ca7cdf4ee5d2f",
+      "question": "\nQuestion: How many people and buildings were affected by the earthquakes?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "At least 15.73 million people.",
+      "predicted_answer": "8,476 people died and over 14,500 were injured in Syria. \n\nIn Turkey, 50,783 deaths, 297 missing, and 107,204 injured were reported.",
+      "question_tokens": 22,
+      "output_tokens": 40
+    },
+    {
+      "id": "7a43487aaf3fade906a376c404a340d03fcc38c850725f590bd94d94f8c93639",
+      "question": "\nQuestion: What fault zone did the rupture continue eastwards to Malatya along?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The rupture continued eastwards to Malatya along the northeast–southwest trending Doğanşehir Fault Zone.",
+      "predicted_answer": " The rupture continued eastwards to Malatya along the Sürgü-Çardak Fault.",
+      "question_tokens": 26,
+      "output_tokens": 21
+    },
+    {
+      "id": "462d1c196196ce1cfdfbe525b2c37a86cc6efa3ba15b969441cf56d40caec559",
+      "question": "\nQuestion: What did the CPJ's statement say about the fines and penalties issued to Halk TV, Tele1, and Fox?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Turkey officials should revoke both the fine and penalties along with refraining from silencing the media for its earthquake coverage.",
+      "predicted_answer": " The CPJ's statement said that Turkey officials should revoke both the fine and penalties along with refraining from silencing the media for its earthquake coverage.",
+      "question_tokens": 35,
+      "output_tokens": 31
+    },
+    {
+      "id": "7bfc3397765fa7d533147eb0da30fcc6167da7080fcbabfabe46b3749564994d",
+      "question": "\nQuestion: What was the focal mechanism of the Mw 7.0 earthquake?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Oblique-normal faulting.",
+      "predicted_answer": " Oblique-normal faulting.",
+      "question_tokens": 26,
+      "output_tokens": 7
+    },
+    {
+      "id": "0b678960455263a56b455ad0cd9f6405c3be5f6d0b477676e94c4ea18587a378",
+      "question": "\nQuestion: When was the canceling of the 2023 Men's EuroHockey Indoor Club Cup announced?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "On 10 February.",
+      "predicted_answer": "10 February 2023",
+      "question_tokens": 31,
+      "output_tokens": 6
+    },
+    {
+      "id": "6583a65b93fec01165de80bd281485713cd4668bb2f171304836928cfb74fdab",
+      "question": "\nQuestion: What is the estimated cost of damages in Syria?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "US$14.8 billion.",
+      "predicted_answer": "5.1 billion US dollars.",
+      "question_tokens": 21,
+      "output_tokens": 8
+    },
+    {
+      "id": "1509a9df6b3024c7fdb22606cfae2076564b2df813dd84bedfb3b5c0aae40713",
+      "question": "\nQuestion: Why did the Syrian Arab Red Crescent urge Western countries to lift sanctions against Syria?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Because the measures hurt civilians and humanitarian efforts during the earthquake recovery effort.",
+      "predicted_answer": " The Syrian Arab Red Crescent urged Western countries to lift sanctions against Syria due to concerns that the sanctions were hurting civilians and humanitarian efforts during the earthquake recovery effort.",
+      "question_tokens": 27,
+      "output_tokens": 32
+    }
+  ]
+}

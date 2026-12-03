@@ -1,0 +1,84 @@
+{
+  "id": "52e4133f676b9fef1c187824675765a514352ac9781f64131dca8980e01e6b43",
+  "precision": "int8",
+  "context_tokens": 14407,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "ca9475a7f0792b75c7590059a99357700d73be893ef3bdc9b13d3a9b5bd2698f",
+      "question": "\nQuestion: How many people were rescued by Mongolian rescuers on the first day?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Two children and one adult were rescued by Mongolian rescuers on the first day.",
+      "predicted_answer": "2",
+      "question_tokens": 26,
+      "output_tokens": 2
+    },
+    {
+      "id": "0c8f2907bee27db8dbc549a52ba5c0d2e5d61ec6bf9ae34a526004699672ce9d",
+      "question": "\nQuestion: Was Turkey a member of the European Union's European Civil Protection Mechanism?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No, Turkey participates despite not being a member of the EU.",
+      "predicted_answer": " Yes, Turkey was a member of the European Union's European Civil Protection Mechanism.",
+      "question_tokens": 26,
+      "output_tokens": 18
+    },
+    {
+      "id": "e754637b515135798b0b41f4d52d860fedd4c341828c46a3c1ac76f3dc6b3a47",
+      "question": "\nQuestion: What assistance did Indonesia provide to Turkey?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Indonesia provided logistical assistance of 40 tons in the form of medical equipment, medicines, tents, electric generators, and also lent the Hercules C-130 transport plane and its crew to help with logistics in Turkey.",
+      "predicted_answer": "120 support medical teams consisting of doctors, nurses, surgeons, psychologists, pharmacists, and x-ray experts, along with 40 people, were sent by the Indonesian government to Turkey.",
+      "question_tokens": 19,
+      "output_tokens": 38
+    },
+    {
+      "id": "ae71f90d5b846bfff839fadeb2a5e2c86c2bc6ebe376a852af7d11912183fab2",
+      "question": "\nQuestion: What is the name of the Singapore Civil Defence Force's specialised Disaster Assistance and Rescue Team?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The name of the Singapore Civil Defence Force's specialised Disaster Assistance and Rescue Team is DART.",
+      "predicted_answer": " DART",
+      "question_tokens": 29,
+      "output_tokens": 3
+    },
+    {
+      "id": "ee2eb2af54a3ffa62947ad4643c56f9276fefcc50ca34d4ce7a60ede2481368d",
+      "question": "\nQuestion: How much did the Taiwanese government donate for disaster relief?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "$2 million.",
+      "predicted_answer": "130 people and 5 rescue dogs were sent to assist in rescue operations.",
+      "question_tokens": 22,
+      "output_tokens": 16
+    },
+    {
+      "id": "55e30ac04f584c8577e0325a3d3403a2827df1d05a370c83244992cca7297fe5",
+      "question": "\nQuestion: How much money did Algeria donate to Turkey and Syria?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "US$30 million to Turkey and US$15 million to Syria.",
+      "predicted_answer": " US$30 million to Turkey and US$15 million to Syria.",
+      "question_tokens": 22,
+      "output_tokens": 15
+    },
+    {
+      "id": "bca0755a72c79be60ba088be677ce48b095f59d72e9c0027ba1f252e9735abdb",
+      "question": "\nQuestion: Which countries expressed condolences to Turkey and Syria?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Most countries like Bolivia, the Democratic Republic of the Congo, Ghana, Grenada, Monaco, Morocco, North Korea, Nicaragua, Peru, Sahrawi Arab Democratic Republic South Africa, and Tonga.",
+      "predicted_answer": " The following countries expressed condolences to Turkey and Syria:\n\n1. Albania\n2. Algeria\n3. Argentina\n4. Armenia\n5. Australia\n6. Austria\n7. Azerbaijan\n8. Bangladesh\n9. Belarus\n10. Belgium\n11. Bosnia and Herzegovina\n12. Brazil\n13.",
+      "question_tokens": 20,
+      "output_tokens": 64
+    },
+    {
+      "id": "7195f9c8c6e867b24bb22dc07afef34461d7a2b1509a2518462b3f9d59eef319",
+      "question": "\nQuestion: What aid did Belgium provide to Turkey and Syria?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Medical assistance, as well as releasing 5 million euros emergency aid for both countries.",
+      "predicted_answer": "5 million euros.",
+      "question_tokens": 21,
+      "output_tokens": 5
+    }
+  ]
+}

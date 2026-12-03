@@ -1,0 +1,84 @@
+{
+  "id": "b4b7731f2e6f29635899ce119420f9d78cb4bf28fbbafcdbeb95f7952df6a127",
+  "precision": "int8",
+  "context_tokens": 18183,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "35ec602cbfd84af59ca44a0572890542d55902aeb330e2d840a98b760dc5d002",
+      "question": "\nQuestion: Did Emmanuel Macron cancel the pension reforms?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " No, Emmanuel Macron did not cancel the pension reforms.",
+      "question_tokens": 19,
+      "output_tokens": 12
+    },
+    {
+      "id": "6f8c19ad9331b7095560e13f53c15d3a841ea5693079491791cf4c1a781d2d7d",
+      "question": "\nQuestion: What did the Council of Europe declare?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Council of Europe declared that there was no justification for 'excessive force' by authorities.",
+      "predicted_answer": " The Council of Europe condemned France's crackdown on protests and warned that sporadic acts of violence could not justify \"excessive use of force by agents of the state.\"",
+      "question_tokens": 19,
+      "output_tokens": 34
+    },
+    {
+      "id": "55cc472c2a5c9fa718156b1caea2cda24fa6beee7ecdd90bf45cf137b9a76a3a",
+      "question": "\nQuestion: When did French trade unions announce the next round of protests against Macron's pension reform?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "On June 6.",
+      "predicted_answer": "28 March",
+      "question_tokens": 28,
+      "output_tokens": 3
+    },
+    {
+      "id": "2ab0b3c8fc5a25d8313421f119d62472bd951bc87af7993be601e4651982a35d",
+      "question": "\nQuestion: What was the response of the Industry Minister to the shutdown of France's largest refinery?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Industry Minister announced that the government could order those striking to return to work in order to help avoid fuel shortages.",
+      "predicted_answer": " The Industry Minister, Roland Lescure, announced that the government could order those striking to return to work in order to help avoid fuel shortages.",
+      "question_tokens": 28,
+      "output_tokens": 30
+    },
+    {
+      "id": "9cb9b6f5f7d6f244afb86fc57fd147fc704324f23f0fa458c3cc63d7db3b1454",
+      "question": "\nQuestion: How does France's pension system compare to other countries?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "France's pension system is better than most countries, with a net pension replacement rate of 74%, which is higher than OECD and EU averages.",
+      "predicted_answer": " France's pension system is one of the most generous in the world, with almost 14% of economic output spent on pensions. The system is largely based on a \"pay-as-you-go\" structure, where workers and employers contribute to the pension fund through mandatory payroll taxes.\n\nCompared to other European countries, France has",
+      "question_tokens": 22,
+      "output_tokens": 64
+    },
+    {
+      "id": "2e1f3dfc3a4f8cd0fc27409557a11504bad4d5d0649a1b750d68c047d3e2f5ca",
+      "question": "\nQuestion: How many people participated in the Paris demonstrations?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "400,000 people.",
+      "predicted_answer": "2,000,000 people participated in the Paris demonstrations.",
+      "question_tokens": 20,
+      "output_tokens": 13
+    },
+    {
+      "id": "107e3519745dbc9074b4ddec4d014fa8d2ad620d5c21f3dd6671f7567b18934a",
+      "question": "\nQuestion: What is the police watchdog investigating?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The police watchdog is investigating allegations that four young women in Nantes were sexually assaulted.",
+      "predicted_answer": " The police watchdog is investigating allegations that four young women in Nantes were sexually assaulted during police controls at a demonstration last week.",
+      "question_tokens": 18,
+      "output_tokens": 26
+    },
+    {
+      "id": "a89a8368999193c2b44a1769d50ff6c7b0c77eb2bfcbaec472b14eea989b7406",
+      "question": "\nQuestion: Who attended a rally in Paris on 23 March?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Dimitris Koutsoumpas, the General Secretary of the Communist Party of Greece.",
+      "predicted_answer": " The rally was attended by various groups, including the CGT (General Confederation of Labor) union, CFDT (French Communist Party) union, and other trade unions.",
+      "question_tokens": 22,
+      "output_tokens": 36
+    }
+  ]
+}

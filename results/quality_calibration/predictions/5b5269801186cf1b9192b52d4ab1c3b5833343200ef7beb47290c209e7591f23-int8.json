@@ -1,0 +1,84 @@
+{
+  "id": "5b5269801186cf1b9192b52d4ab1c3b5833343200ef7beb47290c209e7591f23",
+  "precision": "int8",
+  "context_tokens": 13930,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "f2f48907d89c6b86668d7bd64c47b88b111ddb6d299e5394c938f59c765e0b6a",
+      "question": "\nQuestion: How many points did Arsenal earn to win the Dubai Super Cup?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "8.",
+      "predicted_answer": "5 points",
+      "question_tokens": 24,
+      "output_tokens": 3
+    },
+    {
+      "id": "2d9eb8ecafe3905c0364b3a0fabf50382df5bf19b300a382b80c7bc7624f9d73",
+      "question": "\nQuestion: Who was voted as Arsenal's Player of the Month for August?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Gabriel Jesus.",
+      "predicted_answer": " Gabriel Jesus was voted as Arsenal's Player of the Month for August.",
+      "question_tokens": 24,
+      "output_tokens": 15
+    },
+    {
+      "id": "8810c40bfb030804d97b368a6aaae6f0df6bc9ce3128d90c614439a0dc73bc31",
+      "question": "\nQuestion: Who did Arsenal play in the third round of the FA Cup?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Oxford United.",
+      "predicted_answer": " Brighton & Hove Albion",
+      "question_tokens": 24,
+      "output_tokens": 7
+    },
+    {
+      "id": "479874b867ae12edc48360970ac680875f57e658c2fa0313cdd3f5515d7e140f",
+      "question": "\nQuestion: What was Arsenal's points tally at the halfway stage of the league season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Arsenal had 50 points at the halfway stage of the league season.",
+      "predicted_answer": "84 points",
+      "question_tokens": 26,
+      "output_tokens": 3
+    },
+    {
+      "id": "56e16efb5f8d9a4042fa7fb4b3f09f75887298eab9a5799c19ed8b6be722c525",
+      "question": "\nQuestion: Who were the three players brought in by Arteta for the match against Manchester City?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Jorginho, Trossard and Kiwior.",
+      "predicted_answer": " Gabriel Jesus, Oleksandr Zinchenko, and Reiss Nelson were the three players brought in by Arteta for the match against Manchester City.",
+      "question_tokens": 28,
+      "output_tokens": 32
+    },
+    {
+      "id": "34243efbd7e5b0d360b05ef24b1eedd19a76b2549a0be319ee5e943458d0c6b9",
+      "question": "\nQuestion: When did Mikel Arteta sign a new contract with Arsenal?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "6 May 2022 to the end of the 2024–25 campaign.",
+      "predicted_answer": "10 June 2022",
+      "question_tokens": 24,
+      "output_tokens": 6
+    },
+    {
+      "id": "fa9995568bbc1af130135143f8d8d043524ec26cf9455006241612767babe8f9",
+      "question": "\nQuestion: How many away wins did Arsenal have in the Premier League last season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "10.",
+      "predicted_answer": "11 away wins.",
+      "question_tokens": 25,
+      "output_tokens": 5
+    },
+    {
+      "id": "477855c66062adf96a05561d21d5249f117106332db4961a855668ddab47ae56",
+      "question": "\nQuestion: Who was the first Arsenal player to reach double figures for both goals and assists in the Premier League since Alexis Sánchez?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Saka.",
+      "predicted_answer": " Santi Cazorla",
+      "question_tokens": 35,
+      "output_tokens": 6
+    }
+  ]
+}

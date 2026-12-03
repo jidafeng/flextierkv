@@ -1,0 +1,84 @@
+{
+  "id": "0b506cef008d905b06393266210b4e7a4cd793998056f3ac4c37b5423cfc6d6d",
+  "precision": "int4",
+  "context_tokens": 16138,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "c38cb58f5e14bb807a515f3891fbda2b957ba46848ff176ead45cc175b57c325",
+      "question": "\nQuestion: What is The Trial of the Chicago 7 about?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Trial of the Chicago 7 is a crime drama film based on the story of the Chicago Seven, a group of seven defendants charged by the federal government with conspiracy, inciting to riot, and other charges related to anti-Vietnam War and countercultural protests that took place in Chicago, Illinois, on the occasion of the 1968 Democratic National Convention.",
+      "predicted_answer": " The Trial of the Chicago 7 is a 2021 American historical drama film based on the true story of the 1969 Chicago Democratic National Convention protests.",
+      "question_tokens": 22,
+      "output_tokens": 33
+    },
+    {
+      "id": "7d69afadd2de722a562c11cf12ae2bd48a01b91f01f0a783813230156fba7ad6",
+      "question": "\nQuestion: What is WeCrashed about?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "WeCrashed is a drama miniseries about Adam and Rebekah Neumann, the real-life married couple at the heart of WeWork, a coworking space company whose valuation reached $47 billion in 2019 before crashing as a result of financial revelations.",
+      "predicted_answer": " WeCrashed is a 2023 biographical drama film based on the real-life story of the Boston Strangler, who in the 1960s killed 13 women in Boston, Massachusetts.",
+      "question_tokens": 18,
+      "output_tokens": 41
+    },
+    {
+      "id": "0e146f3d89061d5a2a9046714f2943ce9995b8f80a145e2df95918befe3cc568",
+      "question": "\nQuestion: When did Adam and Rebekah Neumann's company evaluated to reach $47 billion?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In 2019.",
+      "predicted_answer": "2019",
+      "question_tokens": 29,
+      "output_tokens": 3
+    },
+    {
+      "id": "b45c4fa9b15b36b61e9c6149473531cf50df97618498c42b91da12f0f09e4f66",
+      "question": "\nQuestion: What is basis of The Walk-In?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The true story of how Matthew F. Collins.",
+      "predicted_answer": " The Walk-In is a 2022 British true crime drama film based on the true story of Matthew F. Collins, a former prison officer and self-made millionaire who infiltrated the British neo-nazi terrorist group National Action.",
+      "question_tokens": 19,
+      "output_tokens": 46
+    },
+    {
+      "id": "fe9f645603d7379bab7d234a5326effd41d7de99cad8b324637f11438f4df071",
+      "question": "\nQuestion: What is the plot of The Inspection?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The film follows a young man who faces homophobia, both at a Marines boot camp and at home from his mother.",
+      "predicted_answer": " The Inspection is a 2021 British drama film based on the true story of a real-life undercover operation carried out by the Metropolitan Police in 1992.",
+      "question_tokens": 19,
+      "output_tokens": 33
+    },
+    {
+      "id": "d8cc48f7dc60ff5268bdf065ef5a82ba22112a909e608dcc601f645beacc9ac7",
+      "question": "\nQuestion: What is True Spirit (2023)?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "True Spirit (2023) is an Australian biopic film based on the true story of Jessica Watson, an Australian sailor who was awarded the Order of Australia Medal after attempting a solo global circumnavigation at the age of 16.",
+      "predicted_answer": " True Spirit (2023) is a biographical drama film based on the true story of Jessica Watson, an Australian sailor who was awarded the Order of Australia Medal after attempting a solo global circumnavigation at the age of 16.",
+      "question_tokens": 19,
+      "output_tokens": 47
+    },
+    {
+      "id": "a798bbd2745620089ac382a3d82110d48077840e92cea96cfee6e06383253080",
+      "question": "\nQuestion: What is Operation Christmas Drop?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Operation Christmas Drop is a real-life U.S. Air Force humanitarian mission.",
+      "predicted_answer": " Operation Christmas Drop is a 2020 Christmas romantic comedy film loosely based on the real-life U.S. Air Force Operation Christmas Drop.",
+      "question_tokens": 17,
+      "output_tokens": 28
+    },
+    {
+      "id": "3fceb6efbc1cdd9de6fccdd4b45b166beb5e915b37a7c007692081d86c30099d",
+      "question": "\nQuestion: What is the plot of The Banker (2020)?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Banker (2020) follows Joe Morris and Bernard Garrett, two of the first African-American bankers in the United States who bought banks in Texas to give lending opportunities to blacks who aspired to own homes and start business.",
+      "predicted_answer": " The Banker (2020) is a biographical drama film based on the true story of the life of Bernard \"Banc\" Goldberg, a British banker who played a crucial role in the development of the London Stock Exchange.",
+      "question_tokens": 23,
+      "output_tokens": 47
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "7cd294ed91cb07d98b01b97eb7a257eb0e27064bd9e460669183c625f95f7233",
+  "precision": "int4",
+  "context_tokens": 17996,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "3dbd98f467f28559f0dedcfcf394fabc280e2e9101e7811695f6fcfe244d831c",
+      "question": "\nQuestion: How many signatures are required for a presidential candidate to collect?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "At least one percent of the electorate (118,273 signatures).",
+      "predicted_answer": "118,273 signatures are required for a presidential candidate to collect.",
+      "question_tokens": 23,
+      "output_tokens": 14
+    },
+    {
+      "id": "4e0f0036502e0d238e808b3a560ce0c23dcd248d9b3269ad578b07522b2ba846",
+      "question": "\nQuestion: When does the deadline for nominating presidential candidates begin?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "On the day following the announcement of elections.",
+      "predicted_answer": " The deadline for nominating presidential candidates in Kazakhstan is two months before the election.",
+      "question_tokens": 22,
+      "output_tokens": 17
+    },
+    {
+      "id": "55634e0c3baa21acfb4f634a154e2d503ed00215ccb6b61a12898ae4d46a67da",
+      "question": "\nQuestion: When was the complaint filed by Älnur Iliaşev?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "On 14 October 2022.",
+      "predicted_answer": "14 October 2022",
+      "question_tokens": 25,
+      "output_tokens": 6
+    },
+    {
+      "id": "620589fd47e03eec7111acb97bc84d253b57050d1b1fd47dc18c52ddf1fafbcd",
+      "question": "\nQuestion: Who congratulated Tokayev on his win in the presidential elections?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "President Shavkat Mirziyoyev.",
+      "predicted_answer": " Various individuals and organizations congratulated Tokayev on his win in the presidential elections, including:\n\n1. Armenia - Armenian president Vahagn Khachaturyan\n2. Azerbaijan - Ilham Aliyev\n3. Belarus - President Alexander Lukashenko\n4. China - Xi Jinping\n5. France -",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "60b97b6ce8edb0537d35505a0f9d4466b069d76f3893a9e0b75e004d27e310a3",
+      "question": "\nQuestion: What were the candidates composed of who were registered by the CEC?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Two women and four men.",
+      "predicted_answer": " The candidates registered by the Central Election Commission (CEC) in Kazakhstan for the 2022 presidential election were:\n\n1. Kassym-Jomart Tokayev (Nur Otan party) - the incumbent president\n2. Jiguli Dairabaev (Auyl People's Democratic Patriotic Party",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "85b152677bff0aa738705bf86d57944caa4c0e652e94730647b512e930571408",
+      "question": "\nQuestion: When did President Tokayev announce the snap presidential elections?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "1 September 2022.",
+      "predicted_answer": "1 September 2022, during the State of the Nation Address.",
+      "question_tokens": 23,
+      "output_tokens": 15
+    },
+    {
+      "id": "54519f93d5c1f1a80e44aa6a77285956cb11a2f2eca1ebdd1c8a380e62de2db4",
+      "question": "\nQuestion: How is the President of Kazakhstan elected?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "By using the two-round system.",
+      "predicted_answer": " The President of Kazakhstan is elected using a two-round system, where the candidate with the most votes in the first round wins the presidency. If no candidate receives a majority of the vote in the first round, a second round is held between the top two candidates.",
+      "question_tokens": 19,
+      "output_tokens": 53
+    },
+    {
+      "id": "89ccbbbf3e58398262195100f3fe61bafe00aaaf92b21d0026cd2e4ea1e29caf",
+      "question": "\nQuestion: What did President Mirziyoyev congratulate Tokayev for?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "For the successful holding of the presidential elections and for his win.",
+      "predicted_answer": " President Mirziyoyev congratulated Tokayev for his successful holding of the presidential elections and for his win.",
+      "question_tokens": 25,
+      "output_tokens": 25
+    }
+  ]
+}

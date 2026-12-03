@@ -1,0 +1,84 @@
+{
+  "id": "9f3f926490b7c097349cb1df9710f0296ac9a687083a6fa43befb8e0af68d5e4",
+  "precision": "int8",
+  "context_tokens": 15157,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "76f8133fb14237d9d5d7b4d5d4e5da95c6f4a6f50ac92ec14947f22373d2e7b9",
+      "question": "\nQuestion: What is sputtering in the context of space weathering?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A process that alters the physical characteristics of dust particles present in space.",
+      "predicted_answer": " Sputtering is a process in space weathering where energetic atoms or ions from the surrounding plasma collide with a solid particle in space, causing atoms or ions to be emitted from the particle. This process alters the physical characteristics of the dust particle present in space.\n\nIn the context of space weathering, sputtering is",
+      "question_tokens": 24,
+      "output_tokens": 64
+    },
+    {
+      "id": "131f65830ae57b99adba17ff47e1b859b0f0afb5cc879ac1698a287e10230413",
+      "question": "\nQuestion: Which spacecraft visited and returned a sample from S-type asteroid 25143 Itokawa?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Hayabusa.",
+      "predicted_answer": " Hayabusa",
+      "question_tokens": 29,
+      "output_tokens": 4
+    },
+    {
+      "id": "7c55463d76cb43d15e76ea36d30291001feccd26da3a9fd4b16202a141d955cb",
+      "question": "\nQuestion: What heats hot coronal gas?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Supernova explosions and energetic stellar winds.",
+      "predicted_answer": " Solar radiation pressure",
+      "question_tokens": 18,
+      "output_tokens": 4
+    },
+    {
+      "id": "f6c9095284e9ff5d7b1c5c6146590fd99ccddaa1ffbe53a6d739246406dcdcdb",
+      "question": "\nQuestion: Who predicted the return of Halley's Comet?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Edmond Halley.",
+      "predicted_answer": " Edmond Halley predicted the return of Halley's Comet in 1758-59, but he died before it did.",
+      "question_tokens": 21,
+      "output_tokens": 27
+    },
+    {
+      "id": "301d7928743fcf0fe9785a05af45dbf6afee8e5957fd7282748e015981e29a15",
+      "question": "\nQuestion: What are the dominant surface materials of meteoroids and dust in the outer Solar System?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Ices.",
+      "predicted_answer": " The dominant surface materials of meteoroids and dust in the outer Solar System are primarily composed of water ice, silicates, carbon dioxide, ammonia, and hydrocarbons.\n\nWater ice is the most abundant surface material in the outer Solar System, with Pluto and Charon being the only objects in the Kuiper Belt that have",
+      "question_tokens": 28,
+      "output_tokens": 64
+    },
+    {
+      "id": "5fb1d02a889834e100574c4700d8978013296009440db0f1e37fa0fe2cf7e1ac",
+      "question": "\nQuestion: Does volcanic dust escape the gravitational attraction of the Earth?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " No, volcanic dust does not escape the gravitational attraction of the Earth.",
+      "question_tokens": 22,
+      "output_tokens": 15
+    },
+    {
+      "id": "702381c88646558eb3cd770946d23cbaa87508de9f56999b7c2a6a20f454128b",
+      "question": "\nQuestion: Where were the first extraterrestrial samples collected from?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Moon by the Apollo missions.",
+      "predicted_answer": "380 kg of lunar samples were brought back by the Apollo missions in the 1960s and 1970s, and 300 g were returned by the uncrewed Luna spacecraft in the 1950s.",
+      "question_tokens": 22,
+      "output_tokens": 45
+    },
+    {
+      "id": "b93c6ec988f9a7bb498a9d3b711370a1a58e4f1ca5f549a3ebcb4e604939d130",
+      "question": "\nQuestion: What does the sputter yield represent?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The sputter yield represents the average number of atoms expelled from the target per incident atom or ion.",
+      "predicted_answer": " The sputter yield represents the average number of atoms expelled from a target particle per incident atom or ion.",
+      "question_tokens": 20,
+      "output_tokens": 23
+    }
+  ]
+}

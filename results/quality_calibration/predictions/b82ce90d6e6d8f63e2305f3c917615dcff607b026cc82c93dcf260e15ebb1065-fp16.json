@@ -1,0 +1,84 @@
+{
+  "id": "b82ce90d6e6d8f63e2305f3c917615dcff607b026cc82c93dcf260e15ebb1065",
+  "precision": "fp16",
+  "context_tokens": 14586,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "5498fa5ea7811d7a6816c34c4f6f843da0fa870f449f2d5f48d6ad4405d60657",
+      "question": "\nQuestion: What was the cause of the conflict in the village of Pipra?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Because of a land dispute between two communities of Kurmi and Chamar.",
+      "predicted_answer": " The conflict in the village of Pipra was caused by a land dispute between two communities of Kurmi and Chamar. Historically, the village of Pipra was owned by Muslims who had left the place after independence. As per Chamars, during communal violence of 1947, the Muslims who were departing from the",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "f6ecdde448ac0ad8c8ce83ab3901c33653a7a70992e131d82a1f0daef25902b8",
+      "question": "\nQuestion: How many members of the Schedule Caste were killed in the Nagri Bazar massacre?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "10.",
+      "predicted_answer": "11 members of the Paswan caste were killed in the Nagri Bazar massacre.",
+      "question_tokens": 29,
+      "output_tokens": 18
+    },
+    {
+      "id": "dddeeca03c8c625ba1bbb26e0485de27c4d2b7f43625bc46fc099963d9e38011",
+      "question": "\nQuestion: Who supported Singhwa?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A Brahmin.",
+      "predicted_answer": " Singhwa was supported by the Brahmin, who had faced the wrath of the Kurmis in the past.",
+      "question_tokens": 16,
+      "output_tokens": 23
+    },
+    {
+      "id": "a096187613b4208200e31e53fb1842e3dbd9fbdf7474d54749c0d64244be95c1",
+      "question": "\nQuestion: What was the root cause of the 1977 event in Belchhi?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Singhwa challenging the Mahavir Mahto and Kurmi dominance.",
+      "predicted_answer": " The root cause of the 1977 event in Belchhi was the dispute over land ownership between the Kurmi landlords and the Chamar community.",
+      "question_tokens": 27,
+      "output_tokens": 31
+    },
+    {
+      "id": "f330e95c145a3856294bca40ae3a7fda062dc86b6b35c0b0e8e6bc162d963abb",
+      "question": "\nQuestion: What is the percentage of Dalits in Bihar?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "16%.",
+      "predicted_answer": "16% of the population of Bihar constitute the Dalits, according to the 2011 Census.",
+      "question_tokens": 21,
+      "output_tokens": 21
+    },
+    {
+      "id": "7e0bcab1bdd27481de1718e8ba500b8b8d638efbd280174deb625ff364c22f68",
+      "question": "\nQuestion: Why are middle peasant castes attracted to the revolutionary movement?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The hard-working nature and being sufferers of both discrimination and widespread dacoity .",
+      "predicted_answer": " Middle peasant castes in Bihar, particularly the Koeris, Kurmi, and Yadavs, are attracted to the revolutionary movement due to several reasons:\n\n1. **Economic status**: Middle peasant castes are generally better off economically than the lower castes, including the Dusadhs, Chamar, Pas",
+      "question_tokens": 23,
+      "output_tokens": 64
+    },
+    {
+      "id": "028b9b171f72f93c04186c544ebf30175a3cc7148820af03bec6a6d2d1ed1f1e",
+      "question": "\nQuestion: What percentage of the population in Bihar do Dalits constitute?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "16%.",
+      "predicted_answer": "16% of the population of Bihar constitute Dalits, according to the 2011 Census.",
+      "question_tokens": 23,
+      "output_tokens": 20
+    },
+    {
+      "id": "1ecfb22cf912251668ed504922a7d29eac88ee42b40d785502c74df06597ddf1",
+      "question": "\nQuestion: What is the Naach dance form and what themes does it include?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A popular folk dance of the depressed castes in Bihar and neighbouring states. Its popular themes include the 'caste struggle' inherent in the society of Bihar.",
+      "predicted_answer": " The Naach dance form is a traditional folk dance originating in the state of Bihar, India. It is also known as Launda Naach or Bideshiya, which literally means \"migrant dance.\" The dance form is characterized by its unique and complex movements, which often include elements of folk music and storytelling.\n\n",
+      "question_tokens": 25,
+      "output_tokens": 64
+    }
+  ]
+}

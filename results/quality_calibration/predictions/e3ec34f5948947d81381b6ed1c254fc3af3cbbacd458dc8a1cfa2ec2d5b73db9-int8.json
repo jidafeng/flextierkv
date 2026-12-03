@@ -1,0 +1,84 @@
+{
+  "id": "e3ec34f5948947d81381b6ed1c254fc3af3cbbacd458dc8a1cfa2ec2d5b73db9",
+  "precision": "int8",
+  "context_tokens": 27259,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "cf7a4ccf55cd1158b260f3168ffb1a266d2bcc0fe499260d2b556bec3f8eed87",
+      "question": "\nQuestion: How many complaints did the DFV and Die neue Fußballwoche receive regarding the performance of the referees in the final?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "More than 700 complaints.",
+      "predicted_answer": "700 complaints were received by the DFV and Die neue Fußballwoche regarding the performance of the referees in the final of the 1984-85 DDR-Oberliga between BFC Dynamo and SG Dynamo Dresden.",
+      "question_tokens": 36,
+      "output_tokens": 45
+    },
+    {
+      "id": "67f0d59649e7d8625f467436202e51cdf58ca75456923e4687f8c2cafd224e46",
+      "question": "\nQuestion: Who was the best goalscorer in the league during the first half of the 1987-88 DDR-Oberliga season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Andreas Thom.",
+      "predicted_answer": " Andreas Thom",
+      "question_tokens": 38,
+      "output_tokens": 3
+    },
+    {
+      "id": "79651a944cd465941d427d7d7c4ac16c4c4b1b6cbd8d1c47cf08655d3a4087c9",
+      "question": "\nQuestion: Who scored the winning goal for BFC Dynamo in their match against 1. FC Lokomotive Leipzig?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Wolf-Rüdiger Netz.",
+      "predicted_answer": " Andreas Thom",
+      "question_tokens": 33,
+      "output_tokens": 3
+    },
+    {
+      "id": "7d8a5aca47fdea28fafef4b8abda346bac830358a474a3a2755282d8d9a3667d",
+      "question": "\nQuestion: How many spectators have seen that BFC Dynamo won the penalty shoot?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "25,000.",
+      "predicted_answer": "22,000",
+      "question_tokens": 25,
+      "output_tokens": 4
+    },
+    {
+      "id": "8643c2a1428120b187554a841bbef75835cec7d13c8e378a73f5b37ee68a8c0c",
+      "question": "\nQuestion: What was the score of the first leg of the 1978-79 FDGB-Pokal semi-finals?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "1-0.",
+      "predicted_answer": "1–0",
+      "question_tokens": 34,
+      "output_tokens": 4
+    },
+    {
+      "id": "9bd9103f2b56e5ef219f2eb70b9da48735951e36d99d1c17d6bd6741f15383e5",
+      "question": "\nQuestion: How many matches did BFC Dynamo win in the first half of the season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "13 matches.",
+      "predicted_answer": "25 points",
+      "question_tokens": 27,
+      "output_tokens": 3
+    },
+    {
+      "id": "7441f6d122f157defe062d1c6ee4fa5685a7ae95e4c473d69c5386a3223e80bc",
+      "question": "\nQuestion: When did BFC Dynamo lose to FC Vorwärts Frankfurt?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "On 17 March 1984.",
+      "predicted_answer": " The match was played on 19 March 1980.",
+      "question_tokens": 25,
+      "output_tokens": 13
+    },
+    {
+      "id": "eff4bfd6184d8c68361c7cfd2c5a057ab22865d61bf4b4e818d9e523265dc636",
+      "question": "\nQuestion: What's the score performance of Andreas Thom during the first half of the 1987-88 DDR-Oberliga season?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "He had scored 14 goals in 13 matches.",
+      "predicted_answer": " Andreas Thom scored 13 goals in the first half of the 1987-88 DDR-Oberliga season.",
+      "question_tokens": 36,
+      "output_tokens": 24
+    }
+  ]
+}

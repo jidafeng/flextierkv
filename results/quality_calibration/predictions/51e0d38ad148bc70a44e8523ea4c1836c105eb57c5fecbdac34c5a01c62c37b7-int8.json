@@ -1,0 +1,84 @@
+{
+  "id": "51e0d38ad148bc70a44e8523ea4c1836c105eb57c5fecbdac34c5a01c62c37b7",
+  "precision": "int8",
+  "context_tokens": 17211,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "c6423af927c8a58397dd24a61faa0076e4cba8daae289e85b1d48f3acde4db9b",
+      "question": "\nQuestion: What did the International Democrat Union say about the Russian invasion of Ukraine?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The International Democrat Union released a statement supporting Ukraine.",
+      "predicted_answer": " The International Democrat Union released a statement supporting Ukraine and called Russian military activity in Ukraine \"an attack on freedom and democracy itself\".",
+      "question_tokens": 25,
+      "output_tokens": 26
+    },
+    {
+      "id": "83ca39dab05fa6c89726d730afcf823c78698c47866cb8ca114a92accf33269c",
+      "question": "\nQuestion: Who stated that the Bolivian government's refusal to condemn the Russian invasion constituted a violation of the country's Constitution?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Former President of Bolivia Eduardo Rodríguez Veltzé.",
+      "predicted_answer": " Eduardo Rodríguez Veltzé",
+      "question_tokens": 35,
+      "output_tokens": 9
+    },
+    {
+      "id": "ca48adb1198a4c39bab3480ae23a0f8389653c4fc134af17a8805bdc202408e9",
+      "question": "\nQuestion: What action did the Fédération Aéronautique Internationale (FAI) take as a result of the war?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The FAI suspended the memberships of Russia and Belarus.",
+      "predicted_answer": " The Fédération Aéronautique Internationale (FAI) banned Russian and Belarusian athletes and officials from all international events, effectively kicking them out of the 2022 IIHF World Championship and other tournaments.",
+      "question_tokens": 37,
+      "output_tokens": 46
+    },
+    {
+      "id": "647429e14b3db6ce3a4d70546d4207b76b15ba95e9bc80de5156fd6443d9af9c",
+      "question": "\nQuestion: What did the World Council of Churches say about the war against Ukraine?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "They condemn the war against Ukraine as 'illegal and unjustifiable' and strongly criticized the use of religious language to support the war.",
+      "predicted_answer": " The World Council of Churches issued a statement in September 2022 condemning the war against Ukraine as \"illegal and unjustifiable\" and strongly criticizing the use of religious language to support the war.",
+      "question_tokens": 25,
+      "output_tokens": 39
+    },
+    {
+      "id": "d1122261e41fd049e4946873a1d79f77e8b2f504df267651299e9674cd621c9f",
+      "question": "\nQuestion: What did Sean Penn say about Ukraine?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "American actor/director Sean Penn traveled to Ukraine to filming a documentary about the ongoing Russian invasion of Ukraine.[313] On 25 February 2022, Penn stated that 'If we allow it [Ukraine] to fight alone, our soul as America is lost.'",
+      "predicted_answer": " Sean Penn said that \"If we allow it [Ukraine] to fight alone, our soul as America is lost.\"",
+      "question_tokens": 19,
+      "output_tokens": 25
+    },
+    {
+      "id": "d5e0303af62b8a5c2e593407c00341e3161a4b04e826bbf235bc939ee57309aa",
+      "question": "\nQuestion: Why did Anna Netrebko withdraw from future performances with the Metropolitan Opera?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Because she opposed the 'senseless war of aggression' but stated that she will not renounce her support for President Putin.",
+      "predicted_answer": " Anna Netrebko withdrew from future performances with the Metropolitan Opera due to her opposition to the Russian invasion of Ukraine.",
+      "question_tokens": 26,
+      "output_tokens": 24
+    },
+    {
+      "id": "c44fc6f48519e09ef449fa1fd7db8e247fa191f4d02c650ab2b0be06d29e17a9",
+      "question": "\nQuestion: What did Igor Denisov say about the invasion of Ukraine?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Igor Denisov publicly condemned the invasion of Ukraine, stating that the entire event was a complete catastrophe.",
+      "predicted_answer": " Igor Denisov, the former captain of the Russian football team, publicly condemned the invasion of Ukraine, stating that the entire event was a complete catastrophe.",
+      "question_tokens": 23,
+      "output_tokens": 31
+    },
+    {
+      "id": "22692d45f7129b74b763d96fcec2e168e9960404d13093189a7ac9059fd80e99",
+      "question": "\nQuestion: Which federation barred Russian and Belarusian athletes and officials from gymnastics?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The International Gymnastics Federation (FIG).",
+      "predicted_answer": " International Gymnastics Federation (IGF)",
+      "question_tokens": 25,
+      "output_tokens": 10
+    }
+  ]
+}

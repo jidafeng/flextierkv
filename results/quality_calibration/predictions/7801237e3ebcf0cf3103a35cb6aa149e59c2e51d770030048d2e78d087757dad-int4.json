@@ -1,0 +1,84 @@
+{
+  "id": "7801237e3ebcf0cf3103a35cb6aa149e59c2e51d770030048d2e78d087757dad",
+  "precision": "int4",
+  "context_tokens": 32214,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "d66219710e1c33aa9a54614387a51cdf1d4b9ac4534e384ced02a9d0459ea5b6",
+      "question": "\nQuestion: What does the boy receive as a gift from his father after his mother dies?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A foal.",
+      "predicted_answer": " A golden horse.",
+      "question_tokens": 27,
+      "output_tokens": 5
+    },
+    {
+      "id": "0aa9b24bd7a8cd39a917947656d023bc4ab9f5287a7113b6a7e2899b2cbf22c8",
+      "question": "\nQuestion: Where did the boy and the colt rest?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Inside a rock.",
+      "predicted_answer": " The boy and the colt rested in a golden fountain.",
+      "question_tokens": 21,
+      "output_tokens": 13
+    },
+    {
+      "id": "186e1f4b69f5da1cafa5c5e2ed02b215b6e9a3d309602ad0cf5b5f23c3b484bd",
+      "question": "\nQuestion: What did the prince make for the sultan's daughters?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Seven beautiful bouquets.",
+      "predicted_answer": "3 melons.",
+      "question_tokens": 23,
+      "output_tokens": 5
+    },
+    {
+      "id": "dbb65589cb096c3504fd63552353ad5eed408e2af22fdcabdb7d5de789af22db",
+      "question": "\nQuestion: How did Malik Khorsheed escape the first attempt on his life?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "By taking another path to the stables, and because the colt warned him.",
+      "predicted_answer": " The first attempt on his life was made by the stepmother, who dug a hole in his room, filled it with blades and spears, and covered it with a carpet. The second attempt was made by the stepmother, who bribed the doctor and the boy's teacher to hold him at school the next day",
+      "question_tokens": 25,
+      "output_tokens": 64
+    },
+    {
+      "id": "2c8640ca304f4e5285cb721b0833b59222576d83314b7c31e9ffd110d6bde1c8",
+      "question": "\nQuestion: What happens when the youngest princess chooses the gardener's assistant as her suitor?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The king weds him to his daughter, and has them move out to a shed, while he marries the elder two in a seven-day and seven-night celebration.",
+      "predicted_answer": " The youngest princess chooses the gardener's assistant as her suitor, but he is not recognized by the king.",
+      "question_tokens": 28,
+      "output_tokens": 24
+    },
+    {
+      "id": "3e6bfb3b470cd3a37ffebd44e832ea5f3bede1f995ba10992de090db03e67681",
+      "question": "\nQuestion: How does the queen become pregnant in the tale?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The queen eats the apple given by a Jew and becomes pregnant.",
+      "predicted_answer": " The queen becomes pregnant in the tale by giving birth to a foal.",
+      "question_tokens": 21,
+      "output_tokens": 16
+    },
+    {
+      "id": "ab3c2122a477152dafb37070e80ae03be257405f42e7945ef07695cdf1db87d0",
+      "question": "\nQuestion: What job did Kydras find after being sacked from being a donkey keeper?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A horse keeper for another bai.",
+      "predicted_answer": " Kydras found work as a horse keeper for another bai.",
+      "question_tokens": 28,
+      "output_tokens": 15
+    },
+    {
+      "id": "a551f05b35a5f72a6750868b139296c794d5c822d87a0e610854bf5dead758a0",
+      "question": "\nQuestion: Who givens the boy the colt for leaving?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "His father.",
+      "predicted_answer": " The stepmother, who conspired to kill the prince's horse, gave the boy the colt for leaving.",
+      "question_tokens": 23,
+      "output_tokens": 24
+    }
+  ]
+}

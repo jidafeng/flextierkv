@@ -1,0 +1,84 @@
+{
+  "id": "c38efd339ec8324e6ffc0a7d7f25f2ab5cee40c3c583b018ce0c03ef38e82e3f",
+  "precision": "fp16",
+  "context_tokens": 23847,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "bfb1c89f6c9be125bcd783f278bd72c020470ace72094730416805882ec83485",
+      "question": "\nQuestion: Where was the club 'Sunset' located?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In the Hotel Metropol.",
+      "predicted_answer": "69 Bulevar Kralja Aleksandra.",
+      "question_tokens": 21,
+      "output_tokens": 10
+    },
+    {
+      "id": "8ac2b30f70bf2fccd9aa9c4f271d3c34359cebb5fca93f2f53a77d2944d2fcc6",
+      "question": "\nQuestion: When did Ruski car open?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In 1890.",
+      "predicted_answer": "1890.",
+      "question_tokens": 18,
+      "output_tokens": 4
+    },
+    {
+      "id": "b308b5b2b9512326f111f5b4f2134aaeb7f39470de49b395aa92def5980295b9",
+      "question": "\nQuestion: What was the target audience of club 'Duga'?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Rich and famous, pretty girls and show-business stars.",
+      "predicted_answer": " The target audience of club \"Duga\" was the affluent and wealthy members of the city elite, including businessmen, politicians, and athletes.",
+      "question_tokens": 23,
+      "output_tokens": 29
+    },
+    {
+      "id": "8b73325fcb8f30ddba14991059030fd672a73d8a41d9fc5544f57f19688f93f4",
+      "question": "\nQuestion: When did Skadarlija begin to acquire its bohemian character?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In the last few decades of the 19th century, and particularly after 1901 and demolition of 'Dardaneli'.",
+      "predicted_answer": "1830s.",
+      "question_tokens": 26,
+      "output_tokens": 5
+    },
+    {
+      "id": "674bdcaf52d09b5684b92cc415d0bbd55a3f7109b402ca23fb06f492175d6364",
+      "question": "\nQuestion: What is the symbol of Skadarlija?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Fedora hat.",
+      "predicted_answer": " The symbol of Skadarlija is a Fedora hat.",
+      "question_tokens": 21,
+      "output_tokens": 13
+    },
+    {
+      "id": "76e9d62aacc3a7a04e26f5b4f2257a8ea220bda767581c0f6ac77f7b4308d135",
+      "question": "\nQuestion: Where was the kafana moved after the building was demolished?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Knez Mihailova Street.",
+      "predicted_answer": " The kafana \"Kod Rajića junaka serbskog\" was moved to Skadarlija after the building was demolished.",
+      "question_tokens": 23,
+      "output_tokens": 30
+    },
+    {
+      "id": "157c5b9842a7ac4552e2f8cf3277e5fe05938aab931d0a77b0d3f2d6f8d90a90",
+      "question": "\nQuestion: What was the name of the kafana located on the sandy beach across the Sava?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Nica.",
+      "predicted_answer": " \"Nica\".",
+      "question_tokens": 29,
+      "output_tokens": 5
+    },
+    {
+      "id": "a59ffd953b941b1c0116f91fdfdcd26d664db885682f0b18f42a193ed4388d45",
+      "question": "\nQuestion: Why was the surrounding neighborhood named after Žagubica?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Because it became a popular meeting place and people would say 'lets meet at Žagubica'.",
+      "predicted_answer": " The surrounding neighborhood was named after Žagubica because of its historical significance and the fact that it was once an outer village-turned-suburb, along the local stream, Čuburski Potok.",
+      "question_tokens": 23,
+      "output_tokens": 42
+    }
+  ]
+}

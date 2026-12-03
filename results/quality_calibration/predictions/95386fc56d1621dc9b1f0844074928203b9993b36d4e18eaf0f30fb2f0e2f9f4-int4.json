@@ -1,0 +1,84 @@
+{
+  "id": "95386fc56d1621dc9b1f0844074928203b9993b36d4e18eaf0f30fb2f0e2f9f4",
+  "precision": "int4",
+  "context_tokens": 14907,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "3642a99dd29bde1bd98a7b5f5c8bc0bf82131608ad3b6a01853ee8cbb9e4ac93",
+      "question": "\nQuestion: When was education made compulsory until the age of 18 for all citizens?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Education was made compulsory until the age of 18 for all citizens in 2007.",
+      "predicted_answer": "1960",
+      "question_tokens": 26,
+      "output_tokens": 3
+    },
+    {
+      "id": "d82c8ad30805222b0a0a48f2c738e7533add2d11d1e16f6bfeec643e1f7dfdd4",
+      "question": "\nQuestion: What was the outcome of the conflict between Palestinians and Israelis?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Palestinians claimed victory and Fatah and the PLO became famous across the Arab world.",
+      "predicted_answer": " The conflict between Palestinians and Israelis, also known as the Israeli-Palestinian conflict, has had various outcomes throughout its history. Here are some of the key events and outcomes:\n\n1. **1948-1949:** The establishment of the State of Israel led to the displacement of hundreds of thousands of Palestinians, known as",
+      "question_tokens": 23,
+      "output_tokens": 64
+    },
+    {
+      "id": "467d5dccbdc4cde1a10a7596c49612435aa32eb016c20ebd1241dfed5f0df38f",
+      "question": "\nQuestion: What was the plan of Britain, France, and Israel to seize the Suez Canal?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Israel would attack Egypt, and Britain and France would then call on both sides to withdraw.",
+      "predicted_answer": " Britain, France, and Israel signed an armistice agreement in 1954, which allowed them to seize the Suez Canal.",
+      "question_tokens": 29,
+      "output_tokens": 28
+    },
+    {
+      "id": "dda3e2041997294a6e83d5fcdf3c12b99d4f738f05caf19f8ccd2388d71483fd",
+      "question": "\nQuestion: When was the disengagement from the Gaza Strip completed?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "12 September 2005.",
+      "predicted_answer": "12 September 2005",
+      "question_tokens": 23,
+      "output_tokens": 6
+    },
+    {
+      "id": "e8b679354de65877b2f6743f978c32e3ade4447ca758758d3b080d1f9e54d3ab",
+      "question": "\nQuestion: What was the May 17 Agreement?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The May 17 Agreement was signed between Israel and Lebanon, paving the way for an Israeli withdrawal from Lebanese territory through a few stages.",
+      "predicted_answer": " The May 17 Agreement was a peace agreement between Israel and Lebanon, signed on May 17, 1993.",
+      "question_tokens": 19,
+      "output_tokens": 25
+    },
+    {
+      "id": "6d519490c58ea37a1a602ff9a0554130fd11d5d49a6cc03fee8a4941ce8a8c08",
+      "question": "\nQuestion: Who became the Prime Minister of Israel after Levi Eshkol's death?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Golda Meir.",
+      "predicted_answer": " Yitzhak Rabin",
+      "question_tokens": 26,
+      "output_tokens": 7
+    },
+    {
+      "id": "6df83aef2c21ebd6b3d43e361bcbfe5100d98ef977190350c286682f2d60e1a8",
+      "question": "\nQuestion: What were the Oslo Accords?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Oslo Accords were a Declaration of Principles signed by Israel and the Palestine Liberation Organization (PLO) on the South Lawn of the White House.",
+      "predicted_answer": " The Oslo Accords were a series of agreements signed in 1993 between Israel and the Palestine Liberation Organization (PLO) aimed at establishing a framework for peace in the Middle East. The main objectives of the Oslo Accords were:\n\n1. To establish a Palestinian Authority (PA) in the Gaza Strip and the West",
+      "question_tokens": 18,
+      "output_tokens": 64
+    },
+    {
+      "id": "e0c3bf38e45304bf396c28c24f994ebe641d869c874cea62e0a2f2f18d04a88e",
+      "question": "\nQuestion: What led to Ben-Gurion's resignation in 1961?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A Herut no-confidence motion over the resurfaced Lavon Affair led to Ben-Gurion's resignation.",
+      "predicted_answer": " Ben-Gurion's resignation in 1961 was due to a combination of factors, including his increasing dissatisfaction with the Soviet Union's support for the Palestinian cause, his growing concern about the Soviet Union's influence in the Middle East, and his desire to distance Israel from the Soviet Union's policies.\n\nIn 1961",
+      "question_tokens": 25,
+      "output_tokens": 64
+    }
+  ]
+}

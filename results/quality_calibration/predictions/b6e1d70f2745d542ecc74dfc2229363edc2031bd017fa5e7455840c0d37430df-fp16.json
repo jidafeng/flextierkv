@@ -1,0 +1,84 @@
+{
+  "id": "b6e1d70f2745d542ecc74dfc2229363edc2031bd017fa5e7455840c0d37430df",
+  "precision": "fp16",
+  "context_tokens": 26815,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "ea9ae5689fa17d276e2b60f4aab38ea2895f984be99874cf332d54290045d6a3",
+      "question": "\nQuestion: What was the subject of ISO 2897?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Designation of impact-resistant polystyrenes.",
+      "predicted_answer": "2897 was the subject of ISO 2897, which was about cheese and processed cheese products.",
+      "question_tokens": 21,
+      "output_tokens": 21
+    },
+    {
+      "id": "d52edb208a0119e5de7a428333c47a345e629a012e419893b73a8c666a236727",
+      "question": "\nQuestion: What is the scope of ISO 2407?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Testing of the accuracy of internal cylindrical grinding machines with horizontal spindle.",
+      "predicted_answer": " ISO 2407 is a standard for the measurement of carbon variation in threads of hardened and tempered bolts, screws, and studs.",
+      "question_tokens": 21,
+      "output_tokens": 27
+    },
+    {
+      "id": "e1eb8fa118d04721d921b6b6df188463c8cbcd1adfbea1a86dbb4e9bbe0a63e9",
+      "question": "\nQuestion: What is the scope of ISO 2178?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A method for non-destructive measurements of the thickness of non-magnetic coatings on magnetic substrates, using magnetic induction or the magnetic attraction principle.",
+      "predicted_answer": " ISO 2178 is a standard for rubber footwear, lined industrial vulcanized-rubber boots — Specification.",
+      "question_tokens": 21,
+      "output_tokens": 23
+    },
+    {
+      "id": "857937c9efb9564234754dc1a7d836dd7990b6b82ec83d85ce351df3e1f5fa33",
+      "question": "\nQuestion: What does ISO 2604-5:1978 specify?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "ISO 2604-5:1978 specifies the technical delivery conditions for welded austenitic stainless steel tubes.",
+      "predicted_answer": " ISO 2604-5:1978 specifies the requirements for the design of structures for the protection of workers in the construction industry.",
+      "question_tokens": 24,
+      "output_tokens": 28
+    },
+    {
+      "id": "b945fade87c40defb41eea12ab6c9d4aecc79dce0371b11f065ebc353cfa5c1c",
+      "question": "\nQuestion: What does ISO 2951 specify?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "A method for the determination of insulation resistance of vulcanized rubber.",
+      "predicted_answer": " ISO 2951 specifies the classification of brown coals and lignites by their types on the basis of total moisture content and tar yield.",
+      "question_tokens": 19,
+      "output_tokens": 29
+    },
+    {
+      "id": "09062e1188c247b80e530c015737731ffc0c79826ce70d58ba9562d48090db01",
+      "question": "\nQuestion: What is the purpose of ISO 2719:2016?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "For determining the flash point of a liquid using the Pensky-Martens closed cup method.",
+      "predicted_answer": " ISO 2719:2016 is a standard for sampling airborne radioactive materials from the stacks and ducts of nuclear facilities.",
+      "question_tokens": 24,
+      "output_tokens": 26
+    },
+    {
+      "id": "5acb42a0d387e889a82737c470d54d5b122f8a897565c72fce29ffbcb2ef480a",
+      "question": "\nQuestion: What does ISO 2411 specify?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The method for determining the adhesion of rubber or plastics coatings to fabrics.",
+      "predicted_answer": " ISO 2411 specifies rubber products — Determination of hardness.",
+      "question_tokens": 19,
+      "output_tokens": 14
+    },
+    {
+      "id": "128ce5822ef2ecee49616777e5ab26046f5f7093490f5c0c886a72c862638795",
+      "question": "\nQuestion: What is the scope of ISO 2936?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The scope of ISO 2936 is assembly tools for screws and nuts, specifically hexagon socket screw keys.",
+      "predicted_answer": " ISO 2936 is a standard for the classification of textiles by surface appearance.",
+      "question_tokens": 21,
+      "output_tokens": 17
+    }
+  ]
+}

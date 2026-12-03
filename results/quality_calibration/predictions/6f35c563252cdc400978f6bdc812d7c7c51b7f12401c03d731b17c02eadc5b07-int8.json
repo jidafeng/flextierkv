@@ -1,0 +1,84 @@
+{
+  "id": "6f35c563252cdc400978f6bdc812d7c7c51b7f12401c03d731b17c02eadc5b07",
+  "precision": "int8",
+  "context_tokens": 22528,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "8f48c16881d49e3dfb13ec552b671d3a8f5335bede250e4e65c0691a19db7ed5",
+      "question": "\nQuestion: How does social exclusion affect healthcare services for queer Indians?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Makes them less relevant or accessible.",
+      "predicted_answer": " Social exclusion can lead to reduced access to healthcare services for queer Indians. This can be attributed to several factors:\n\n1. **Stigma and discrimination**: Queer Indians may face stigma and discrimination from healthcare providers, which can lead to a lack of trust and a reluctance to seek medical care.\n2. **Limited access to",
+      "question_tokens": 22,
+      "output_tokens": 64
+    },
+    {
+      "id": "d2ac5f98f73f6bfd10a4b5e9b89bfdb64a0f525050515e6f7ccad703faf92171",
+      "question": "\nQuestion: What argument are opponents of queer marriage in India borrowing?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The argument used by opponents in the West who claimed that it goes against Western culture.",
+      "predicted_answer": " Opponents of queer marriage in India are borrowing the argument from Western opponents who claimed that queer marriage is against Western culture.\n\nSpecifically, they are citing the following arguments:\n\n1. \"It goes against Indian culture\" - This argument is borrowed from Western opponents who claimed that queer marriage is against Western culture.\n2. \"",
+      "question_tokens": 22,
+      "output_tokens": 64
+    },
+    {
+      "id": "371c23d0f2b63a95e636c861a12e72ed13343e761e8e7f55b8d3d9c59216ac03",
+      "question": "\nQuestion: What did Senior Advocate Vrinda Grover draw the Bench's attention to?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The violence and discrimination faced by queer persons, particularly trans individuals, from their own families.",
+      "predicted_answer": " The Bench's attention was drawn to the violence and discrimination faced by queer persons, particularly trans individuals, from their own families.",
+      "question_tokens": 27,
+      "output_tokens": 26
+    },
+    {
+      "id": "f43f115c43407656158e48fe6033e0d8f35b9c6dd170cf271432ba2285c877d1",
+      "question": "\nQuestion: What percentage of Indians expressed the belief that society should accept homosexuality?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "37%.",
+      "predicted_answer": "37%\n\nAccording to the text, 37% of Indians expressed the belief that society should accept homosexuality. This was found in a multinational survey conducted by the Pew Research Center in 2019.",
+      "question_tokens": 24,
+      "output_tokens": 40
+    },
+    {
+      "id": "055c08f5ab2f6f291c006bd830bf5229153d7392cf2482d19fa7b397c00d9632",
+      "question": "\nQuestion: According to the Union Government, is the right to marry absolute?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " No, the right to marry is not absolute.\n\nThe Union Government argued that denying the right to marry for queer Indians does not violate the fundamental rights guaranteed under Articles 14, 15, 19, 21, and 25 of the Indian Constitution. They pointed out that the Union Government opposed extending the right to",
+      "question_tokens": 24,
+      "output_tokens": 64
+    },
+    {
+      "id": "618f0762024c37bcff248176557b3dd3229645bc16cfe2f4a6b2af6a44a7591c",
+      "question": "\nQuestion: What rights are denied to the legally unrecognised spouses of queer people according to the Supreme Court ruling on Rajesh v. Rajbir Singh?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Legally unrecognised spouses of queer people are denied the spousal consortium rights considered in claims for injury and death in the Motor Vehicle Act of 1988 cases.",
+      "predicted_answer": " The Supreme Court ruled that the Union Government's opposition to extending the right to marry to queer Indians is based on the argument that the challenge to notice and objection provisions of the Special Marriage Act and Foreign Marriage Act and adoption regulations unrelated to same-sex marriage is void.\n\nSpecifically, the Court ruled that the Union Government's argument",
+      "question_tokens": 40,
+      "output_tokens": 64
+    },
+    {
+      "id": "776d26fdc0faff5705678edeb3655cfec94535e00d19ff6920b52da496579a0b",
+      "question": "\nQuestion: What were the effects of harassment on the students?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Reduced social interaction with peers, anxiety and depression, and discontinuation of school.",
+      "predicted_answer": " The students of the Indian National AIDS Control Organisation reported that they faced stigma, homophobia, and discrimination due to their sexual orientation and gender identity. They also experienced homelessness and suicide due to the lack of support and acceptance from their families and society.",
+      "question_tokens": 21,
+      "output_tokens": 50
+    },
+    {
+      "id": "6b18aeb5508b3d659bbffdd796c6de9830d98390075609532e9c44d083646736",
+      "question": "\nQuestion: According to the Union Government, who should enact legislation to govern human relationships?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The legislature reflecting the collective wisdom of the nation.",
+      "predicted_answer": " The Union Government of India should enact legislation to govern human relationships, as they argue that the current laws governing marriage, adoption, and other relationships do not recognize the rights of queer individuals.",
+      "question_tokens": 26,
+      "output_tokens": 38
+    }
+  ]
+}

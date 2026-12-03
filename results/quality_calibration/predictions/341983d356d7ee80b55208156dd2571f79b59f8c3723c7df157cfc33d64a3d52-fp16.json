@@ -1,0 +1,84 @@
+{
+  "id": "341983d356d7ee80b55208156dd2571f79b59f8c3723c7df157cfc33d64a3d52",
+  "precision": "fp16",
+  "context_tokens": 15882,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "b65ca541625db64063976525e92c6055dff0fb063fe79fad32f6d1f6be39ab5c",
+      "question": "\nQuestion: How does the white dove become a human maiden?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The youth captures her and she becomes a human maiden.",
+      "predicted_answer": " According to the tale, the white dove becomes a human maiden by being transformed into one by the magic of the jinn princesses. The story states that the dove is taken to the palace of the jinn princesses, where she is transformed into a human maiden by the magic of the princesses.",
+      "question_tokens": 21,
+      "output_tokens": 62
+    },
+    {
+      "id": "7c722e2de335b210cf8c478578196d15371a8f8e66e1c64f1494270b7952a411",
+      "question": "\nQuestion: What does the giant tell the youth about his state?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The giant explains his state is due to the same magician that left him up the mountain.",
+      "predicted_answer": " The giant tells the youth that his state is due to the same magician that left him up the mountain, but the youth can help both of them.",
+      "question_tokens": 22,
+      "output_tokens": 31
+    },
+    {
+      "id": "aca8b207f3fe7ffd1bfa45059228fb6e1e7135da1195d1f0036272a7eee089c8",
+      "question": "\nQuestion: Who does Malek-Ahmad ask about the location of Mount Qaf?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "His brothers-in-law.",
+      "predicted_answer": " The eldest jinn brother, ruler of the small birds, asks Malek-Ahmad about the location of Mount Qaf.",
+      "question_tokens": 27,
+      "output_tokens": 27
+    },
+    {
+      "id": "c3f223fe766971cdd39c6aeb91955149f0818a00ade0fd97b6b94007391b9a02",
+      "question": "\nQuestion: Why did Mazin decapitate Bahram?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To end his menace once and for all.",
+      "predicted_answer": " Mazin decapitated Bahram because he had brought another student/victim with him, and Mazin was tricked into believing that Bahram had brought a new student. Mazin, being a cunning and resourceful character, had initially opened the forbidden door to the room where Bahram was supposed to be, and",
+      "question_tokens": 21,
+      "output_tokens": 64
+    },
+    {
+      "id": "4fad86b5c973412e1b2d6efe55c89d97fa141223c7cd581ac7145ebb15356f5f",
+      "question": "\nQuestion: Why did Hassan wear the cap of invisibility?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To hide himself while visiting Shawahi in the city.",
+      "predicted_answer": " Hassan wore the cap of invisibility to protect himself from the magician's spells and to avoid being caught by the magician's servants.",
+      "question_tokens": 21,
+      "output_tokens": 27
+    },
+    {
+      "id": "49579fb78649b7fe8629932874281a4d73669d325f46994871d174de4d77343a",
+      "question": "\nQuestion: Who does the peri-wife ask to come find her on Mount Qaf?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Her husband.",
+      "predicted_answer": " The peri-wife asks her husband, the prince, to come find her on Mount Qaf.",
+      "question_tokens": 26,
+      "output_tokens": 20
+    },
+    {
+      "id": "483a4ca48d0176c85c8c74936cf73c54604938ab7a2d83dc4e156ffa98d80c2a",
+      "question": "\nQuestion: What does the gentleman ask Joseph to do?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "To fill a sack and throw it off the mountain.",
+      "predicted_answer": " The gentleman asks Joseph to buy a buffalo's skin, hide it inside it, let the ravens take him up to the hill, and then throw the sack of precious stones to the man.",
+      "question_tokens": 20,
+      "output_tokens": 40
+    },
+    {
+      "id": "96a24dbe81d9f50d8041ded1eea11afc3a3999adca9d5beafaf219932bce1079",
+      "question": "\nQuestion: Who does Hassan visit in the cell?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "His wife.",
+      "predicted_answer": " The genii princesses.",
+      "question_tokens": 19,
+      "output_tokens": 7
+    }
+  ]
+}

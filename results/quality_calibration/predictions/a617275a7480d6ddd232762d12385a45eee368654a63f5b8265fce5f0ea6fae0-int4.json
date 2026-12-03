@@ -1,0 +1,84 @@
+{
+  "id": "a617275a7480d6ddd232762d12385a45eee368654a63f5b8265fce5f0ea6fae0",
+  "precision": "int4",
+  "context_tokens": 14177,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "615897fe0889eaa0436b59d583f9dc03d18cf379198b5b773ddecfb2a8bf9038",
+      "question": "\nQuestion: Where was James Stewart named the 1st Earl of Moray?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In Aberdeen.",
+      "predicted_answer": " The Earl of Moray was named by King James V of Scotland, who was the 1st Earl of Moray.",
+      "question_tokens": 25,
+      "output_tokens": 26
+    },
+    {
+      "id": "9a4f8c7aa181aaf84f550902060c6609666a2896fa8067c496e7f83f19272951",
+      "question": "\nQuestion: Did the clergy have a high standard of life?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " No, the clergy in Nairn had a relatively low standard of life.",
+      "question_tokens": 21,
+      "output_tokens": 17
+    },
+    {
+      "id": "4a321ed19aba792948f3322c377d920d49903ba6e7474e79bbe55589ff91b576",
+      "question": "\nQuestion: What title did Archibald Campbell hold in Nairn?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "King's Crowner.",
+      "predicted_answer": "2nd Earl of Moray.",
+      "question_tokens": 24,
+      "output_tokens": 8
+    },
+    {
+      "id": "f80d4822ac5882f3b70230fef1dd3d45ddfb26873db2e97708197abc82b857bc",
+      "question": "\nQuestion: Who were the two Bishops in dispute with Alexander Stewart?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Alexander Bur, Bishop of Moray and Alexander de Kininmund Bishop of Aberdeen.",
+      "predicted_answer": " Alexander Bur, Bishop of Moray and Alexander de Kininmund, Bishop of Aberdeen were in dispute with Alexander Stewart, Earl of Buchan.",
+      "question_tokens": 23,
+      "output_tokens": 30
+    },
+    {
+      "id": "53c2ea48eab1a37b8c1490e45deb6bafa4ad86567f0eccfb7989c27e547bb226",
+      "question": "\nQuestion: When did Edward I become Lord Paramount of Scotland?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "11th of June.",
+      "predicted_answer": "11th of June 1292",
+      "question_tokens": 21,
+      "output_tokens": 8
+    },
+    {
+      "id": "a70aa58ebf6030f13513b6f26f4a4f2a123fba1b6b9e69cdf3e424ec353433ff",
+      "question": "\nQuestion: What happened to the beaches of Nairn during World War II?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Landmines were planted and later cleared by the 11th Company, Bomb Disposal, Royal Engineers.",
+      "predicted_answer": " During World War II, the beaches around Nairn were used extensively for training exercises for the Normandy landings. Landmines were planted on the beaches, and high-pressure water jetting was used to displace shingle on top of mines to make clearance easier.",
+      "question_tokens": 25,
+      "output_tokens": 56
+    },
+    {
+      "id": "3bd65025bd0e4f4994f7da2363383057bb8c64d6917f250ce51a244f00e09acf",
+      "question": "\nQuestion: Who was the first named Thane of Cawdor?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Donald Calder.",
+      "predicted_answer": " Donald Calder, 1st Thane of Cawdor.",
+      "question_tokens": 24,
+      "output_tokens": 15
+    },
+    {
+      "id": "2a5087c7198700de9b8993ac912c1cd51b0ff46720c9c6ec34446bf99efb6725",
+      "question": "\nQuestion: Who passed through Nairn in 1304?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "William Wallace.",
+      "predicted_answer": " Sir Andrew Moray.",
+      "question_tokens": 22,
+      "output_tokens": 6
+    }
+  ]
+}

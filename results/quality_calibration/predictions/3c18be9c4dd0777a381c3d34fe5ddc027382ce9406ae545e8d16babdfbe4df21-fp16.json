@@ -1,0 +1,84 @@
+{
+  "id": "3c18be9c4dd0777a381c3d34fe5ddc027382ce9406ae545e8d16babdfbe4df21",
+  "precision": "fp16",
+  "context_tokens": 15526,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "ff87358bdfbec697aaac6bef1e3c27ed31cd3c74702f619b18850401f02c55e7",
+      "question": "\nQuestion: How many garden buildings remain in Stowe?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Some forty structures.",
+      "predicted_answer": "27 separate garden buildings are designated Grade I, Historic England's highest grade, denoting buildings of \"exceptional interest\".",
+      "question_tokens": 20,
+      "output_tokens": 25
+    },
+    {
+      "id": "2ed2d6f077e5c803477df899681c96e06163e5edba8b42480c01e1edfd4bb4f9",
+      "question": "\nQuestion: What is the shape of the building?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The building is triangular in plan.",
+      "predicted_answer": " The shape of the building is described as a circular temple, consisting of ten unfluted Roman Ionic columns raised up on a podium of three steps.",
+      "question_tokens": 19,
+      "output_tokens": 31
+    },
+    {
+      "id": "a00c42ddfee5d628cc5a255e8e33763c3b33c68828536f396dacfb4b34067817",
+      "question": "\nQuestion: Who designed the Elysian Fields?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "William Kent.",
+      "predicted_answer": " William Kent",
+      "question_tokens": 19,
+      "output_tokens": 3
+    },
+    {
+      "id": "653a922e3906ab61e7f4b018e8ab6715ab7a83ab3624ee91c25827671bbf0c30",
+      "question": "\nQuestion: Who designed the central piers of the Oxford Gates?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "William Kent.",
+      "predicted_answer": " William Kent",
+      "question_tokens": 22,
+      "output_tokens": 3
+    },
+    {
+      "id": "994c1612149c23317cf12927f0fcb7b679513d253f36fa19e29be55954577b3a",
+      "question": "\nQuestion: What is inscribed on the exterior of the Temple of Friendship?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "AMICITIAE S (sacred to friendship).",
+      "predicted_answer": " AMICITIAE S (sacred to friendship).",
+      "question_tokens": 24,
+      "output_tokens": 14
+    },
+    {
+      "id": "0fe08ad5f64560508bb9de26a2bd1e0e789741200155b26ab86fcadc462199fb",
+      "question": "\nQuestion: Who designed the small belvedere located in the Grecian Valley?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "James Gibbs.",
+      "predicted_answer": " The small belvedere located in the Grecian Valley was designed by James Gibbs.",
+      "question_tokens": 26,
+      "output_tokens": 19
+    },
+    {
+      "id": "3a1b3d50ad50703e4ac7493a693319c4a3d51b2ab8ae9a982df86157528c41a1",
+      "question": "\nQuestion: What is the architectural style of the Lamport Lodge?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Tudor Gothic style.",
+      "predicted_answer": " The architectural style of the Lamport Lodge is a Tudor Gothic style.",
+      "question_tokens": 22,
+      "output_tokens": 16
+    },
+    {
+      "id": "15a8353e1137ae5fafa8f10efca10c640c514f52e87b3c52e9e6e59b736a4791",
+      "question": "\nQuestion: When was the Chinese House built?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "In 1738.",
+      "predicted_answer": "1738",
+      "question_tokens": 18,
+      "output_tokens": 3
+    }
+  ]
+}

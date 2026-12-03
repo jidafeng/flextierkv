@@ -1,0 +1,84 @@
+{
+  "id": "0366cb6b14b6ed5b0bfc086afb579c62716cae6778e1921fabe5036f45c7a64d",
+  "precision": "fp16",
+  "context_tokens": 24893,
+  "context_tokens_bounds": [
+    16384,
+    32768
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "03a98c90e35598af3aaa9d5e3f05e25bb4b2708e117d07ab75aaf15479005c7f",
+      "question": "\nQuestion: What is the situation of police brutality in South Africa?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "South African police are commonly accused of excessive force, with ten deaths attributed to police the same year (2020).",
+      "predicted_answer": " Police brutality is a significant issue in South Africa, with a history of violence and abuse of power by law enforcement agencies. The situation is complex and multifaceted, with various factors contributing to the prevalence of police brutality.\n\nAccording to the report, the police force in South Africa is divided into 25 regional forces and one",
+      "question_tokens": 22,
+      "output_tokens": 64
+    },
+    {
+      "id": "371718e9b566c50fc482807927f4ce6c4e11289b36fce9a8907987fc679db87d",
+      "question": "\nQuestion: What is the name of the national police watchdog in Belgium?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Committee P.",
+      "predicted_answer": " The Ombudsman Commission",
+      "question_tokens": 23,
+      "output_tokens": 7
+    },
+    {
+      "id": "aff594c18f40e9f26ec818c33201860f768beb352389edc181f6f269edbaa71d",
+      "question": "\nQuestion: What did human rights organizations say about the handling of protests by Venezuelan authorities?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Human rights organizations condemned the Venezuelan government for its handling of protests, with methods ranging from the use of rubber pellets and tear gas to instances of live ammunition and torture of arrested protestors, according to organizations like Amnesty International and Human Rights Watch.",
+      "predicted_answer": " Human rights organizations, such as Amnesty International and the Human Rights Watch, have condemned the handling of protests by Venezuelan authorities, particularly in regards to the use of excessive force, torture, and arbitrary detention.\n\nSpecifically, they have reported the following incidents:\n\n* The use of tear gas, rubber bullets, and live ammunition against",
+      "question_tokens": 26,
+      "output_tokens": 64
+    },
+    {
+      "id": "2eaee348e4764e34112fc87229a66a9c36069ef29d897a4bacd1b494096bbb4b",
+      "question": "\nQuestion: What happened to protestors and activists during India's independence struggle?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "They were subject to Lathi charges and shootings.",
+      "predicted_answer": " Police brutality was a major issue during India's independence struggle. The police used excessive force, including batons, rubber bullets, and tear gas, against protesters and activists. Many were beaten, injured, or killed, and some were subjected to forced labor or imprisonment.\n\nSpecific incidents include:\n\n* The Jallianwala",
+      "question_tokens": 23,
+      "output_tokens": 64
+    },
+    {
+      "id": "3da15cac2a8bb822079489fa31f002f2511b899aa220da3114f6949a3b9ca5e4",
+      "question": "\nQuestion: Who was killed in Soweto by police officers?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Nathaniel Julius.",
+      "predicted_answer": "16-year-old Nathaniel Julius was killed in Soweto by police officers from the El Dorado police station.",
+      "question_tokens": 22,
+      "output_tokens": 24
+    },
+    {
+      "id": "449dd44b3299cc0d66dcbb2467cf7fbfd4f14da3fcd968997d172c87dd8c0df8",
+      "question": "\nQuestion: What happened to Mehdi in 2019?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Mehdi was run over by a police car on patrol.",
+      "predicted_answer": " Mehdi was killed in police custody in 2019.",
+      "question_tokens": 21,
+      "output_tokens": 13
+    },
+    {
+      "id": "2ee85cb881b04faf20da21b443b39e6b63f4f9bf00c52ebe3e747da971fb12a1",
+      "question": "\nQuestion: Which minority group is most targeted by police brutality in Slovakia?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The Romani minority.",
+      "predicted_answer": " Romani people",
+      "question_tokens": 23,
+      "output_tokens": 4
+    },
+    {
+      "id": "0d44ff9e798354cbe89e8dc7685665ea0b3f30597627f2165baa41a1c4fb8fe0",
+      "question": "\nQuestion: What was the cause of the yellow vests protests in France?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "An increased fuel tax made by President Emmanuel Macron.",
+      "predicted_answer": " The yellow vests protests in France were caused by a combination of factors, including:\n\n1. Economic inequality: The protests were sparked by the perception that the wealthy elite were getting away with their wealth and privileges, while the poor and middle class were struggling to make ends meet.\n2. High unemployment: Many people were facing high",
+      "question_tokens": 23,
+      "output_tokens": 64
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "366a5328b9fab32d647c055f66a8b29a0d262d90c495c73d4e80bf86c7f39d2b",
+  "precision": "fp16",
+  "context_tokens": 14302,
+  "context_tokens_bounds": [
+    8192,
+    16384
+  ],
+  "status": "ok",
+  "predictions": [
+    {
+      "id": "9dae913c9381325a66520afccf03f5c82f4add0af9c5f434a9ccc2020a2fbe3a",
+      "question": "\nQuestion: What happened when a rocket was fired from the Gaza Strip into Israel?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "The rocket was intercepted by the Iron Dome.",
+      "predicted_answer": " The rocket was intercepted by the Iron Dome, a missile defense system, and then Israeli airstrikes targeted the launch site in Gaza.",
+      "question_tokens": 25,
+      "output_tokens": 26
+    },
+    {
+      "id": "78d1b81fc3e44be8c96e1e92fc746d2a20e33bba893d3859936184b68675d385",
+      "question": "\nQuestion: Who was shot and later died of his wounds during an arrest raid on Jenin?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "An 18-year-old Palestinian.",
+      "predicted_answer": "18-year-old Palestinian man, whose name was not specified.",
+      "question_tokens": 28,
+      "output_tokens": 13
+    },
+    {
+      "id": "94be25d5d09b1b0e4d02b83e25d9676591258cfcaa6a011180dc87b709d3a8f8",
+      "question": "\nQuestion: How often are the Israeli forces conducting raids in the West Bank?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Almost daily.",
+      "predicted_answer": "145 Israeli military search and arrest operations in the West Bank and 47 Palestinian-owned structures were demolished in 2022, according to the Protection of Civilians Report covering the period 19 July to 1 August 2022.",
+      "question_tokens": 24,
+      "output_tokens": 47
+    },
+    {
+      "id": "d33ccc2fdda60787ce8926006766de0802f8b516c02ccd6efc73a96dd2e1eba3",
+      "question": "\nQuestion: Who confirmed the killing of the 17-year-old Palestinian near Beitin?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Palestinian officials.",
+      "predicted_answer": " Israeli forces confirmed the killing of the 17-year-old Palestinian near Beitin.",
+      "question_tokens": 26,
+      "output_tokens": 17
+    },
+    {
+      "id": "6e5cf1d17956a661089f51068e58c5a901d0533df3e4cdd477cade5b26609da2",
+      "question": "\nQuestion: How many people were killed in the mass shooting in Bnei Brak?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Five.",
+      "predicted_answer": "27 Palestinians were killed in the mass shooting in Bnei Brak.",
+      "question_tokens": 27,
+      "output_tokens": 16
+    },
+    {
+      "id": "a1a3a9fbe58cbe2e8e58a95c6cf5f84b342c04638cc0e1c18dee72d32232374f",
+      "question": "\nQuestion: Were there any casualties or damage caused by the rockets fired towards Tel Aviv?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "No.",
+      "predicted_answer": " No, there were no casualties or damage reported from the rockets fired towards Tel Aviv.",
+      "question_tokens": 26,
+      "output_tokens": 18
+    },
+    {
+      "id": "1a4444ceacc1a4109e75c143b91fa29ec1d322a34f4ab62c77b3e023400cfedd",
+      "question": "\nQuestion: Why were 35 people left homeless?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Israeli authorities demolished a three-storey building in Silwan stating that the owners had no permits.",
+      "predicted_answer": "35 people were left homeless due to the demolitions carried out by Israeli forces in Silwan, a Palestinian neighborhood in East Jerusalem.",
+      "question_tokens": 19,
+      "output_tokens": 27
+    },
+    {
+      "id": "57642d5ffc4382cf8f48ded5d47b3acea26b82da516a8bf22d7d4ea8d747e79e",
+      "question": "\nQuestion: What did the Palestinian Foreign Ministry call the killing?\n",
+      "answer_prefix": "Answer: ",
+      "answer": "Field execution.",
+      "predicted_answer": " The Palestinian Foreign Ministry called the killing a \"field execution\".",
+      "question_tokens": 21,
+      "output_tokens": 13
+    }
+  ]
+}
