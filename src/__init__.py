@@ -1,1 +1,1 @@
-"""Hardware- and reuse-aware tiered KV-cache management for scalable long-context LLM inference."""
+"""FlexTierKV: Profile-Driven Tiered KV-Cache Management Under Memory and Quality Constraints."""

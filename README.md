@@ -1,6 +1,6 @@
-# ECE 750 — Hardware- and Reuse-Aware Tiered KV-Cache Management
+# FlexTierKV: Profile-Driven Tiered KV-Cache Management Under Memory and Quality Constraints
 
-A prototype tiered KV-cache manager and empirical scalability study for multi-document long-context LLM inference on memory-constrained hardware.
+*ECE 750 Course Project* — A prototype tiered KV-cache manager and empirical scalability study for multi-document long-context LLM inference on memory-constrained hardware.
 
 ---
 
@@ -122,7 +122,7 @@ We extended the prototype to two RTX 3070 servers (`129.97.92.169` and `129.97.9
 All raw measurements, profiles, and figures are self-contained inside this directory:
 
 ```text
-scalable_lci/
+flextier-kv/
   configs/experiment.yaml                             # Pinned model, dataset, tier, and budget config
   data_manifests/loogle_shortdep_qa.json              # Document-level 70/30 calibration/held-out split
   profiles/
@@ -176,8 +176,8 @@ scalable_lci/
 Create a node-local virtual environment in `/tmp` to avoid slow NFS Python imports:
 
 ```bash
-cd /path/to/scalable_lci
-run_root="/tmp/ece750-tiered-kv-$USER"
+cd /path/to/flextier-kv
+run_root="/tmp/ece750-flextier-kv-$USER"
 uv venv --python 3.12 "$run_root"
 py="$run_root/bin/python"
 uv pip install --python "$py" \
