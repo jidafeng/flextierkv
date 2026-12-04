@@ -146,7 +146,9 @@ def run_trace_for_policy(
     }
 
 
-def _pretokenize_docs(tokenizer, manifest_rows: list[dict], documents: dict[str, dict]) -> dict[str, dict]:
+def _pretokenize_docs(
+    tokenizer, manifest_rows: list[dict], documents: dict[str, dict], chat_template_kwargs: dict | None = None
+) -> dict[str, dict]:
     out = {}
     for row in manifest_rows:
         doc_id = row["id"]
@@ -154,7 +156,9 @@ def _pretokenize_docs(tokenizer, manifest_rows: list[dict], documents: dict[str,
         q_objs = [doc["questions"][q["id"]] for q in row["questions"]]
         prefixes = {q["answer_prefix"] for q in q_objs}
         prefix = next(iter(prefixes)) if len(prefixes) == 1 else ""
-        prepared = prepare_inputs(tokenizer, doc["context"], [q["question"] for q in q_objs], prefix)
+        prepared = prepare_inputs(
+            tokenizer, doc["context"], [q["question"] for q in q_objs], prefix, chat_template_kwargs=chat_template_kwargs
+        )
         out[doc_id] = {
             "context_ids": prepared["context_ids"],
             "questions_by_id": {
@@ -200,7 +204,9 @@ def main():
         raise ValueError(f"Need {max_needed} docs, found {len(rows)} in split='{args.split}'.")
 
     runner = LLMRunner.from_config(config, args.device, check_gpu_name=not args.skip_gpu_check)
-    pretokenized = _pretokenize_docs(runner.tokenizer, rows[:max_needed], documents)
+    pretokenized = _pretokenize_docs(
+        runner.tokenizer, rows[:max_needed], documents, chat_template_kwargs=config["model"].get("chat_template_kwargs")
+    )
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
 

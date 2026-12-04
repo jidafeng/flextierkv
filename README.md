@@ -122,7 +122,7 @@ We extended the prototype to two RTX 3070 servers (`129.97.92.169` and `129.97.9
 All raw measurements, profiles, and figures are self-contained inside this directory:
 
 ```text
-flextier-kv/
+flextierkv/
   configs/experiment.yaml                             # Pinned model, dataset, tier, and budget config
   data_manifests/loogle_shortdep_qa.json              # Document-level 70/30 calibration/held-out split
   profiles/
@@ -176,8 +176,8 @@ flextier-kv/
 Create a node-local virtual environment in `/tmp` to avoid slow NFS Python imports:
 
 ```bash
-cd /path/to/flextier-kv
-run_root="/tmp/ece750-flextier-kv-$USER"
+cd /path/to/flextierkv
+run_root="/tmp/ece750-flextierkv-$USER"
 uv venv --python 3.12 "$run_root"
 py="$run_root/bin/python"
 uv pip install --python "$py" \

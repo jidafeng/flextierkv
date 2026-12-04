@@ -11,16 +11,19 @@ def _in_bounds(value: int, bounds: list[int] | tuple[int, int]) -> bool:
 
 def hardware_entry(hardware_profile: dict, context_tokens: int, tier: str) -> dict | None:
     """Lookup the smallest valid profiled context entry covering `context_tokens` for `tier`."""
-    matches = []
-    for entry in hardware_profile.get("entries", []):
-        if entry.get("tier") != tier or entry.get("status") != "ok":
-            continue
-        if context_tokens <= entry["context_tokens"]:
-            matches.append(entry)
-    if not matches:
+    valid = [
+        entry
+        for entry in hardware_profile.get("entries", [])
+        if entry.get("tier") == tier and entry.get("status") == "ok"
+    ]
+    if not valid:
         return None
-    # Pick the tightest (smallest) profiled context length >= context_tokens (conservative ceiling).
-    return min(matches, key=lambda e: e["context_tokens"])
+    matches = [entry for entry in valid if context_tokens <= entry["context_tokens"]]
+    if matches:
+        # Pick the tightest (smallest) profiled context length >= context_tokens (conservative ceiling).
+        return min(matches, key=lambda e: e["context_tokens"])
+    # Fallback for alternative tokenizers whose doc length slightly exceeds the largest profiled grid point.
+    return max(valid, key=lambda e: e["context_tokens"])
 
 
 def quality_entry(quality_profile: dict, context_tokens: int, precision: str) -> dict | None:

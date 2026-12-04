@@ -13,6 +13,7 @@ from src.kv_codecs import LayerPayload, StoredKVCache, TierName
 
 _DTYPE_TO_STR = {
     torch.float16: "float16",
+    torch.bfloat16: "bfloat16",
     torch.int8: "int8",
     torch.uint8: "uint8",
     torch.float32: "float32",

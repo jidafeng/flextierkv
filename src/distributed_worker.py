@@ -65,7 +65,13 @@ class DistributedWorker:
             q_objs = [doc["questions"][q["id"]] for q in row["questions"]]
             prefixes = {q["answer_prefix"] for q in q_objs}
             prefix = next(iter(prefixes)) if len(prefixes) == 1 else ""
-            prepared = prepare_inputs(self.runner.tokenizer, doc["context"], [q["question"] for q in q_objs], prefix)
+            prepared = prepare_inputs(
+                self.runner.tokenizer,
+                doc["context"],
+                [q["question"] for q in q_objs],
+                prefix,
+                chat_template_kwargs=self.config["model"].get("chat_template_kwargs"),
+            )
             self.pretokenized[doc_id] = {
                 "context_ids": prepared["context_ids"],
                 "questions_by_id": {

@@ -1,0 +1,62 @@
+# Isolated configuration for the 96 GB Blackwell scale-up experiment (ece-nebula21).
+# Kept completely separate from the RTX 3070 baseline in configs/experiment.yaml.
+model:
+  id: Qwen/Qwen3-8B
+  revision: null
+  dtype: bfloat16
+  attention_backend: sdpa
+  batch_size: 1
+  do_sample: false
+  max_new_tokens: 64
+  chat_template_kwargs:
+    enable_thinking: false
+
+dataset:
+  name: loogle
+  repository: simonjegou/loogle
+  data_dir: shortdep_qa
+  revision: "6e3eaf28d24ce34933170c85de36be2448d0d2a7"
+  parquet_sha256: "1c7b8e770751b66eceb07e037ee59f0d7424b37fd209793e0db80ded179144a5"
+  seed: 42
+  calibration_fraction: 0.70
+  # Lower bounds are exclusive and upper bounds are inclusive.
+  context_token_bins:
+    - [2048, 4096]
+    - [4096, 8192]
+    - [8192, 16384]
+    - [16384, 32768]
+
+tiers:
+  # Ordered from fastest hit latency to lowest persistent memory.
+  candidates:
+    - vram_fp16
+    - vram_int8
+    - vram_int4
+    - cpu_int8
+    - cpu_fp16
+    - recompute
+  int4_group_size: 32
+  use_pinned_memory: true
+  use_cuda_stream_pipeline: true
+
+hardware:
+  # Leave empty to accept any detected Blackwell RTX PRO 6000 device name;
+  # environment_fingerprint() still records the exact GPU name and SM capability.
+  target_gpu: ""
+  safety_margin_mib: 2048
+  # Scale up hardware profiling to 64K tokens (9.0 GiB single-doc BF16 KV on Qwen3-8B),
+  # 2x the maximum context length feasible on the 8 GB RTX 3070.
+  profile_context_lengths: [4096, 8192, 16384, 32768, 65536]
+  profile_question_tokens: 64
+  profile_answer_tokens: 64
+  profile_repeats: 3
+
+policy:
+  max_quality_loss: 0.03
+  relative_latency_tie_tolerance: 0.02
+  # True scale-up budgets on 96 GB Blackwell + 128 GB Host RAM:
+  # - Qwen3-8B BF16 KV = 144 KiB/tok (~2.65 GiB avg held-out doc, 4.5 GiB @ 32K, 9.0 GiB @ 64K).
+  # - 24 GiB VRAM pool fits D=4..8 BF16 docs, hits the FP16 cliff by D=16 (~43 GiB), and hits
+  #   the INT8 cliff by D=24..28 (~32-38 GiB INT8 / ~64-74 GiB BF16).
+  default_vram_cache_budget_mib: 24576
+  default_ram_cache_budget_mib: 81920

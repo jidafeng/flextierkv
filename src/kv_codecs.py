@@ -76,15 +76,16 @@ def build_dynamic_cache(layers_kv: list[tuple[torch.Tensor, torch.Tensor]]) -> D
 
 def quantize_int8(tensor: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
     """Symmetric per-token per-head INT8 quantization along the head_dim axis."""
+    out_dtype = tensor.dtype if tensor.dtype in (torch.float16, torch.bfloat16) else torch.float16
     abs_max = tensor.abs().amax(dim=-1, keepdim=True)
-    scale = (abs_max / 127.0).clamp(min=1e-8).to(torch.float16)
+    scale = (abs_max / 127.0).clamp(min=1e-8).to(out_dtype)
     quantized = torch.clamp(torch.round(tensor.to(torch.float32) / scale.to(torch.float32)), -127, 127).to(torch.int8)
     return quantized.contiguous(), scale.contiguous()
 
 
 def dequantize_int8(quantized: torch.Tensor, scale: torch.Tensor) -> torch.Tensor:
-    """Dequantize symmetric per-token INT8 tensor back to FP16."""
-    return (quantized.to(torch.float16) * scale).contiguous()
+    """Dequantize symmetric per-token INT8 tensor back to scale.dtype (FP16/BF16)."""
+    return (quantized.to(scale.dtype) * scale).contiguous()
 
 
 def quantize_int4(tensor: torch.Tensor, group_size: int = 32) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
@@ -92,6 +93,7 @@ def quantize_int4(tensor: torch.Tensor, group_size: int = 32) -> tuple[torch.Ten
     head_dim = tensor.shape[-1]
     if head_dim % group_size != 0 or group_size % 2 != 0:
         raise ValueError(f"head_dim={head_dim} must be divisible by even group_size={group_size}.")
+    out_dtype = tensor.dtype if tensor.dtype in (torch.float16, torch.bfloat16) else torch.float16
     num_groups = head_dim // group_size
     grouped = tensor.reshape(*tensor.shape[:-1], num_groups, group_size).to(torch.float32)
     xmin = grouped.amin(dim=-1, keepdim=True)
@@ -99,13 +101,13 @@ def quantize_int4(tensor: torch.Tensor, group_size: int = 32) -> tuple[torch.Ten
     scale = ((xmax - xmin) / 15.0).clamp(min=1e-8)
     q = torch.clamp(torch.round((grouped - xmin) / scale), 0, 15).to(torch.uint8)
     packed = ((q[..., 0::2] << 4) | q[..., 1::2]).contiguous()
-    return packed, scale.to(torch.float16).contiguous(), xmin.to(torch.float16).contiguous()
+    return packed, scale.to(out_dtype).contiguous(), xmin.to(out_dtype).contiguous()
 
 
 def dequantize_int4(packed: torch.Tensor, scale: torch.Tensor, xmin: torch.Tensor) -> torch.Tensor:
-    """Unpack 4-bit uint8 tensor and dequantize back to FP16."""
-    hi = ((packed >> 4) & 0x0F).to(torch.float16)
-    lo = (packed & 0x0F).to(torch.float16)
+    """Unpack 4-bit uint8 tensor and dequantize back to scale.dtype (FP16/BF16)."""
+    hi = ((packed >> 4) & 0x0F).to(scale.dtype)
+    lo = (packed & 0x0F).to(scale.dtype)
     unpacked = torch.stack((hi, lo), dim=-1).reshape(*packed.shape[:-1], packed.shape[-1] * 2)
     restored = unpacked * scale + xmin
     return restored.reshape(*packed.shape[:-2], -1).contiguous()

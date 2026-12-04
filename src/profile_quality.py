@@ -139,7 +139,13 @@ def main():
             prefixes = {q["answer_prefix"] for q in questions}
             if len(prefixes) != 1:
                 raise ValueError(f"Document {doc_id} has multiple answer prefixes.")
-            inputs = prepare_inputs(runner.tokenizer, doc["context"], [q["question"] for q in questions], prefixes.pop())
+            inputs = prepare_inputs(
+                runner.tokenizer,
+                doc["context"],
+                [q["question"] for q in questions],
+                prefixes.pop(),
+                chat_template_kwargs=config["model"].get("chat_template_kwargs"),
+            )
             ctx_ids = inputs["context_ids"]
             ctx_len = int(ctx_ids.shape[1])
 

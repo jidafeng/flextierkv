@@ -41,7 +41,7 @@ def plot_quality_vs_memory(quality_path: Path, attempt2_quality_path: Path | Non
             pts = [e for e in a2["entries"] if e["context_tokens_bounds"] == bounds and e["status"] == "ok"]
             pts.sort(key=lambda e: e["ratio"])
             mem_pct = [(1.0 - e["ratio"]) * 100.0 for e in pts]
-            loss_pts = [e["loss"] * 100.0 for e in pts]
+            loss_pts = [e["loss_upper"] * 100.0 for e in pts]
             ax.plot(mem_pct, loss_pts, f"--{marker}", label=label, alpha=0.85)
 
     # Plot FP16 / INT8 / INT4 KV precision points.
@@ -55,16 +55,18 @@ def plot_quality_vs_memory(quality_path: Path, attempt2_quality_path: Path | Non
             continue
         pts.sort(key=lambda e: -prec_mem[e["precision"]])
         mem_pct = [prec_mem[e["precision"]] for e in pts]
-        loss_pts = [e["loss"] * 100.0 for e in pts]
+        loss_pts = [e["loss_upper"] * 100.0 for e in pts]
         ax.plot(mem_pct, loss_pts, f"-{marker}", linewidth=2.0, markersize=7, label=label)
         for e, x, y in zip(pts, mem_pct, loss_pts, strict=True):
             if bounds == [16384, 32768]:
-                ax.annotate(e["precision"].upper(), (x, y), textcoords="offset points", xytext=(4, 5), fontsize=8)
+                ax.annotate(e["precision"].upper(), (x, y), textcoords="offset points", xytext=(4, 4), fontsize=8)
+            elif e["precision"] == "int4":
+                ax.annotate("INT4 (blocked)", (x, y), textcoords="offset points", xytext=(5, 4), fontsize=8, color="#15803d")
 
     ax.axhline(3.0, color="crimson", linestyle=":", linewidth=1.5, label="Quality loss cap (3.0 pts)")
     ax.invert_xaxis()
     ax.set_xlabel("Persistent KV Cache Size (% of FP16)")
-    ax.set_ylabel("Mean ROUGE-L Recall Loss (percentage points)")
+    ax.set_ylabel("95% UCB ROUGE-L Recall Loss (percentage points)")
     ax.set_title("Lossy Token Compaction vs. KV Quantization Quality (LooGLE)")
     ax.legend(loc="upper left")
     fig.tight_layout()

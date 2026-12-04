@@ -15,6 +15,12 @@ import yaml
 from transformers import AutoModelForCausalLM, AutoTokenizer, DynamicCache
 
 
+_DTYPE_MAP = {
+    "float16": torch.float16,
+    "bfloat16": torch.bfloat16,
+}
+
+
 def read_config(path: str | Path) -> dict:
     with Path(path).open() as stream:
         return yaml.safe_load(stream)
@@ -22,10 +28,16 @@ def read_config(path: str | Path) -> dict:
 
 def load_tokenizer(config: dict):
     model = config["model"]
-    return AutoTokenizer.from_pretrained(model["id"], revision=model["revision"], local_files_only=True)
+    return AutoTokenizer.from_pretrained(model["id"], revision=model.get("revision"), local_files_only=True)
 
 
-def prepare_inputs(tokenizer, document: str, questions: list[str], answer_prefix: str = "") -> dict:
+def prepare_inputs(
+    tokenizer,
+    document: str,
+    questions: list[str],
+    answer_prefix: str = "",
+    chat_template_kwargs: dict | None = None,
+) -> dict:
     """Apply the exact chat-template split used by KVPressTextGenerationPipeline.preprocess."""
     if not questions or any(not question.strip() for question in questions):
         raise ValueError("At least one nonempty question is required.")
@@ -40,6 +52,7 @@ def prepare_inputs(tokenizer, document: str, questions: list[str], answer_prefix
             [{"role": "user", "content": document + separator}],
             add_generation_prompt=True,
             tokenize=False,
+            **(chat_template_kwargs or {}),
         )
         context_text, question_suffix = templated.split(separator)
 
@@ -75,8 +88,10 @@ class LLMRunner:
     @classmethod
     def from_config(cls, config: dict, device: str = "cuda:0", *, check_gpu_name: bool = True) -> LLMRunner:
         model_cfg = config["model"]
-        if model_cfg["dtype"] != "float16" or model_cfg["batch_size"] != 1 or model_cfg["do_sample"]:
-            raise ValueError("Experiment runner requires FP16, batch size 1, and greedy decoding.")
+        dtype_name = model_cfg["dtype"]
+        if dtype_name not in _DTYPE_MAP or model_cfg["batch_size"] != 1 or model_cfg["do_sample"]:
+            raise ValueError("Experiment runner requires float16/bfloat16, batch size 1, and greedy decoding.")
+        target_dtype = _DTYPE_MAP[dtype_name]
         dev = torch.device(device)
         if dev.type == "cuda" and check_gpu_name:
             props = torch.cuda.get_device_properties(dev)
@@ -86,13 +101,13 @@ class LLMRunner:
         tokenizer = load_tokenizer(config)
         model = AutoModelForCausalLM.from_pretrained(
             model_cfg["id"],
-            revision=model_cfg["revision"],
-            dtype=torch.float16,
+            revision=model_cfg.get("revision"),
+            dtype=target_dtype,
             attn_implementation=model_cfg["attention_backend"],
             local_files_only=True,
         ).to(dev)
-        if model.device != dev or model.dtype != torch.float16:
-            raise RuntimeError(f"Expected FP16 on {dev}, got {model.dtype} on {model.device}.")
+        if model.device != dev or model.dtype != target_dtype:
+            raise RuntimeError(f"Expected {target_dtype} on {dev}, got {model.dtype} on {model.device}.")
         return cls(model=model.eval(), tokenizer=tokenizer, device=dev)
 
     def sync(self) -> None:

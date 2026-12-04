@@ -130,3 +130,50 @@ def test_pool_reuse_aware_demotion_and_protection():
     assert tier_c == "cpu_int8"
     assert pool.entries["doc_b"].stored.tier == "vram_fp16"
     assert pool.vram_used_bytes <= one_doc_bytes
+
+
+def test_bfloat16_codec_roundtrip():
+    """Verify INT8 and INT4 codecs preserve bfloat16 (e.g., Qwen3-8B head_dim=128)."""
+    gen = torch.Generator().manual_seed(11)
+    x = torch.randn((1, 8, 128, 128), dtype=torch.bfloat16, generator=gen)
+
+    q8, s8 = quantize_int8(x)
+    r8 = dequantize_int8(q8, s8)
+    assert s8.dtype == torch.bfloat16
+    assert r8.dtype == torch.bfloat16
+    assert (x.float() - r8.float()).abs().mean().item() < 0.02
+
+    p4, s4, m4 = quantize_int4(x, group_size=32)
+    r4 = dequantize_int4(p4, s4, m4)
+    assert s4.dtype == torch.bfloat16 and m4.dtype == torch.bfloat16
+    assert r4.dtype == torch.bfloat16
+    assert (x.float() - r4.float()).abs().mean().item() < 0.15
+
+
+def test_prepare_inputs_forwards_chat_template_kwargs():
+    """Verify model-specific chat_template_kwargs (e.g., enable_thinking=False) are forwarded."""
+    from src.llm_runner import prepare_inputs
+
+    captured = {}
+
+    class DummyTokenizer:
+        chat_template = "dummy"
+        model_max_length = 40960
+
+        def apply_chat_template(self, messages, **kwargs):
+            captured.update(kwargs)
+            return f"<user>{messages[0]['content']}</user><assistant>"
+
+        def encode(self, text, return_tensors="pt", add_special_tokens=False):
+            return torch.arange(1, len(text.split()) + 2, dtype=torch.long).unsqueeze(0)
+
+    out = prepare_inputs(
+        DummyTokenizer(),
+        "Long document text here.",
+        ["What happened?"],
+        answer_prefix="Answer:",
+        chat_template_kwargs={"enable_thinking": False},
+    )
+    assert captured["enable_thinking"] is False
+    assert out["context_ids"].ndim == 2
+    assert len(out["questions_ids"]) == 1
