@@ -26,6 +26,15 @@ export TRANSFORMERS_OFFLINE=1
 export PYTORCH_ALLOC_CONF=expandable_segments:True
 export PYTHONUNBUFFERED=1
 
+# Bypass datasets 5.2 offline config-hash lookup quirk by pointing directly to the
+# SHA-256-verified cached LooGLE parquet downloaded during nebula_setup.sh.
+if [ -z "${KV_COMPACTION_LOOGLE_PARQUET:-}" ]; then
+  DEFAULT_PARQUET="$HF_HOME/hub/datasets--simonjegou--loogle/snapshots/6e3eaf28d24ce34933170c85de36be2448d0d2a7/shortdep_qa/test-00000-of-00001.parquet"
+  if [ -f "$DEFAULT_PARQUET" ]; then
+    export KV_COMPACTION_LOOGLE_PARQUET="$DEFAULT_PARQUET"
+  fi
+fi
+
 CONFIG="configs/nebula_qwen3_8b.yaml"
 OUT_ROOT="results/nebula_qwen3_8b"
 HW_PROFILE="$OUT_ROOT/profiles/hardware_profile.json"
@@ -103,10 +112,10 @@ fi
 
 # ------------------------------------------------------------------
 # Stage 3: Scaled live held-out multi-document traces & sweeps
-# - Main comparison: D=24 held-out docs (~63.5 GiB BF16 KV), 24 GiB VRAM / 80 GiB RAM pool
-# - Working-set sweep: D=4, 8, 16, 24, 28 (~11 -> ~74 GiB BF16 KV)
+# - Main comparison: D=16 held-out docs (~40.7 GiB BF16 KV), 12 GiB VRAM / 48 GiB RAM pool
+# - Working-set sweep: D=2, 4, 8, 12, 16 (~5 -> ~41 GiB BF16 KV)
 # - Reuse-estimate sensitivity: 0.5x, 1.0x, 2.0x
-# - VRAM budget sweep: 16, 24, 32, 48, 64 GiB (up to full D=24 BF16 residency)
+# - VRAM budget sweep: 8, 12, 16, 24, 32 GiB
 # ------------------------------------------------------------------
 EXTRA_FLAGS=()
 if [ "${SKIP_MAIN:-0}" = "1" ]; then
@@ -122,13 +131,13 @@ echo ">>> [Stage 3/3] Scaled live held-out multi-doc traces & sweeps (elapsed: $
   --skip-gpu-check \
   --split held_out \
   --bin-ends 16384 32768 \
-  --num-docs 24 \
+  --num-docs 16 \
   --hot-queries 6 --warm-queries 3 --cold-queries 1 \
-  --vram-budget-mib 24576 \
-  --ram-budget-mib 81920 \
-  --working-set-sweep 4 8 16 24 28 \
+  --vram-budget-mib 12288 \
+  --ram-budget-mib 49152 \
+  --working-set-sweep 2 4 8 12 16 \
   --estimate-sweep 0.5 1.0 2.0 \
-  --vram-sweep 16384 24576 32768 49152 65536 \
+  --vram-sweep 8192 12288 16384 24576 32768 \
   "${EXTRA_FLAGS[@]}" \
   --output-dir "$TRACE_DIR"
 

@@ -54,9 +54,10 @@ hardware:
 policy:
   max_quality_loss: 0.03
   relative_latency_tie_tolerance: 0.02
-  # True scale-up budgets on 96 GB Blackwell + 128 GB Host RAM:
-  # - Qwen3-8B BF16 KV = 144 KiB/tok (~2.65 GiB avg held-out doc, 4.5 GiB @ 32K, 9.0 GiB @ 64K).
-  # - 24 GiB VRAM pool fits D=4..8 BF16 docs, hits the FP16 cliff by D=16 (~43 GiB), and hits
-  #   the INT8 cliff by D=24..28 (~32-38 GiB INT8 / ~64-74 GiB BF16).
-  default_vram_cache_budget_mib: 24576
-  default_ram_cache_budget_mib: 81920
+  # Controlled contention budgets on 96 GB Blackwell + 128 GB Host RAM:
+  # - Qwen3-8B BF16 KV = 144 KiB/tok (~2.55 GiB avg held-out doc, 4.5 GiB @ 32K, 9.0 GiB @ 64K).
+  # - 12 GiB VRAM pool fits D=2..4 BF16 docs, hits the BF16 cliff at D=8, and hits
+  #   the INT8 cliff at D=16 (~40.7 GiB BF16 / ~20.7 GiB INT8 working set), while 48 GiB RAM
+  #   safely fits the uncompressed CPU baseline without hitting host pinned-RAM limits.
+  default_vram_cache_budget_mib: 12288
+  default_ram_cache_budget_mib: 49152

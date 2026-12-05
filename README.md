@@ -115,6 +115,33 @@ We extended the prototype to two RTX 3070 servers (`129.97.92.169` and `129.97.9
 
 **Key Distributed Finding:** Simply adding a second GPU with cache-blind round-robin (`2gpu_rr_no_share`) boosts throughput (**1.50×**), but breaks KV-cache locality—forcing **9 redundant prefills** and **degrading mean TTFT by +53.5%** (`551.6 -> 846.7 ms`). Using 10 Gbps INT8 peer KV fetch (`2gpu_rr_peer_int8`) eliminates all 9 redundant prefills, but moving **3.07 GiB** across the network cannot compensate for poor routing (**793.6 ms** TTFT, **1.35 req/s**). Co-designing **reuse-weighted KV-affinity routing** with our tiered pools (`2gpu_affinity_tiered`) balances `[31, 31]` requests across both GPUs, doubles effective VRAM capacity to 3.0 GiB with **0 redundant prefills** and **0 MiB** network overhead, and delivers both the **highest throughput (1.53 req/s, 1.52×)** and **lowest latency (525.9 ms mean TTFT — 1.61× faster than naive 2-GPU RR, and lower than 1 GPU)**. Remaining speedup headroom below 2.0× comes from document-length skew across the 62-request batch, pointing directly to token-length-weighted affinity ($N \times \hat{Q}$) as a natural extension.
 
+### F. Cross-Hardware & Cross-Model Scale-Up (`ece-nebula21`, 96 GB Blackwell + `Qwen/Qwen3-8B` BF16)
+To verify generalization beyond a 1B model on an 8 GB consumer GPU, we ran the exact same profile-driven `TieredKVCachePool` pipeline (decoupled under `configs/nebula_qwen3_8b.yaml` and `results/nebula_qwen3_8b/`) on an **NVIDIA RTX PRO 6000 Blackwell Max-Q (96 GB, SM 12.0)** serving **`Qwen/Qwen3-8B`** (BF16, `enable_thinking=False`, 36 layers, **144 KiB/tok** KV = **4.5 GiB @ 32K**, **9.0 GiB @ 64K** — 8× parameters and 4.5× KV/token vs. `Llama-3.2-1B`).
+
+- **4K–64K Hardware & Pipelining (`results/nebula_qwen3_8b/profiles/hardware_profile.json`):** At **64K tokens (9.00 GiB BF16 KV)**, `recompute` hit TTFT is **10,898.0 ms (10.9 s)** vs. `vram_fp16` **257.2 ms (42.4×)**, `vram_int8` **283.5 ms (38.4×, 4.57 GiB)**, pipelined `cpu_int8` **370.9 ms (29.4×, 0 VRAM)**, and `cpu_fp16` **429.1 ms**. Dual CUDA-stream pipelining sped up `cpu_int8` offload by **1.88× at 16K** (`42.9 -> 22.9 ms`), **1.62× at 32K** (`109.0 -> 67.3 ms`), and **1.58× at 64K** (`225.5 -> 142.6 ms`, beating raw `cpu_fp16`'s `171.4 ms` at half the RAM).
+- **Adaptive Quality Gate (`results/nebula_qwen3_8b/profiles/quality_profile.json`, 24 docs × 6 questions):** Baseline ROUGE-L is **0.6440** (8K–16K) / **0.5723** (16K–32K). **`INT8` passes both bins** (`-0.25 pts` / UCB `+2.05`, `-0.66 pts` / UCB `+0.65`), while **`INT4` is automatically blocked in both bins** (`+2.63 pts` / UCB `+5.48`, `+2.14 pts` / UCB `+4.59 > 3.0`), demonstrating automatic protection on a stricter 8B model with zero manual retuning.
+- **Live Held-Out Serving (`D = 16` Docs, 48 Requests, `12 GiB` Controlled KV Pool vs. `40.7 GiB` BF16 Working Set, `results/nebula_qwen3_8b/live_traces/`):**
+
+| Policy | Total Time | Mean TTFT | Hit TTFT | P95 TTFT | Hit Rate | Peak VRAM | Peak Host RAM | Held-Out ROUGE-L |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `always_recompute` | 116.84 s | 1,742.7 ms | — | 2,775.3 ms | 0.0% | 0.0 GiB | 0.0 GiB | 0.6779 |
+| `reuse_unaware` ($\hat{Q}=1$) | 121.41 s | 1,807.1 ms | — | 2,840.2 ms | 0.0% | 0.0 GiB | 0.0 GiB | 0.6779 |
+| `vram_fp16_lru` | 89.43 s | 1,141.3 ms | 77.1 ms | 2,845.5 ms | 39.6% | 11.6 GiB | 0.0 GiB | 0.6779 |
+| `vram_int8_lru` | 76.77 s | 866.9 ms | 82.8 ms | 2,885.9 ms | 58.3% | 11.9 GiB | 0.0 GiB | 0.6779 |
+| `uniform_cpu_fp16` | 77.22 s | 897.2 ms | 116.4 ms | 3,467.3 ms | 66.7% | 0.0 GiB | 39.8 GiB | 0.6779 |
+| `uniform_cpu_int8` | 71.51 s | 763.0 ms | 102.7 ms | 2,890.0 ms | 66.7% | 0.0 GiB | 20.2 GiB | 0.6779 |
+| `tiered_lru` | 70.03 s | 739.5 ms | 99.3 ms | 2,875.1 ms | 66.7% | 11.0 GiB | 29.7 GiB | 0.6779 |
+| **`proposed_tiered` (Ours)** | **69.01 s** | **715.6 ms** | **80.2 ms** | **2,835.2 ms** | **66.7%** | **11.4 GiB** | **0.0 GiB** | **0.6779** |
+
+- **Scalability & Sensitivity on Blackwell:** At `12 GiB` VRAM across `D = 2 -> 16`, `vram_fp16_lru` hits the VRAM cliff at `D = 8` (24 evictions, `39.6%` hits at `D = 16`), `vram_int8_lru` hits its cliff at `D = 16` (11 evictions, `58.3%` hits), while `proposed_tiered` captures **100% of possible hits at every $D$** (`0.0 GiB` Host RAM at `D = 16` by skipping 6 cold docs and packing reusable docs in `vram_int8`/`vram_fp16`). Across `8–32 GiB` VRAM, `proposed_tiered` at **`8 GiB` VRAM** (`69.16 s`, `718.9 ms` TTFT, `1.13 GiB` RAM) beats `vram_fp16_lru` given **3× more VRAM (`24 GiB`: `73.64 s`, `811.0 ms` TTFT)**; reuse-estimate error shows **+0.3% regret** at `2.0×` (`69.35 s`) and **+2.7% regret** at `0.5×` (`70.99 s`). *(Scope note: on an idle 96 GB GPU at batch size 1, 16 docs of BF16 KV = ~41 GiB could fit without contention; we enforce a `12 GiB` KV-pool quota—swept `8–32 GiB`—to reproduce the realistic ~3.4× oversubscription ratio of high-concurrency or larger-model serving.)*
+
+### G. Consolidated Cross-Testbed Summary
+| Testbed | Model & KV/tok | Max Context Profiled | Quality Gate (`INT8` / `INT4`) | Best Latency & TTFT Win | Host RAM Savings vs. `tiered_lru` / `cpu_fp16` |
+|---|---|---|---|---|---|
+| **1× RTX 3070 (8 GB)** | `Llama-3.2-1B` (FP16, 32 KiB/tok) | 32K (1.0 GiB) | `INT8` pass; `INT4` blocked 8–16K, pass 16–32K | **2.14×** total / **3.48×** TTFT vs. recompute (`D=12`) | **5.2×–6.8×** less (`0.86` vs. `4.5–5.8 GiB`) |
+| **2× RTX 3070 (10 Gbps)** | `Llama-3.2-1B` (FP16, 32 KiB/tok) | 32K (peer INT8 4.0× vs. recompute) | Same as 1× RTX 3070 | **1.52×** throughput & **1.61×** lower TTFT vs. 2-GPU RR (`D=16`) | `0 MiB` network, `0` redundant prefills |
+| **1× Blackwell (96 GB)** | `Qwen/Qwen3-8B` (BF16, 144 KiB/tok) | **64K (9.0 GiB)** (**29×–42×** hit TTFT) | `INT8` pass; **`INT4` blocked both bins** | **1.69×** total / **2.44×** TTFT vs. recompute (`D=16`, `12 GiB` pool) | **`0.0 GiB`** vs. `29.7–39.8 GiB` (exact `0.6779` ROUGE-L) |
+
 ---
 
 ## 5. Directory & Results Guide
@@ -123,14 +150,16 @@ All raw measurements, profiles, and figures are self-contained inside this direc
 
 ```text
 flextierkv/
-  configs/experiment.yaml                             # Pinned model, dataset, tier, and budget config
+  configs/
+    experiment.yaml                                   # Pinned RTX 3070 (Llama-3.2-1B FP16) experiment config
+    nebula_qwen3_8b.yaml                              # Decoupled Blackwell 96 GB (Qwen3-8B BF16) config
   data_manifests/loogle_shortdep_qa.json              # Document-level 70/30 calibration/held-out split
   profiles/
     hardware_profile_rtx3070.json                     # Measured 4K–32K latencies, memory, pipelining ablation
     quality_profile.json                              # Paired LooGLE calibration ROUGE-L & 95% UCB (FP16/INT8/INT4)
     baseline_kvpress_merging_knorm_quality.json       # Paired LooGLE baseline for KVPress MergingPress(KnormPress)
   results/
-    figures/                                          # Presentation- & IEEE-ready plots:
+    figures/                                          # RTX 3070 & 2-GPU presentation- / IEEE-ready plots:
       fig1_quality_vs_memory.png                      #   Lossy MergingPress/Knorm vs. INT8/INT4 quality
       fig2_context_scaling.png                        #   4K–32K hit TTFT scaling & serial vs. pipelined offload
       fig3_policy_comparison.png                      #   D=12 latency breakdown & Mean/P95 TTFT across 8 policies
@@ -147,10 +176,17 @@ flextierkv/
     distributed/
       remote_profile.json                             # Measured 4K–32K 10 Gbps peer KV fetch latencies
       distributed_comparison.json                     # 1-GPU vs 2-GPU multi-replica serving metrics & events
+    nebula_qwen3_8b/                                  # Decoupled 96 GB Blackwell + Qwen3-8B scale-up outputs:
+      profiles/                                       #   4K–64K hardware_profile.json & quality_profile.json
+      live_traces/                                    #   D=16 main, D=2..16 sweep, 8–32 GiB VRAM & Q_hat sweeps
+      figures/                                        #   fig7_blackwell_context_scaling.png, fig8_blackwell_scaling_and_vram.png
+  scripts/
+    nebula_setup.sh                                   # Login-node venv & offline HF model/dataset setup for Nebula
+    nebula_run_8b.sh                                  # Decoupled gpu-submit runner for Blackwell Qwen3-8B
   src/
-    kv_codecs.py                                      # FP16/INT8/INT4 quantization & dual-stream pipelined offload
+    kv_codecs.py                                      # FP16/BF16/INT8/INT4 quantization & dual-stream pipelined offload
     kv_net.py                                         # Zero-copy raw binary TCP framing for StoredKVCache
-    llm_runner.py                                     # FP16 SDPA model loader, prefill, greedy decode & timing
+    llm_runner.py                                     # FP16/BF16 SDPA model loader, prefill, greedy decode & timing
     cache_pool.py                                     # Live multi-document TieredKVCachePool
     distributed_worker.py                             # GPU worker daemon for 2-node cluster serving
     evaluate_distributed.py                           # 2-GPU 10 Gbps coordinator & affinity routing benchmark
@@ -160,8 +196,9 @@ flextierkv/
     profile_hardware.py                               # Hardware & pipelining microbenchmark CLI
     profile_quality.py                                # Paired LooGLE calibration profiler CLI
     evaluate_traces.py                                # Live multi-document trace & sweep runner CLI
-    plot_results.py                                   # Figure generation script
-  tests/                                              # 14 CPU unit tests (codecs, TCP framing, pool, policy)
+    plot_results.py                                   # RTX 3070 & 2-GPU figure generation script
+    plot_blackwell.py                                 # Standalone Blackwell 96 GB figure generation script
+  tests/                                              # 16 CPU unit tests (codecs, BF16, TCP framing, pool, policy)
 ```
 
 ---
@@ -169,7 +206,8 @@ flextierkv/
 ## 6. Dataset & Reproducibility How-To
 
 ### Model & Dataset Sources
-- **Model:** `meta-llama/Llama-3.2-1B-Instruct` (revision `9213176726f574b556790deb65791e0c5aa438b6`) — <https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct>
+- **Primary Model (RTX 3070 / 2-GPU):** `meta-llama/Llama-3.2-1B-Instruct` (revision `9213176726f574b556790deb65791e0c5aa438b6`) — <https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct>
+- **Scale-Up Model (Blackwell 96 GB):** `Qwen/Qwen3-8B` (BF16, `enable_thinking=False`) — <https://huggingface.co/Qwen/Qwen3-8B>
 - **Dataset:** LooGLE `shortdep_qa` via HuggingFace `simonjegou/loogle` (revision `6e3eaf28d24ce34933170c85de36be2448d0d2a7`) — <https://huggingface.co/datasets/simonjegou/loogle>
 
 ### Environment Setup (`ecetesla1/2/4`, NVIDIA RTX 3070)
@@ -189,7 +227,7 @@ uv pip install --python "$py" \
 ### Run Unit Tests & Reproduce All Experiments
 
 ```bash
-# 1. CPU unit tests (14 tests)
+# 1. CPU unit tests (16 tests)
 "$py" -m pytest -v tests/
 
 # 2. Hardware profiling (4K–32K across all 6 tiers + serial vs. pipelined ablation)
@@ -228,7 +266,7 @@ export PYTORCH_ALLOC_CONF=expandable_segments:True
   --vram-budget-mib 1536 --ram-budget-mib 32768 \
   --bench-net --bench-serve --output-dir results/distributed
 
-# 6. Regenerate all 6 figures (fully self-contained)
+# 6. Regenerate RTX 3070 & 2-GPU figures (fig1–fig6)
 "$py" -m src.plot_results \
   --hardware-profile profiles/hardware_profile_rtx3070.json \
   --quality-profile profiles/quality_profile.json \
@@ -236,4 +274,9 @@ export PYTORCH_ALLOC_CONF=expandable_segments:True
   --trace-dir results/live_traces \
   --dist-dir results/distributed \
   --out-dir results/figures
+
+# 7. Decoupled Blackwell 96 GB (Qwen3-8B) scale-up & figures (fig7–fig8)
+#    On ece-nebula21 login node (once): bash scripts/nebula_setup.sh
+#    Submit GPU job:                    gpu-submit bash /home/group14/flextierkv/scripts/nebula_run_8b.sh
+"$py" -m src.plot_blackwell --root results/nebula_qwen3_8b
 ```
