@@ -1,0 +1,168 @@
+{
+  "status": "measured",
+  "fingerprint": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "compute_capability": [
+      12,
+      0
+    ],
+    "total_memory_bytes": 101964644352,
+    "cuda": "12.8",
+    "python": "3.12.3",
+    "model": {
+      "id": "Qwen/Qwen3-8B",
+      "revision": null,
+      "dtype": "bfloat16",
+      "attention_backend": "sdpa",
+      "batch_size": 1,
+      "do_sample": false,
+      "max_new_tokens": 64,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "tiers": {
+      "candidates": [
+        "vram_fp16",
+        "vram_int8",
+        "vram_int4",
+        "cpu_int8",
+        "cpu_fp16",
+        "recompute"
+      ],
+      "int4_group_size": 32,
+      "use_pinned_memory": true,
+      "use_cuda_stream_pipeline": true
+    },
+    "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "dependency_versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "5.2.0",
+      "datasets": "5.2.0",
+      "rouge": "1.0.1",
+      "pyyaml": "6.0.4"
+    },
+    "driver": "595.45.04"
+  },
+  "dataset": {
+    "name": "loogle",
+    "repository": "simonjegou/loogle",
+    "data_dir": "shortdep_qa",
+    "revision": "6e3eaf28d24ce34933170c85de36be2448d0d2a7",
+    "parquet_sha256": "1c7b8e770751b66eceb07e037ee59f0d7424b37fd209793e0db80ded179144a5",
+    "seed": 42,
+    "calibration_fraction": 0.7,
+    "context_token_bins": [
+      [
+        2048,
+        4096
+      ],
+      [
+        4096,
+        8192
+      ],
+      [
+        8192,
+        16384
+      ],
+      [
+        16384,
+        32768
+      ]
+    ]
+  },
+  "manifest_sha256": "c5e1fac33f35005b4356cde8e0be7bc72c27b46510bbfad4570ff29dfb55817a",
+  "metric": "rouge-l recall",
+  "entries": [
+    {
+      "context_tokens_bounds": [
+        8192,
+        16384
+      ],
+      "precision": "fp16",
+      "documents": 12,
+      "questions": 72,
+      "target_documents": 12,
+      "status": "ok",
+      "baseline_score": 0.6440203676798649,
+      "compressed_score": 0.6440203676798649,
+      "loss": 0.0,
+      "loss_upper": 0.0
+    },
+    {
+      "context_tokens_bounds": [
+        8192,
+        16384
+      ],
+      "precision": "int4",
+      "documents": 12,
+      "questions": 72,
+      "target_documents": 12,
+      "status": "ok",
+      "baseline_score": 0.6440203676798649,
+      "compressed_score": 0.6177033280699128,
+      "loss": 0.02631703960995213,
+      "loss_upper": 0.05479384015303557
+    },
+    {
+      "context_tokens_bounds": [
+        8192,
+        16384
+      ],
+      "precision": "int8",
+      "documents": 12,
+      "questions": 72,
+      "target_documents": 12,
+      "status": "ok",
+      "baseline_score": 0.6440203676798649,
+      "compressed_score": 0.6465608693145694,
+      "loss": -0.0025405016347044285,
+      "loss_upper": 0.020467354706485155
+    },
+    {
+      "context_tokens_bounds": [
+        16384,
+        32768
+      ],
+      "precision": "fp16",
+      "documents": 12,
+      "questions": 72,
+      "target_documents": 12,
+      "status": "ok",
+      "baseline_score": 0.5723455347971602,
+      "compressed_score": 0.5723455347971602,
+      "loss": 0.0,
+      "loss_upper": 0.0
+    },
+    {
+      "context_tokens_bounds": [
+        16384,
+        32768
+      ],
+      "precision": "int4",
+      "documents": 12,
+      "questions": 72,
+      "target_documents": 12,
+      "status": "ok",
+      "baseline_score": 0.5723455347971602,
+      "compressed_score": 0.5509190195029333,
+      "loss": 0.0214265152942269,
+      "loss_upper": 0.04590887280838262
+    },
+    {
+      "context_tokens_bounds": [
+        16384,
+        32768
+      ],
+      "precision": "int8",
+      "documents": 12,
+      "questions": 72,
+      "target_documents": 12,
+      "status": "ok",
+      "baseline_score": 0.5723455347971602,
+      "compressed_score": 0.578919015328974,
+      "loss": -0.006573480531813836,
+      "loss_upper": 0.006543803418803427
+    }
+  ]
+}

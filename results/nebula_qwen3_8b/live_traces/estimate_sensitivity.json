@@ -1,0 +1,93 @@
+{
+  "results": [
+    {
+      "estimate_multiplier": 0.5,
+      "policy": "proposed_tiered",
+      "requests": 48,
+      "hits": 31,
+      "hit_rate": 0.6458333333333334,
+      "evictions": 2,
+      "demotions": 0,
+      "total_latency_s": 70.99401616398245,
+      "total_prefill_s": 32.22758818324655,
+      "total_encode_s": 0.18575908616185188,
+      "total_reload_s": 0.5733598107472062,
+      "total_demotion_s": 0.0,
+      "total_answer_s": 38.00730908382684,
+      "mean_ttft_ms": 757.057986202805,
+      "median_ttft_ms": 93.15706370398402,
+      "p95_ttft_ms": 2844.509785063565,
+      "mean_hit_ttft_ms": 86.00884678983881,
+      "throughput_req_per_s": 0.676113320439983,
+      "max_vram_pool_mib": 11361.860595703125,
+      "max_ram_pool_mib": 2353.78125,
+      "peak_gpu_allocated_mib": 32307.9423828125,
+      "mean_rouge_l": 0.6778641892951104,
+      "tier_usage_counts": {
+        "recompute": 6,
+        "vram_fp16": 15,
+        "cpu_fp16": 6,
+        "vram_int8": 21
+      }
+    },
+    {
+      "estimate_multiplier": 1.0,
+      "policy": "proposed_tiered",
+      "requests": 48,
+      "hits": 32,
+      "hit_rate": 0.6666666666666666,
+      "evictions": 2,
+      "demotions": 0,
+      "total_latency_s": 69.13418974261731,
+      "total_prefill_s": 30.51639727782458,
+      "total_encode_s": 0.13970915041863918,
+      "total_reload_s": 0.3926434237509966,
+      "total_demotion_s": 0.0,
+      "total_answer_s": 38.08543989062309,
+      "mean_ttft_ms": 716.9305590796284,
+      "median_ttft_ms": 83.55098869651556,
+      "p95_ttft_ms": 2841.063062660396,
+      "mean_hit_ttft_ms": 80.29831774183549,
+      "throughput_req_per_s": 0.6943019102227319,
+      "max_vram_pool_mib": 11627.82861328125,
+      "max_ram_pool_mib": 0.0,
+      "peak_gpu_allocated_mib": 33623.8759765625,
+      "mean_rouge_l": 0.6778641892951104,
+      "tier_usage_counts": {
+        "recompute": 6,
+        "vram_fp16": 15,
+        "vram_int8": 27
+      }
+    },
+    {
+      "estimate_multiplier": 2.0,
+      "policy": "proposed_tiered",
+      "requests": 48,
+      "hits": 32,
+      "hit_rate": 0.6666666666666666,
+      "evictions": 0,
+      "demotions": 3,
+      "total_latency_s": 69.35158139280975,
+      "total_prefill_s": 30.498259748332202,
+      "total_encode_s": 0.37702562753111124,
+      "total_reload_s": 0.42139640264213085,
+      "total_demotion_s": 0.0707422811537981,
+      "total_answer_s": 37.984157333150506,
+      "mean_ttft_ms": 723.2207869334767,
+      "median_ttft_ms": 87.30275323614478,
+      "p95_ttft_ms": 2883.0456659197807,
+      "mean_hit_ttft_ms": 81.08145502046682,
+      "throughput_req_per_s": 0.6921255295986164,
+      "max_vram_pool_mib": 11579.09326171875,
+      "max_ram_pool_mib": 13350.275024414062,
+      "peak_gpu_allocated_mib": 33783.75048828125,
+      "mean_rouge_l": 0.6778641892951104,
+      "tier_usage_counts": {
+        "cpu_fp16": 1,
+        "vram_fp16": 14,
+        "vram_int8": 28,
+        "cpu_int8": 5
+      }
+    }
+  ]
+}
