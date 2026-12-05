@@ -1,6 +1,6 @@
 # FlexTierKV: Profile-Driven Tiered KV-Cache Management Under Memory and Quality Constraints
 
-*ECE 750 Course Project* — A prototype tiered KV-cache manager and empirical scalability study for multi-document long-context LLM inference on memory-constrained hardware.
+*ECE 750 Course Project* — A prototype tiered KV-cache manager and empirical scalability study for multi-document long-context LLM inference under bounded GPU VRAM budgets across hardware scales.
 
 ---
 
@@ -39,11 +39,12 @@ KV quantization and GPU $\leftrightarrow$ CPU KV offloading are established tech
 | **Mooncake** *(FAST 2025)* | Cluster-scale disaggregated prefill/decode & distributed RAM/SSD pool | Multi-node datacenter scheduler. We focus on single-node per-document placement and empirically contrast lossy token eviction vs. precision-tiered caching. |
 
 ### Our Contributions
-1. **Empirical Quality & Hardware Characterization:** Directly compare lossy token compaction (`MergingPress(KnormPress)`) against per-token **INT8** (1.94× smaller) and asymmetric per-group bit-packed **INT4** (3.20× smaller) KV quantization on LooGLE `shortdep_qa`, and profile 4K–32K prefill, codec, and PCIe transfer latencies on an RTX 3070.
+1. **Empirical Quality & Hardware Characterization:** Directly compare lossy token compaction (`MergingPress(KnormPress)`) against per-token **INT8** (~2× smaller) and asymmetric per-group bit-packed **INT4** (~3.2× smaller) KV quantization on LooGLE `shortdep_qa`, and profile prefill, codec, and PCIe transfer latencies across **4K–32K** on an RTX 3070 (`Llama-3.2-1B`) and **4K–64K** on a 96 GB Blackwell GPU (`Qwen/Qwen3-8B`).
 2. **Dual CUDA-Stream Pipelined Offloading:** Overlap layer-$(l+1)$ GPU quantization/dequantization with layer-$l$ pinned PCIe DMA transfers across two CUDA streams (`src/kv_codecs.py`).
 3. **Profile-Driven Reuse- & Quality-Aware Tiered Manager (`TieredKVCachePool`):** A working PyTorch multi-document cache pool (`src/policy.py`, `src/cache_pool.py`) that selects across 6 tiers using $\hat{Q}$, live VRAM/RAM budgets, and calibrated 95% bootstrap quality-loss bounds—performing reuse-aware VRAM $\to$ CPU demotion and skipping cold one-shot docs.
-4. **Live Multi-Document Scalability Evaluation:** End-to-end held-out LooGLE evaluation on an 8 GB RTX 3070 comparing 8 policies across working-set sizes ($D = 2 \to 16$), VRAM caps (512–3,072 MiB), and noisy reuse estimates ($\hat{Q} / Q_{\text{actual}} \in \{0.5\times, 1.0\times, 2.0\times\}$).
-5. **2-Node Distributed Multi-Replica Evaluation (10 Gbps):** Extended `TieredKVCachePool` across two RTX 3070 nodes (`ecetesla1` $\leftrightarrow$ `ecetesla2`) with raw binary TCP KV framing (`src/kv_net.py`, `src/distributed_worker.py`) to compare naive round-robin, 10 Gbps compressed INT8 peer KV fetch, and reuse-weighted KV-affinity routing.
+4. **Live Multi-Document Scalability Evaluation (Physical VRAM Wall):** End-to-end held-out LooGLE evaluation on an 8 GB RTX 3070 comparing 8 policies across working-set sizes ($D = 2 \to 16$), VRAM caps (512–3,072 MiB, hitting the physical CUDA OOM wall), and noisy reuse estimates ($\hat{Q} / Q_{\text{actual}} \in \{0.5\times, 1.0\times, 2.0\times\}$).
+5. **2-Node Distributed Scale-Out Evaluation (10 Gbps):** Extended `TieredKVCachePool` across two RTX 3070 nodes (`ecetesla1` $\leftrightarrow$ `ecetesla2`) with raw binary TCP KV framing (`src/kv_net.py`, `src/distributed_worker.py`) to compare naive round-robin, 10 Gbps compressed INT8 peer KV fetch, and reuse-weighted KV-affinity routing.
+6. **Cross-Hardware & Cross-Model Scale-Up (96 GB Blackwell + `Qwen/Qwen3-8B`):** Re-profiled and evaluated the decoupled pipeline on an NVIDIA RTX PRO 6000 Blackwell (96 GB, `SM 12.0`) serving BF16 `Qwen/Qwen3-8B` (8× parameters, 4.5× KV/token, 64K / 9.0 GiB single-doc profiling) under controlled `8–32 GiB` KV-pool quotas to verify cross-hardware and cross-model generalization.
 
 ---
 
@@ -66,7 +67,7 @@ On a cache miss for a document of length $N$ with expected total requests $\hat{
 
 Subject to `vram_bytes <= vram_budget`, `ram_bytes <= ram_budget`, and calibrated 95% bootstrap quality-loss upper bound `loss_upper <= 0.03`. On VRAM pressure, `TieredKVCachePool` tracks each entry's `remaining_expected_reuse`, demotes lower-reuse VRAM entries to `cpu_int8`, protects hotter VRAM entries from cold displacement, and drops finished entries (`remaining == 0`).
 
-**Testbed & Scope Notes:** Evaluated on **1× NVIDIA RTX 3070 (8 GB VRAM)** and extended to **2× RTX 3070 nodes (`ecetesla1` $\leftrightarrow$ `ecetesla2`, 10 Gbps Ethernet)** with `meta-llama/Llama-3.2-1B-Instruct` (FP16, SDPA, batch size 1, greedy decoding, 64-token cap) as a down-scaled systems testbed; expected reuse $\hat{Q}$ is externally supplied (sensitivity tested under 0.5×–2.0× error); queries are independent shared-prefix QA requests (multi-turn follow-up error compounding, dynamic CPU $\to$ VRAM promotion, and token-length-weighted $N \times \hat{Q}$ affinity balancing are left to future work). Notably, `proposed_tiered` uses **< 0.9 GiB of Host RAM** even at $D = 16$, so it does not rely on large server RAM capacity.
+**Testbed & Scope Notes:** Evaluated across three testbeds covering physical VRAM exhaustion, multi-node scale-out, and workstation/server scale-up: (1) **1× NVIDIA RTX 3070 (8 GB VRAM)** and (2) **2× RTX 3070 nodes (`ecetesla1` $\leftrightarrow$ `ecetesla2`, 10 Gbps Ethernet)** running `meta-llama/Llama-3.2-1B-Instruct` (FP16, SDPA, batch size 1, greedy decoding, 64-token cap) where real 8 GB VRAM OOMs at a `3.0 GiB` pool; and (3) **1× NVIDIA RTX PRO 6000 Blackwell (96 GB VRAM, `SM 12.0`)** running `Qwen/Qwen3-8B` (BF16, `enable_thinking=False`) with 4K–64K hardware profiling and controlled `12 GiB` (`8–32 GiB` sweep) KV-pool quotas representing multi-tenant / high-concurrency VRAM contention against a `40.7 GiB` working set. Expected reuse $\hat{Q}$ is externally supplied (sensitivity tested under 0.5×–2.0× error); queries are independent shared-prefix QA requests (multi-turn follow-up error compounding, dynamic CPU $\to$ VRAM promotion, and token-length-weighted $N \times \hat{Q}$ affinity balancing are left to future work). Notably, `proposed_tiered` uses **< 0.9 GiB of Host RAM** at $D = 16$ on RTX 3070 and **0.0 GiB of Host RAM** at $D = 16$ (`12 GiB` pool) on Blackwell, so it does not rely on large host RAM capacity.
 
 ---
 
