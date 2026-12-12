@@ -147,7 +147,7 @@ To verify generalization beyond a 1B model on an 8 GB consumer GPU, we ran the e
 
 ## 5. Directory & Results Guide
 
-All raw measurements, profiles, and figures are self-contained inside this directory:
+The repository contains the source code, configuration files, split manifest, saved measurement profiles, and experimental results. Section 6 gives the instructions for downloading the inputs and running the experiments.
 
 ```text
 flextierkv/
@@ -206,13 +206,27 @@ flextierkv/
 
 ## 6. Dataset & Reproducibility How-To
 
-### Model & Dataset Sources
-- **Primary Model (RTX 3070 / 2-GPU):** `meta-llama/Llama-3.2-1B-Instruct` (revision `9213176726f574b556790deb65791e0c5aa438b6`) — <https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct>
-- **Scale-Up Model (Blackwell 96 GB):** `Qwen/Qwen3-8B` (BF16, `enable_thinking=False`) — <https://huggingface.co/Qwen/Qwen3-8B>
-- **Dataset:** LooGLE `shortdep_qa` via HuggingFace `simonjegou/loogle` (revision `6e3eaf28d24ce34933170c85de36be2448d0d2a7`) — <https://huggingface.co/datasets/simonjegou/loogle>
+Run the experiments from the repository root in a fresh extracted copy on the target Linux hosts. The commands below regenerate profiles and result files at the locations listed in Section 5. They can replace existing measurements in that copy. Keep the original results for comparison.
 
-### Environment Setup (`ecetesla1/2/4`, NVIDIA RTX 3070)
-Create a node-local virtual environment in `/tmp` to avoid slow NFS Python imports:
+### 6.1. Testbeds, Configurations & Downloads
+
+| Testbed | Model | Configuration | Main trace GPU / host cache quota |
+|---|---|---|---|
+| 1× RTX 3070 (8 GB, `ecetesla1/2/4`) | Llama 3.2 1B Instruct, FP16 | [`configs/experiment.yaml`](configs/experiment.yaml) | 1,536 / 32,768 MiB |
+| 2× RTX 3070 (10 Gbps Ethernet) | Same Llama model | [`configs/experiment.yaml`](configs/experiment.yaml) | 1,536 / 32,768 MiB per worker |
+| RTX PRO 6000 Blackwell Max-Q (96 GB, `ece-nebula21`) | Qwen3-8B, BF16 (thinking disabled) | [`configs/nebula_qwen3_8b.yaml`](configs/nebula_qwen3_8b.yaml) | 12 / 48 GiB |
+
+Both hardware profiles record PyTorch 2.10.0 with CUDA 12.8, Transformers 5.2.0, Datasets 5.2.0, ROUGE 1.0.1, and PyYAML 6.0.4. The profiles also record the GPU, driver, Python version, and chat-template hash. The model and dataset revisions are below.
+
+- [Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct), pinned to `9213176726f574b556790deb65791e0c5aa438b6`. Obtain Hugging Face access to this gated model before downloading it.
+- [Qwen/Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B). The original Blackwell configuration leaves the revision unset, so the resolved model revision may differ in a new run.
+- [LooGLE dataset](https://huggingface.co/datasets/simonjegou/loogle), `shortdep_qa` test split, pinned to `6e3eaf28d24ce34933170c85de36be2448d0d2a7`. The [Parquet file](https://huggingface.co/datasets/simonjegou/loogle/resolve/6e3eaf28d24ce34933170c85de36be2448d0d2a7/shortdep_qa/test-00000-of-00001.parquet) is `shortdep_qa/test-00000-of-00001.parquet`. The loader verifies the SHA-256 hash in either configuration when reading this file directly.
+
+The checked-in [`data_manifests/loogle_shortdep_qa.json`](data_manifests/loogle_shortdep_qa.json) contains document IDs, question IDs, and split metadata for 105 documents (68 calibration, 29 held out, and eight outside the supported bins). The experiment uses the 8K–16K and 16K–32K bins and seed 42. The manifest does not replace the downloaded dataset.
+
+### 6.2. RTX 3070 Environment Setup
+
+Create a node-local virtual environment using `uv` and Python 3.12. Use a CUDA 12.8-compatible NVIDIA driver and a GPU with enough free memory. For the two-worker experiment, complete this setup on both nodes.
 
 ```bash
 cd /path/to/flextierkv
@@ -222,52 +236,123 @@ py="$run_root/bin/python"
 uv pip install --python "$py" \
   --index-strategy unsafe-best-match \
   --index https://pypi.org/simple --index https://download.pytorch.org/whl/cu128 \
-  'torch==2.10.0+cu128' 'transformers==5.2.0' 'datasets==5.2.0' pyyaml rouge matplotlib pytest
+  'torch==2.10.0+cu128' 'transformers==5.2.0' 'datasets==5.2.0' \
+  'pyyaml==6.0.4' 'rouge==1.0.1' matplotlib pytest
 ```
 
-### Run Unit Tests & Reproduce All Experiments
+The inference runner loads models from the local Hugging Face cache. Authenticate with your own Hugging Face account if needed, then download the model and the exact dataset file on a host with internet access. Use the same `HF_HOME` during setup and execution. Never place access tokens in the repository or submission archive.
 
 ```bash
-# 1. CPU unit tests (16 tests)
-"$py" -m pytest -v tests/
+export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}"
 
-# 2. Hardware profiling (4K–32K across all 6 tiers + serial vs. pipelined ablation)
+# If the Llama model requires authentication, run this interactively:
+# "$py" -c "from huggingface_hub import login; login()"
+
+"$py" - <<'PY'
+from huggingface_hub import snapshot_download, hf_hub_download
+
+snapshot_download(
+    "meta-llama/Llama-3.2-1B-Instruct",
+    revision="9213176726f574b556790deb65791e0c5aa438b6",
+)
+hf_hub_download(
+    repo_id="simonjegou/loogle", repo_type="dataset",
+    filename="shortdep_qa/test-00000-of-00001.parquet",
+    revision="6e3eaf28d24ce34933170c85de36be2448d0d2a7",
+)
+PY
+
+export KV_COMPACTION_LOOGLE_PARQUET="$HF_HOME/hub/datasets--simonjegou--loogle/snapshots/6e3eaf28d24ce34933170c85de36be2448d0d2a7/shortdep_qa/test-00000-of-00001.parquet"
+test -f "$KV_COMPACTION_LOOGLE_PARQUET"
+export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export PYTORCH_ALLOC_CONF=expandable_segments:True
+
+# CPU tests and GPU check
+"$py" -m pytest -v tests/
+nvidia-smi
+```
+
+### 6.3. Single-GPU RTX Experiments
+
+First profile the hardware and calibrate quality. The RTX experiment uses five measured hardware repetitions per cell and 20 calibration documents per bin with eight questions per document. Use a new calibration run directory for a fresh run. The profiler otherwise resumes from prediction files already present.
+
+```bash
 "$py" -m src.profile_hardware \
   --context-tokens 4096 8192 16384 32768 \
   --repeats 5 --ablate-pipeline \
   --output profiles/hardware_profile_rtx3070.json \
   --raw-trials results/hardware/trials.jsonl
 
-# 3. Paired LooGLE calibration quality profiling (40 docs x 8 questions)
 "$py" -m src.profile_quality \
   --docs-per-bin 20 --questions-per-document 8 \
-  --bin-ends 16384 32768 \
-  --precisions fp16 int8 int4 \
-  --run-dir results/quality_calibration \
+  --bin-ends 16384 32768 --precisions fp16 int8 int4 \
+  --run-dir results/repro_quality_calibration \
   --profile profiles/quality_profile.json
+```
 
-# 4. Live held-out multi-document traces & scalability sweeps
-export PYTORCH_ALLOC_CONF=expandable_segments:True
+Run the main 12-document, 48-request comparison and reuse-estimate sweep separately from the working-set and VRAM sweeps. The saved main-run configuration did not include a working-set sweep. Adding one enlarges the document candidate set before the trace generator selects documents, which can change the main trace.
+
+```bash
+# Main comparison and reuse-estimate sensitivity
 "$py" -m src.evaluate_traces \
   --split held_out --bin-ends 16384 32768 \
   --num-docs 12 --hot-queries 8 --warm-queries 4 --cold-queries 1 \
   --vram-budget-mib 1536 --ram-budget-mib 32768 \
-  --working-set-sweep 2 4 8 12 16 \
   --estimate-sweep 0.5 1.0 2.0 \
-  --vram-sweep 512 1024 1536 2048 3072 \
   --output-dir results/live_traces
 
-# 5. Distributed 2-GPU benchmark across ecetesla1 (129.97.92.169) and ecetesla2 (129.97.92.170)
-#    Run on each worker node:
-#      PYTORCH_ALLOC_CONF=expandable_segments:True "$py" -m src.distributed_worker --host 0.0.0.0 --port 29510
-#    Then run coordinator on node 0:
+# Working-set and VRAM budget sweeps (preserve the main result)
+"$py" -m src.evaluate_traces \
+  --split held_out --bin-ends 16384 32768 \
+  --num-docs 12 --hot-queries 8 --warm-queries 4 --cold-queries 1 \
+  --vram-budget-mib 1536 --ram-budget-mib 32768 \
+  --skip-main --working-set-sweep 2 4 8 12 16 \
+  --vram-sweep 512 1024 1536 2048 3072 \
+  --output-dir results/live_traces
+```
+
+The second command recreates the documented sweep settings. The saved sweep files contain aggregate results only, so the exact historical sweep request sequence cannot be verified. A 3,072-MiB quota produced CUDA out-of-memory records on the tested RTX setup.
+
+### 6.4. Two-Worker RTX Experiment
+
+Use two RTX 3070 machines on the 10-Gbps test network. Both workers need the same code, manifest, hardware and quality profiles, and model/dataset cache. If the repository is not on shared storage, copy the profiles to the other worker before starting it.
+
+On each worker, run the following from the terminal used for Section 6.2. If you open a new terminal, reinitialize the Python path and environment variables first. Use the worker's reachable network address if binding to a specific interface.
+
+```bash
+"$py" -m src.distributed_worker --host 0.0.0.0 --port 29510
+```
+
+Use the worker service on a trusted lab network only. Once both workers print that they are ready, run the coordinator in another terminal with the Python environment from Section 6.2. Replace the addresses below if the machines differ from the original testbed.
+
+```bash
 "$py" -m src.evaluate_distributed \
   --worker0 129.97.92.169:29510 --worker1 129.97.92.170:29510 \
-  --num-docs 16 --hot-queries 8 --warm-queries 4 --cold-queries 1 \
+  --num-docs 16 --max-docs 24 --hot-queries 8 --warm-queries 4 --cold-queries 1 \
   --vram-budget-mib 1536 --ram-budget-mib 32768 \
   --bench-net --bench-serve --output-dir results/distributed
+```
 
-# 6. Regenerate RTX 3070 & 2-GPU figures (fig1–fig6)
+The coordinator generates 62 requests for the 16 documents. It records the peer-fetch profile and the four serving modes. Stop both worker processes after completion.
+
+### 6.5. Blackwell / Qwen3-8B Experiment
+
+The provided scripts install dependencies, download Qwen and LooGLE, and run the three experiment stages. On the `ece-nebula21` login node, choose a writable group directory and a fresh repository copy. The original scripts default to `/home/group14`. Set `GROUP_ROOT` to your allocated directory if it differs.
+
+```bash
+cd /path/to/flextierkv
+export GROUP_ROOT="/home/group14"  # adjust for your allocation
+bash scripts/nebula_setup.sh
+gpu-submit bash "$(pwd)/scripts/nebula_run_8b.sh"
+```
+
+The setup script creates the virtual environment and caches the model/dataset under `GROUP_ROOT`. The GPU job uses `configs/nebula_qwen3_8b.yaml`, profiles through 64K synthetic tokens, calibrates with 12 documents per bin and six questions per document, and runs the 16-document, 48-request trace and quota sweeps. It writes all Blackwell outputs under `results/nebula_qwen3_8b/`. For a fresh calibration, ensure the experiment copy does not contain predictions from another run. The script supports `SKIP_HW=1`, `SKIP_QUAL=1`, and `SKIP_MAIN=1` to resume stages with valid existing artifacts.
+
+### 6.6. Plotting and Reproduction Notes
+
+Regenerate the base plots from the experiment outputs. The plotting scripts can also use the checked-in summaries without running GPU inference. The report's figures use the same measurement records with adjusted presentation labels.
+
+```bash
 "$py" -m src.plot_results \
   --hardware-profile profiles/hardware_profile_rtx3070.json \
   --quality-profile profiles/quality_profile.json \
@@ -276,8 +361,11 @@ export PYTORCH_ALLOC_CONF=expandable_segments:True
   --dist-dir results/distributed \
   --out-dir results/figures
 
-# 7. Decoupled Blackwell 96 GB (Qwen3-8B) scale-up & figures (fig7–fig8)
-#    On ece-nebula21 login node (once): bash scripts/nebula_setup.sh
-#    Submit GPU job:                    gpu-submit bash /home/group14/flextierkv/scripts/nebula_run_8b.sh
+# Use the Nebula virtual environment if plotting on that host.
 "$py" -m src.plot_blackwell --root results/nebula_qwen3_8b
 ```
+
+- The RTX snapshot contains raw hardware trials, calibration predictions, trace summaries/events, distributed records, and profiles. The Blackwell snapshot contains summary profiles and trace results. Its raw hardware trials and calibration predictions are absent.
+- The motivating KVPress MergingPress/KnormPress experiment uses the saved `profiles/baseline_kvpress_merging_knorm_quality.json` (KVPress 0.5.5, revision `5ae296f5a6fd80a5ce0433336eeab07b9782949d`). Its standalone regeneration program is absent from this repository. The figure generator reads this saved profile directly.
+- Hardware latency and trace timings can vary between runs. The trace evaluator uses known request counts for the main comparisons. The quality profile uses the stored document split, and the Qwen revision is not pinned. See the project report for the interpretation and limitations.
+
