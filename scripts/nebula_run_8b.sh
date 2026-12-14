@@ -1,16 +1,13 @@
 #!/usr/bin/env bash
-# Single-shot scale-up benchmark on ece-nebula21 (NVIDIA RTX PRO 6000 Blackwell 96 GB, SM 120)
+# Scale-up benchmark on ece-nebula21 (NVIDIA RTX PRO 6000 Blackwell 96 GB, SM 120)
 # using Qwen/Qwen3-8B (BF16).
 #
-# Completely decoupled from the RTX 3070 experiment:
-#   - Uses configs/nebula_qwen3_8b.yaml
-#   - Writes ALL profiles, calibration caches, and live trace outputs under results/nebula_qwen3_8b/
-#   - Never reads or modifies RTX 3070 profiles/, results/live_traces/, or results/figures/
+# Uses configs/nebula_qwen3_8b.yaml and writes outputs under results/nebula_qwen3_8b/.
 #
 # Submit via:
-#   gpu-submit bash /home/group14/flextierkv/scripts/nebula_run_8b.sh
+#   gpu-submit bash /path/to/flextierkv/scripts/nebula_run_8b.sh
 #
-# Estimated total runtime: ~50-70 min (safely under the 7,000 s gpu-submit timeout).
+# Estimated total runtime: ~50-70 min (under the 7,000 s gpu-submit timeout).
 # Supports SKIP_HW=1, SKIP_QUAL=1, SKIP_MAIN=1 for resuming individual stages.
 set -euo pipefail
 
@@ -144,7 +141,7 @@ echo ">>> [Stage 3/3] Scaled live held-out multi-doc traces & sweeps (elapsed: $
 echo ""
 echo "================================================================"
 echo "ALL STAGES COMPLETED in $(elapsed) ($(date -Iseconds))"
-echo "Isolated Blackwell outputs under $OUT_ROOT/:"
+echo "Blackwell outputs written under $OUT_ROOT/:"
 echo "  - $HW_PROFILE"
 echo "  - $QUAL_PROFILE"
 echo "  - $TRACE_DIR/"

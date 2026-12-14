@@ -1,5 +1,4 @@
-# Isolated configuration for the 96 GB Blackwell scale-up experiment (ece-nebula21).
-# Kept completely separate from the RTX 3070 baseline in configs/experiment.yaml.
+# Configuration for the 96 GB Blackwell scale-up experiment (ece-nebula21).
 model:
   id: Qwen/Qwen3-8B
   revision: null

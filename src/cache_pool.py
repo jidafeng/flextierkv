@@ -274,7 +274,7 @@ class TieredKVCachePool:
 
         entry = self.entries.get(doc_id)
         if entry is not None:
-            # Cache HIT! Materialize from stored tier into a disposable DynamicCache.
+            # Cache hit: materialize from stored tier into a disposable DynamicCache.
             hit = True
             tier_used = entry.stored.tier
             self._sync()

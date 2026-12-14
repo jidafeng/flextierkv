@@ -153,7 +153,7 @@ def main():
             if runner.device.type == "cuda":
                 torch.cuda.empty_cache()
 
-            # Prefill the document ONCE in FP16, then test FP16 / INT8 / INT4 from the same KV cache!
+            # Prefill the document once in FP16, then test FP16 / INT8 / INT4 from the same KV cache.
             base_cache, _ = runner.prefill(ctx_ids)
             stored_by_prec = {}
             for prec in needed:

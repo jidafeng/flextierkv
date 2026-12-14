@@ -119,13 +119,13 @@ def test_pool_reuse_aware_demotion_and_protection():
     tier_a, _, _ = pool.admit("doc_a", cache_a, "vram_fp16", expected_reuse=4.0, fallback_cpu_tier="cpu_int8")
     assert tier_a == "vram_fp16"
 
-    # Admit hotter doc B (Q_hat=10 -> remaining=9): should demote A to cpu_int8 and place B in vram_fp16!
+    # Admit hotter doc B (Q_hat=10 -> remaining=9): should demote A to cpu_int8 and place B in vram_fp16.
     tier_b, _, _ = pool.admit("doc_b", cache_b, "vram_fp16", expected_reuse=10.0, fallback_cpu_tier="cpu_int8")
     assert tier_b == "vram_fp16"
     assert pool.entries["doc_a"].stored.tier == "cpu_int8"
     assert pool.total_demotions == 1
 
-    # Admit colder doc C (Q_hat=3 -> remaining=2): must NOT evict hotter doc B (remaining=9); should fall back to cpu_int8!
+    # Admit colder doc C (Q_hat=3 -> remaining=2): must not evict hotter doc B (remaining=9); should fall back to cpu_int8.
     tier_c, _, _ = pool.admit("doc_c", cache_c, "vram_fp16", expected_reuse=3.0, fallback_cpu_tier="cpu_int8")
     assert tier_c == "cpu_int8"
     assert pool.entries["doc_b"].stored.tier == "vram_fp16"

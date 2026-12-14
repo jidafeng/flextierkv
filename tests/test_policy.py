@@ -167,7 +167,7 @@ def test_compact_vram_preference_under_contention():
         prefer_compact_vram=True,
     )
     dec = select_tier(req, hw, q, tie_tolerance=0.02)
-    # vram_int8 is within 2% of vram_fp16 latency and uses half the VRAM!
+    # vram_int8 is within 2% of vram_fp16 latency and uses half the VRAM.
     assert dec.chosen.tier == "vram_int8"
     assert dec.fallback_cpu_tier == "cpu_int8"
 

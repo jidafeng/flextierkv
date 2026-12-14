@@ -259,8 +259,8 @@ def make_pool_policy(
         demote_tier = probe_dec.fallback_cpu_tier or "cpu_fp16"
 
         def choose_proposed(context_tokens, expected_reuse, vram_free, ram_free):
-            # When VRAM free space is tight (< 1.5 GiB or < half total pool), prefer compact VRAM (INT8)
-            # within latency tolerance to double hot-document residency!
+            # When VRAM free space is tight (< 1.2 GiB or < 60% of pool), prefer compact VRAM (INT8)
+            # within latency tolerance to double hot-document residency.
             compact_vram = vram_total_budget_bytes > 0 and vram_free < max(
                 int(0.6 * vram_total_budget_bytes), 1200 * 1024**2
             )

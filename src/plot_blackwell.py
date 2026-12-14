@@ -1,4 +1,4 @@
-"""Generate IEEE-ready figures for the decoupled 96 GB Blackwell (Qwen3-8B) scale-up study."""
+"""Generate figures for the 96 GB Blackwell (Qwen3-8B) scale-up experiments."""
 
 from __future__ import annotations
 

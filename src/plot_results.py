@@ -1,4 +1,4 @@
-"""Generate IEEE-ready figures from hardware, quality, and live multi-doc trace profiles."""
+"""Generate figures from hardware, quality, and live multi-doc trace profiles."""
 
 from __future__ import annotations
 
@@ -27,18 +27,18 @@ def _style():
     )
 
 
-def plot_quality_vs_memory(quality_path: Path, attempt2_quality_path: Path | None, out_dir: Path):
+def plot_quality_vs_memory(quality_path: Path, lossy_baseline_quality_path: Path | None, out_dir: Path):
     q = read_json(quality_path)
     fig, ax = plt.subplots(figsize=(6.2, 4.0))
 
-    # Plot Attempt 2 lossy token compaction (MergingPress/Knorm) if available.
-    if attempt2_quality_path and attempt2_quality_path.exists():
-        a2 = read_json(attempt2_quality_path)
+    # Plot lossy token compaction baseline (MergingPress/Knorm) if available.
+    if lossy_baseline_quality_path and lossy_baseline_quality_path.exists():
+        baseline = read_json(lossy_baseline_quality_path)
         for bounds, marker, label in (
             ([8192, 16384], "o", "Lossy MergingPress/Knorm (8K–16K)"),
             ([16384, 32768], "s", "Lossy MergingPress/Knorm (16K–32K)"),
         ):
-            pts = [e for e in a2["entries"] if e["context_tokens_bounds"] == bounds and e["status"] == "ok"]
+            pts = [e for e in baseline["entries"] if e["context_tokens_bounds"] == bounds and e["status"] == "ok"]
             pts.sort(key=lambda e: e["ratio"])
             mem_pct = [(1.0 - e["ratio"]) * 100.0 for e in pts]
             loss_pts = [e["loss_upper"] * 100.0 for e in pts]
@@ -336,8 +336,7 @@ def main():
     parser.add_argument("--quality-profile", type=Path, default=Path("profiles/quality_profile.json"))
     parser.add_argument(
         "--lossy-baseline-quality",
-        "--attempt2-quality",
-        dest="attempt2_quality",
+        dest="lossy_baseline_quality",
         type=Path,
         default=Path("profiles/baseline_kvpress_merging_knorm_quality.json"),
     )
@@ -349,7 +348,7 @@ def main():
     _style()
     args.out_dir.mkdir(parents=True, exist_ok=True)
     if args.quality_profile.exists():
-        plot_quality_vs_memory(args.quality_profile, args.attempt2_quality, args.out_dir)
+        plot_quality_vs_memory(args.quality_profile, args.lossy_baseline_quality, args.out_dir)
     if args.hardware_profile.exists():
         plot_context_scaling(args.hardware_profile, args.out_dir)
     if args.trace_dir.exists():
